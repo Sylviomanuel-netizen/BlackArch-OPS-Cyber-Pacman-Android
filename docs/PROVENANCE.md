@@ -37,6 +37,10 @@ bc9cc8ad709ced9fdac85b779c867723ba3e5f8be4eccd3417d1b04bf852bf95
 
 The public recipe reference was recorded as commit 9234c345c2af760eaf12b7f50d41a689bef1743f. The discrepancy remains unresolved. It is a provenance verification item, not evidence of malicious tampering.
 
+## Signed Android deployment
+
+The operator reports native installation of independently built, signed 1.2-2 with official Pacman and official libalpm unchanged. Revision 1.2-2 retains the validated compiled binaries; only launchers and package metadata were revised from 1.2-1. The exact official recipe discrepancy remains open; the candidate is not a certified reproduction of the official build. See [deployment evidence summary](ANDROID_RELEASE.md).
+
 ## Snapshot limitations
 
 This repository contains the preserved patch and documentation. It does not contain a complete upstream source checkout, the full downstream source tree, a validated PKGBUILD, production binaries, private signing keys or raw device logs. Preservation of those materials on the research device is reported but not independently verified here.
