@@ -14,23 +14,34 @@
 
 [English](README.md) · [Español](README.es.md) · [BLACKARCH OPS profile](https://github.com/Sylviomanuel-netizen)
 
-Independent research into optional Pacman terminal progress-rendering modes: **CyberProgress** and **StealthMatrix**. The current snapshot preserves a four-file downstream patch and documents reported AArch64 Android laboratory validation.
+Independent research into optional Pacman terminal progress-rendering modes: **CyberProgress** and **StealthMatrix**. The repository preserves a four-file downstream patch and documents the signed V1.2-2 native deployment on BlackArch Android AArch64.
 
-> **RESEARCH ONLY · ISOLATION FIRST:** This repository is not an installer, production package, or official Arch Linux / BlackArch release. Do not apply the experimental patch to a live package manager. All reported transactions used private laboratory roots; no global installation is reported.
+> **ANDROID AARCH64 · OPERATIONAL (REPORTED):** A08.6 passed on the operator's Android chroot. The original Pacman remains intact. This private repository documents the deployment; it does not distribute an installer or an official Arch Linux / BlackArch release.
 
 ## Project at a glance
 
 | **FIELD** | **DETAILS** |
 |:---|:---|
-| Project | Cyber Pacman V1.2 research snapshot |
+| Project | Cyber Pacman V1.2-2 |
 | Upstream project | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Current research target | AArch64 / BlackArch Android |
-| Current checkpoint | A07.3 accepted as reported |
+| Current checkpoint | A08.6 complete as reported |
 | Patch scope | Four Pacman frontend files; 66 insertions and 3 deletions |
 | Library boundary | This patch does not modify libalpm |
-| x86_64 / ThinkPad | Deferred until the Android edition reaches its functional milestone |
-| Release status | No production release; no upstream submission |
+| x86_64 / ThinkPad | Pending separate planning and authorization |
+| Release status | Signed native Android deployment; no public binary release or upstream submission |
 | Evidence status | Owner-supplied terminal transcripts; independent device-evidence review pending |
+
+## Quick usage (installed Android edition)
+
+~~~bash
+cyber-pacman --version
+cyber-pacman-conf CyberProgress
+CYBER_PACMAN_STYLE=stealth cyber-pacman-conf StealthMatrix
+CYBER_PACMAN_STYLE=stealth cyber-pacman -Q pacman
+~~~
+
+The optional local `stealth-pacman` launcher was also reported working; it is not part of the signed package. See the [Android deployment and usage guide](docs/ANDROID_RELEASE.md) for configuration, authorized upgrade commands, compatibility checks and rollback.
 
 ## 01 / Features
 
@@ -64,6 +75,8 @@ These examples are not captured screenshots. Color output depends on Pacman's co
 
 ## 03 / Reported validation
 
+**A08.6 milestone:** signed 1.2-2 installed natively using official Pacman; 19 package entries, zero altered; nine payload files verified; both installed launchers and repository/query equivalence passed. See [Android deployment](docs/ANDROID_RELEASE.md).
+
 The following results are transcribed from operator-provided terminal output. They have not been independently reproduced or forensically reviewed from the Android device.
 
 | **CHECKPOINT** | **REPORTED RESULT** |
@@ -84,9 +97,9 @@ See the complete [checkpoint record](docs/CHECKPOINTS.md).
 - The original system /usr/bin/pacman, /usr/bin/pacman-conf and /etc/pacman.conf were checked against recorded hashes in the supplied test transcripts.
 - The patch is a frontend experiment; it does not replace libalpm or provide package-signing infrastructure.
 - Signature-policy tests were performed with isolated keyrings and test packages.
-- No production package, installer, executable release, or permanent system activation is included.
+- A signed package was built and installed on the Android chroot; no package binary, installer or signing key files are distributed in this repository.
 - The exact official ARM package recipe provenance remains unresolved. This is an open verification issue, not evidence of malicious activity.
-- Android AArch64 remains the authorized active research scope. ThinkPad/x86_64 work is deferred until the Android edition is functional.
+- Android AArch64 reached its functional milestone; ThinkPad/x86_64 remains pending separate planning and authorization.
 
 Read [SECURITY.md](SECURITY.md), [source provenance](docs/PROVENANCE.md), and the [roadmap](ROADMAP.md) before reusing any artifact.
 
