@@ -1,4 +1,4 @@
-![BLACKARCH OPS | Cyber Pacman](assets/cyber-pacman-banner.svg)
+![BLACKARCH OPS | Cyber Pacman](Cyber%20Pacman_%20BlackArch%20Neon%20Ops.png)
 
 <h1 align="center">BlackArch OPS | Cyber Pacman</h1>
 <p align="center"><strong>BLACKARCH OPS | Investigación &amp; Desarrollo</strong></p>
@@ -14,23 +14,34 @@
 
 [English](README.md) · [Español](README.es.md) · [Perfil BLACKARCH OPS](https://github.com/Sylviomanuel-netizen)
 
-Investigación independiente de dos estilos opcionales de progreso para la terminal de Pacman: **CyberProgress** y **StealthMatrix**. Esta versión conserva un parche downstream de cuatro archivos y documenta resultados reportados del laboratorio Android AArch64.
+Investigación independiente de dos estilos opcionales de progreso para la terminal de Pacman: **CyberProgress** y **StealthMatrix**. Este repositorio conserva un parche downstream de cuatro archivos y documenta la instalación nativa firmada V1.2-2 en BlackArch Android AArch64.
 
-> **SOLO INVESTIGACIÓN · AISLAMIENTO PRIMERO:** Este repositorio no es un instalador, paquete de producción ni lanzamiento oficial de Arch Linux o BlackArch. No apliques el parche experimental a un gestor de paquetes activo. Las transacciones reportadas utilizaron raíces privadas de laboratorio; no se reporta ninguna instalación global.
+> **ANDROID AARCH64 · OPERATIVO (REPORTADO):** A08.6 completado en el chroot Android del operador. Pacman original permanece intacto. Este repositorio privado documenta la instalación; no distribuye un instalador ni un lanzamiento oficial.
 
 ## Resumen del proyecto
 
 | **CAMPO** | **DETALLES** |
 |:---|:---|
-| Proyecto | Cyber Pacman V1.2, snapshot de investigación |
+| Proyecto | Cyber Pacman V1.2-2 |
 | Proyecto upstream | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Objetivo activo | AArch64 / BlackArch Android |
-| Último checkpoint | A07.3 aceptado según lo reportado |
+| Último checkpoint | A08.6 completado según lo reportado |
 | Alcance del parche | Cuatro archivos del frontend; 66 inserciones y 3 eliminaciones |
 | Límite de biblioteca | Este parche no modifica libalpm |
-| x86_64 / ThinkPad | Aplazado hasta completar la edición Android |
-| Lanzamiento | Sin versión de producción ni envío upstream |
+| x86_64 / ThinkPad | Pendiente de planificación y autorización separadas |
+| Lanzamiento | Instalación Android firmada; sin distribución pública ni envío upstream |
 | Evidencia | Transcripciones aportadas por el operador; revisión independiente pendiente |
+
+## Uso rápido (edición Android instalada)
+
+~~~bash
+cyber-pacman --version
+cyber-pacman-conf CyberProgress
+CYBER_PACMAN_STYLE=stealth cyber-pacman-conf StealthMatrix
+CYBER_PACMAN_STYLE=stealth cyber-pacman -Q pacman
+~~~
+
+El launcher local opcional `stealth-pacman` también funciona según el operador; no forma parte del paquete firmado. Consulta la [guía de instalación operativa, uso y reversión](docs/ANDROID_RELEASE.md) (inglés). Los comandos `sudo cyber-pacman -Syu` y `sudo stealth-pacman -Syu` (si existe el launcher opcional) realizan una actualización real; no son demostraciones de animación.
 
 ## 01 / Funciones
 
@@ -64,6 +75,8 @@ El color depende de la configuración de Pacman. Unicode depende de las comproba
 
 ## 03 / Validación reportada
 
+**Hito A08.6:** instalación nativa firmada 1.2-2 mediante Pacman oficial; 19 entradas, cero alteradas; nueve archivos verificados; ambos modos, consultas y repositorios equivalentes. Consulta [implementación Android](docs/ANDROID_RELEASE.md).
+
 Los resultados siguientes proceden de transcripciones de terminal aportadas por el operador. No han sido reproducidos independientemente ni sometidos a una revisión forense del dispositivo Android.
 
 | **CHECKPOINT** | **RESULTADO REPORTADO** |
@@ -84,9 +97,9 @@ Consulta el [registro completo de checkpoints](docs/CHECKPOINTS.md).
 - Los hashes de /usr/bin/pacman, /usr/bin/pacman-conf y /etc/pacman.conf del sistema se comprobaron según las transcripciones aportadas.
 - El parche modifica el frontend; no reemplaza libalpm ni implementa infraestructura de firma de paquetes.
 - Las pruebas de política de firmas utilizaron keyrings aislados y paquetes de prueba.
-- No se incluye paquete de producción, instalador, binario de lanzamiento ni activación permanente del sistema.
+- Se instaló un paquete firmado en el chroot Android; el repositorio no distribuye binarios, instaladores ni archivos de claves.
 - La procedencia exacta de la receta oficial del paquete ARM sigue sin resolverse. Es una cuestión de verificación pendiente, no evidencia de actividad maliciosa.
-- Android AArch64 es el alcance activo autorizado. El trabajo x86_64/ThinkPad queda aplazado hasta que Android sea funcional.
+- Android AArch64 alcanzó su hito funcional. ThinkPad/x86_64 queda pendiente de planificación y autorización separadas.
 
 Lee [SECURITY.md](SECURITY.md), [procedencia](docs/PROVENANCE.md) y el [roadmap](ROADMAP.md) antes de reutilizar cualquier artefacto.
 
