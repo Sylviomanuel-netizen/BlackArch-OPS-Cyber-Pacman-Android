@@ -2,7 +2,7 @@
 
 ## Authorized scope
 
-The active research target is the BlackArch Android AArch64 environment. Work on the ThinkPad / x86_64 target is deferred until the Android edition reaches its functional milestone.
+The active research target is the BlackArch Android AArch64 environment. The Android functional milestone A08.6 is now complete as reported. ThinkPad / x86_64 remains pending separate planning and authorization. See [native deployment](ANDROID_RELEASE.md).
 
 This document records reported test design and results. It is not an installation guide and does not authorize changes to an active package manager.
 
@@ -30,7 +30,7 @@ The reported runtime test executed as a normal user. Fakeroot displayed simulate
 
 ## Safety boundaries
 
-- Do not run experimental package transactions against the active Android chroot or system root.
+- Do not run experimental laboratory package transactions against the active Android chroot or system root. The separately authorized native deployment is documented in ANDROID_RELEASE.md.
 - Do not treat fakeroot as a sandbox or as a replacement for filesystem isolation.
 - Do not reuse laboratory signing keys as production trust anchors.
 - Do not infer HTTPS transport security from the local HTTP fixture.
