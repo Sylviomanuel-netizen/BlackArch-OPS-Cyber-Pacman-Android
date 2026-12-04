@@ -1,4 +1,4 @@
-![BLACKARCH OPS | Cyber Pacman](assets/cyber-pacman-banner.svg)
+![BLACKARCH OPS | Cyber Pacman](assets/Cyber Pacman_ BlackArch Neon Ops.png)
 
 <h1 align="center">BlackArch OPS | Cyber Pacman</h1>
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
