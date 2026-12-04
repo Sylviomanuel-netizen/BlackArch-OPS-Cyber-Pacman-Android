@@ -29,7 +29,7 @@ The patch applies custom colors only when Pacman's color mode is enabled:
 - Brackets use ANSI 256-color value 252.
 - The renderer resets to Pacman's configured no-color sequence after colored output.
 
-With color disabled, the renderer uses the selected glyphs without custom ANSI color sequences.
+Custom color is conditional on Pacman's color setting. No-color Unicode behavior, especially StealthMatrix, is not certified by the reported tests; the installed custom configurations enable Color.
 
 ## Width and fallback
 
@@ -39,4 +39,4 @@ The checks do not establish consistent rendering across every terminal emulator,
 
 ## Configuration reporting
 
-The patch adds CyberProgress and StealthMatrix to Pacman's frontend option parsing and to pacman-conf output/listing. These directives are not recognized by an unmodified Pacman build. Do not add them to a live system configuration unless running a separately validated build that implements them.
+The patch adds CyberProgress and StealthMatrix to Pacman's frontend option parsing and to pacman-conf output/listing. These directives are not recognized by an unmodified Pacman build. Do not add them to the official /etc/pacman.conf. The installed Android edition selects separate cyber.conf and stealth.conf through its launchers. See [deployment guide](ANDROID_RELEASE.md).
