@@ -1,23 +1,32 @@
 # Packaging status
 
-## Current state
+## Android AArch64 | V1.2-2
 
-- No production PKGBUILD is included.
-- No production package or installer is published.
-- Laboratory binaries and synthetic packages are not release artifacts.
-- The exact official ARM recipe provenance discrepancy remains unresolved.
-- A08.1 remains proposed and has not started.
+A signed downstream package was built and natively installed on the operator's Android chroot. A08.6 passed as reported. The repository does not distribute the package archive, detached signature, public key file, validated PKGBUILD or installer.
 
-## Release gates
+| Item | Reported value |
+|---|---|
+| Package | blackarch-ops-cyber-pacman |
+| Version | 1.2-2 |
+| Architecture | aarch64 |
+| Installed size | ~0.38 MiB |
+| Dependencies | pacman, glibc, libarchive, bash, coreutils |
+| Signature | Ed25519, independently checked against pinned fingerprint on device |
+| Native payload | Nine regular files; 19 package inventory entries; zero altered |
+| Original Pacman and libalpm | Preserved |
 
-1. Reconcile the exact upstream source revision and patch context.
-2. Resolve and document ARM package recipe provenance.
-3. Review dependencies, build flags, install paths and package file ownership.
-4. Build in a clean, reproducible AArch64 environment.
-5. Validate signature creation, trust distribution and verification.
-6. Test upgrades, downgrades, interruption recovery and official rollback in disposable roots.
-7. Validate HTTPS repository transport and repository metadata.
-8. Independently review the underlying device evidence.
-9. Publish only after the release scope and authorization are explicitly reviewed.
+Revision 1.2-1 was staged privately using a TCP fakeroot runtime. Revision 1.2-2 retains the compiled binaries, revises the launchers to stop on compatibility mismatch, and updates package metadata. No official executable or library is replaced.
 
-Do not use the current laboratory binaries or test packages on a live system. Do not replace the installed Pacman.
+The native transaction used official Pacman, strict local signature policy, root-owned staging and a dedicated release keyring with no remote repositories registered in the temporary configuration. Dependency checks and system hooks remained active. See [Android deployment](../docs/ANDROID_RELEASE.md) for operating and recovery details.
+
+## Remaining distribution gates
+
+- Resolve the exact official ARM recipe provenance discrepancy.
+- Preserve and review the actual recipe and full source/build inputs; independently reproduce the build.
+- Review license/source distribution obligations before distributing binaries.
+- Complete native upgrade/downgrade and interrupted-transaction recovery coverage.
+- Validate HTTPS repository metadata, trust distribution and key lifecycle if a repository is planned.
+- Independently review sanitized device evidence and exercise recovery restoration in a disposable environment.
+- Obtain separate authorization before publishing package artifacts or beginning x86_64 deployment.
+
+No public binary release or official upstream endorsement is claimed. Do not replace installed Pacman or reuse laboratory trust material for operational repositories.
