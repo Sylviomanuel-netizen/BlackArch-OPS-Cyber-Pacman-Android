@@ -44,6 +44,10 @@ Color is conditional on Pacman's color setting. The patch uses the existing erro
 
 See [RENDERING.md](RENDERING.md) for the mode matrix and [CHECKPOINTS.md](CHECKPOINTS.md) for reported validation.
 
+## Installed Android frontend boundary
+
+The signed 1.2-2 package installs two launchers under /usr/bin and the patched binaries under /usr/lib/blackarch-ops/cyber-pacman. Separate configurations under /usr/share/blackarch-ops/cyber-pacman include the official config and select the style. The compatibility guard verifies the recorded official binary/library hashes and libalpm symlink target; mismatch exits 78 rather than automatically falling back. The original Pacman remains separately callable. See [deployment guide](ANDROID_RELEASE.md).
+
 ## Android laboratory boundary
 
 The reported Android runtime used a private TCP fakeroot build to provide simulated ownership semantics without real root privileges. The process bound its coordination socket to 127.0.0.1. Fakeroot is not a sandbox, does not isolate filesystem or kernel access, and is not a production dependency of the patch.
