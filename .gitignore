@@ -1,0 +1,22 @@
+# Local build and test output
+build/
+build-*/
+dist/
+out/
+*.log
+*.tmp
+*.swp
+
+# Package artifacts and private key material
+*.pkg.tar
+*.pkg.tar.*
+private-keys-v1.d/
+secring.gpg
+*.key
+*.pem
+*.p12
+
+# Local environment
+.env
+.env.*
+.DS_Store

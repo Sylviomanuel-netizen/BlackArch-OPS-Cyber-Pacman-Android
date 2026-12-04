@@ -1,0 +1,137 @@
+diff --git a/src/pacman/callback.c b/src/pacman/callback.c
+index 77874760..091fa615 100644
+--- a/src/pacman/callback.c
++++ b/src/pacman/callback.c
+@@ -155,13 +155,51 @@ static void fill_progress(const int percent, const int proglen)
+ 	/* 8 = 1 space + 1 [ + 1 ] + 5 for percent */
+ 	const int hashlen = proglen > 8 ? proglen - 8 : 0;
+ 	const int hash = percent * hashlen / 100;
++	const int stealth = config->stealthmatrix;
++	const int cyber = config->cyberprogress || stealth;
++	const int use_color = config->color == PM_COLOR_ON;
++	const int unicode = cyber && (stealth
++			? (use_color && wcwidth(L'\u00b7') == 1
++				&& wcwidth(L'\u25c6') == 1)
++			: (wcwidth(L'\u2593') == 1
++				&& wcwidth(L'\u2592') == 1
++				&& wcwidth(L'\u25c6') == 1));
+ 	int i;
+ 
+ 	if(hashlen > 0) {
+-		fputs(" [", stdout);
++		if(cyber && use_color) {
++            fputs(" \033[38;5;252m[", stdout);
++            fputs(config->colstr.nocolor, stdout);
++        } else {
++            fputs(" [", stdout);
++        }
+ 		for(i = hashlen; i > 0; --i) {
+ 			/* if special progress bar enabled */
+-			if(config->chomp) {
++			if(cyber) {
++				const char *color;
++				wchar_t glyph;
++
++				if(i > hashlen - hash) {
++					color = config->colstr.err;
++					glyph = unicode ? (stealth ? L'\u00b7' : L'\u2593') : L'#';
++				} else if(percent < 100 && i == hashlen - hash) {
++					color = config->colstr.meta;
++					glyph = unicode ? L'\u25c6' : L'>';
++				} else {
++					color = "\033[38;5;238m";
++					glyph = unicode ? (stealth ? L'\u00b7' : L'\u2592') : L'-';
++				}
++
++				if(use_color) {
++					fputs(color, stdout);
++				}
++
++				printf("%lc", (wint_t)glyph);
++
++				if(use_color) {
++					fputs(config->colstr.nocolor, stdout);
++				}
++			} else if(config->chomp) {
+ 				if(i > hashlen - hash) {
+ 					putchar('-');
+ 				} else if(i == hashlen - hash) {
+@@ -182,12 +220,23 @@ static void fill_progress(const int percent, const int proglen)
+ 				putchar('-');
+ 			}
+ 		}
+-		putchar(']');
++		if(cyber && use_color) {
++            fputs("\033[38;5;252m]", stdout);
++            fputs(config->colstr.nocolor, stdout);
++        } else {
++            putchar(']');
++        }
+ 	}
+ 	/* print display percent after progress bar */
+ 	/* 5 = 1 space + 3 digits + 1 % */
+ 	if(proglen >= 5) {
++		if(cyber && use_color) {
++			fputs(config->colstr.err, stdout);
++		}
+ 		printf(" %3d%%", percent);
++		if(cyber && use_color) {
++			fputs(config->colstr.nocolor, stdout);
++		}
+ 	}
+ 
+ 	putchar('\r');
+diff --git a/src/pacman/conf.c b/src/pacman/conf.c
+index e391735a..0c624884 100644
+--- a/src/pacman/conf.c
++++ b/src/pacman/conf.c
+@@ -614,6 +614,12 @@ static int _parse_options(const char *key, char *value,
+ 		} else if(strcmp(key, "ILoveCandy") == 0) {
+ 			config->chomp = 1;
+ 			pm_printf(ALPM_LOG_DEBUG, "config: chomp\n");
++		} else if(strcmp(key, "CyberProgress") == 0) {
++			config->cyberprogress = 1;
++			pm_printf(ALPM_LOG_DEBUG, "config: cyberprogress\n");
++		} else if(strcmp(key, "StealthMatrix") == 0) {
++			config->stealthmatrix = 1;
++			pm_printf(ALPM_LOG_DEBUG, "config: stealthmatrix\n");
+ 		} else if(strcmp(key, "VerbosePkgLists") == 0) {
+ 			config->verbosepkglists = 1;
+ 			pm_printf(ALPM_LOG_DEBUG, "config: verbosepkglists\n");
+diff --git a/src/pacman/conf.h b/src/pacman/conf.h
+index dab28a25..73a8e4dd 100644
+--- a/src/pacman/conf.h
++++ b/src/pacman/conf.h
+@@ -115,6 +115,8 @@ typedef struct __config_t {
+ 	/* conf file options */
+ 	/* I Love Candy! */
+ 	unsigned short chomp;
++	unsigned short cyberprogress;
++	unsigned short stealthmatrix;
+ 	/* format target pkg lists as table */
+ 	unsigned short verbosepkglists;
+ 	/* number of parallel download streams */
+diff --git a/src/pacman/pacman-conf.c b/src/pacman/pacman-conf.c
+index de7fb17c..ce61a350 100644
+--- a/src/pacman/pacman-conf.c
++++ b/src/pacman/pacman-conf.c
+@@ -279,6 +279,8 @@ static void dump_config(void)
+ 	show_bool("VerbosePkgLists", config->verbosepkglists);
+ 	show_bool("DisableDownloadTimeout", config->disable_dl_timeout);
+ 	show_bool("ILoveCandy", config->chomp);
++	show_bool("CyberProgress", config->cyberprogress);
++	show_bool("StealthMatrix", config->stealthmatrix);
+ 	show_bool("NoProgressBar", config->noprogressbar);
+ 	show_bool("DisableSandboxFilesystem", config->disable_sandbox_filesystem);
+ 	show_bool("DisableSandboxSyscalls", config->disable_sandbox_syscalls);
+@@ -397,6 +399,10 @@ static int list_directives(void)
+ 			show_bool("DisableDownloadTimeout", config->disable_dl_timeout);
+ 		} else if(strcasecmp(i->data, "ILoveCandy") == 0) {
+ 			show_bool("ILoveCandy", config->chomp);
++		} else if(strcasecmp(i->data, "CyberProgress") == 0) {
++			show_bool("CyberProgress", config->cyberprogress);
++		} else if(strcasecmp(i->data, "StealthMatrix") == 0) {
++			show_bool("StealthMatrix", config->stealthmatrix);
+ 		} else if(strcasecmp(i->data, "NoProgressBar") == 0) {
+ 			show_bool("NoProgressBar", config->noprogressbar);
+ 		} else if(strcasecmp(i->data, "DisableSandbox") == 0) {

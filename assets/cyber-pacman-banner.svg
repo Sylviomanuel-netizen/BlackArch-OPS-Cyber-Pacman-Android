@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="620" viewBox="0 0 1800 620" role="img" aria-labelledby="title desc">
+<title id="title">BLACKARCH OPS | Cyber Pacman</title>
+<desc id="desc">Matte black and tactical red banner with an Arch-inspired emblem, terminal progress panels and a circuit-styled Pacman consuming package cubes.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#08080b"/><stop offset="1" stop-color="#000"/></linearGradient>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#8d929a"/><stop offset="1" stop-color="#282a30"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#a90016" stop-opacity=".36"/><stop offset="1" stop-color="#09090c" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#451018" stroke-width="1" opacity=".5"/></pattern>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1800" height="620" fill="url(#bg)"/><rect width="1800" height="620" fill="url(#grid)" opacity=".28"/>
+<ellipse cx="900" cy="310" rx="610" ry="360" fill="url(#halo)"/>
+<g fill="#e82127" opacity=".28" font-family="monospace" font-size="16">
+<text x="320" y="30">01001011 00100000 01000001 01010010 01000011 01001000</text>
+<text x="320" y="55">10100101 00110100 11001010 01001101 00101110 10110001</text>
+<text x="320" y="80">01000011 01011001 01000010 01000101 01010010 00100000</text>
+<text x="28" y="590">BLACKARCH // ANDROID AARCH64 // LAB RESEARCH // V1.2</text>
+</g>
+<g stroke="#8b101a" fill="none" opacity=".65"><circle cx="900" cy="208" r="176" stroke-width="2" stroke-dasharray="3 9"/><circle cx="900" cy="208" r="154" stroke-width="1" stroke-dasharray="22 8"/><path d="M720 208H1080M900 28V388"/></g>
+<path d="M0 620V210Q18 72 142 20Q220 -5 288 70Q330 118 330 202L298 246Q280 310 300 362L360 620Z" fill="#09090c" stroke="#6f111a" stroke-width="3"/>
+<path d="M34 205Q28 93 145 42Q235 5 300 111Q325 157 300 223Q253 271 191 292Q109 317 43 275Z" fill="#050507" stroke="#a51a25" stroke-width="3"/>
+<path d="M78 206Q94 108 185 85Q260 91 276 175Q236 229 161 250Q110 254 78 206Z" fill="#101014" stroke="#292a30" stroke-width="2"/>
+<path d="M96 222Q154 252 231 211L260 249Q216 310 128 300Z" fill="#030304"/><path d="M115 620L130 352Q172 304 250 323L310 620" fill="#08080b" stroke="#4a1016" stroke-width="2"/>
+<path d="M151 176L190 88L229 176L207 165L190 126L173 165Z" fill="#e82127" filter="url(#glow)"/>
+<text x="34" y="40" fill="#ff343d" font-family="monospace" font-size="17" letter-spacing="3">BLACKARCH OPS</text><text x="34" y="64" fill="#a9a9ad" font-family="monospace" font-size="12" letter-spacing="2">RESEARCH / DEVELOPMENT</text>
+<path d="M900 35L1030 270L978 246L900 108L822 246L770 270Z" fill="url(#metal)" stroke="#e82127" stroke-width="2" filter="url(#glow)"/>
+<path d="M900 108L900 184L864 247L838 253L900 142L962 253L936 247Z" fill="#08080b"/>
+<text x="900" y="314" text-anchor="middle" fill="#e6e6e8" font-family="monospace" font-size="24" letter-spacing="9">BLACKARCH OPS //</text>
+<text x="900" y="384" text-anchor="middle" fill="#f4f4f4" font-family="Arial,sans-serif" font-size="67" font-weight="900" font-style="italic" letter-spacing="2">CYBER <tspan fill="#f11b2a">PACMAN</tspan></text>
+<text x="900" y="424" text-anchor="middle" fill="#b6b6ba" font-family="monospace" font-size="20" letter-spacing="7">NATIVE PACMAN ENHANCEMENTS</text>
+<path d="M420 448H650M1150 448H1380" stroke="#e82127" stroke-width="2"/><text x="900" y="456" text-anchor="middle" fill="#f02a35" font-family="monospace" font-size="20" letter-spacing="5">CYBERPROGRESS // STEALTHMATRIX</text>
+<g font-family="monospace"><rect x="1240" y="30" width="520" height="86" rx="9" fill="#070709" stroke="#d51b27" stroke-width="2"/><text x="1265" y="61" fill="#ff303a" font-size="23">:: CyberProgress</text><text x="1265" y="92" fill="#d5d5d8" font-size="15">(1/1) installing cyber-pacman</text><rect x="1515" y="78" width="180" height="11" fill="#e82127"/><text x="1705" y="91" fill="#ff303a" font-size="13">100%</text><rect x="1240" y="130" width="520" height="86" rx="9" fill="#070709" stroke="#d51b27" stroke-width="2"/><text x="1265" y="161" fill="#ff303a" font-size="23">:: StealthMatrix</text><text x="1265" y="192" fill="#d5d5d8" font-size="15">(1/1) removing package</text><path d="M1515 183H1695" stroke="#e82127" stroke-width="3" stroke-dasharray="3 6"/><text x="1705" y="191" fill="#ff303a" font-size="13">100%</text></g>
+<path d="M1490 256A128 128 0 1 0 1600 322L1490 384L1600 446A128 128 0 0 0 1490 256Z" fill="#08090c" stroke="#ff2634" stroke-width="4" filter="url(#glow)"/>
+<circle cx="1534" cy="314" r="9" fill="#ff2634" filter="url(#glow)"/><path d="M1422 398L1465 304L1508 398L1484 385L1465 342L1446 385Z" fill="#e82127"/>
+<g fill="none" stroke="#7c1b25" stroke-width="2"><path d="M1398 300H1450V326H1475M1408 426H1460V405H1480M1450 280V300M1432 440V460"/></g>
+<g fill="#e82127" filter="url(#glow)"><circle cx="1615" cy="384" r="5"/><circle cx="1644" cy="384" r="5"/><circle cx="1673" cy="384" r="5"/></g>
+<g stroke="#ef2634" stroke-width="2" fill="#0c0c10"><path d="M1688 328L1730 306L1772 328L1730 352Z M1688 328V376L1730 400V352Z M1772 328V376L1730 400V352Z"/><path d="M1688 328L1730 352L1772 328M1730 352V400" fill="none" stroke="#b8b8bd"/><path d="M1590 328L1632 306L1674 328L1632 352Z M1590 328V376L1632 400V352Z M1674 328V376L1632 400V352Z"/><path d="M1590 328L1632 352L1674 328M1632 352V400" fill="none" stroke="#b8b8bd"/></g>
+<text x="1632" y="382" text-anchor="middle" fill="#e82127" font-family="monospace" font-size="22">A</text><text x="1730" y="382" text-anchor="middle" fill="#e82127" font-family="monospace" font-size="22">A</text>
+<g transform="translate(390 500)" font-family="monospace" text-anchor="middle"><path d="M0 0H950V82H0Z" fill="#070709" stroke="#8d151e" stroke-width="2"/><g stroke="#8d151e"><path d="M158 0V82M316 0V82M474 0V82M632 0V82M790 0V82"/></g><g fill="#e7e7e9" font-size="17"><text x="79" y="34">ARCH LINUX</text><text x="237" y="34">BLACKARCH OPS</text><text x="395" y="34">AARCH64 ANDROID</text><text x="553" y="34">x86_64 DEFERRED</text><text x="711" y="34">C FRONTEND</text><text x="869" y="34">GPL-2.0+</text></g></g>
+<text x="900" y="608" text-anchor="middle" fill="#a9a9ad" font-family="monospace" font-size="15" letter-spacing="3">PACKAGE MANAGEMENT WITH A CYBER IDENTITY</text>
+</svg>
