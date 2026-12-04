@@ -1,29 +1,37 @@
 # Roadmap
 
-## Active scope: Android AArch64
+## Android AArch64 | functional milestone complete (reported)
 
-- [x] A06.1-R3 private TCP fakeroot runtime checkpoint (reported).
-- [x] A06.1-R5 transaction and renderer checkpoint (reported).
-- [x] A06.2-R1 signature-policy checkpoint (reported).
-- [x] A07.1 private recovery rehearsal (reported).
-- [x] A07.2 package-level rollback rehearsal (reported).
-- [x] A07.3 local download and removal checkpoint (accepted as reported).
-- [ ] Independently review the underlying Android device evidence.
-- [ ] Proposed: A08.1 Android release preparation and dependency inventory (not started).
-- [ ] Resolve the Arch Linux ARM package recipe provenance discrepancy.
-- [ ] Complete renderer edge-case coverage and regression tests.
-- [ ] Validate reproducible AArch64 packaging, signatures, repository metadata and HTTPS transport.
-- [ ] Validate upgrade, interruption recovery and official rollback behavior in disposable roots.
-- [ ] Review release readiness before any permanent activation.
+- [x] A06.1-R3 private TCP fakeroot runtime.
+- [x] A06.1-R5 transactions and renderer tests.
+- [x] A06.2-R1 signature-policy tests.
+- [x] A07.1–A07.3 private recovery, rollback and signed loopback download/removal.
+- [x] A08.1–A08.2 dependency review and ARM64 build.
+- [x] A08.3–A08.3-R1 package 1.2-1 and release signing.
+- [x] A08.4-A–A08.4-B2 package audit, fail-closed revision 1.2-2 and isolated lifecycle tests.
+- [x] A08.5-A–A08.5-B-R2 preflight, hook review, verified backup and authorized native installation.
+- [x] A08.6 installed launchers, both styles, query/repository equivalence and official integrity checks.
 
-## Deferred scope: ThinkPad / x86_64
+## Follow-up research
 
-- [ ] Resume x86_64 development only after the Android edition reaches its functional milestone and a separate checkpoint is reconciled.
+- [ ] Capture controlled visual tests of both installed progress modes.
+- [ ] Independently review underlying Android evidence.
+- [ ] Resolve official ARM recipe provenance discrepancy.
+- [ ] Review and preserve packaging recipe and complete source/build inputs; establish reproducible build evidence.
+- [ ] Extend terminal rendering edge-case tests.
+- [ ] Validate native upgrade/downgrade, interruption recovery and full backup restoration in disposable environments.
+- [ ] Review HTTPS transport, repository metadata and key lifecycle if distribution is planned.
+- [ ] Review optional stealth-pacman launcher for inclusion in a future signed package.
 
-## Upstream contribution
+## ThinkPad / x86_64
 
-- [ ] Clean up the patch against a verified upstream revision.
-- [ ] Complete code review and automated tests.
-- [ ] Submit an upstream proposal only after separate review and explicit publication authorization.
+- [ ] Reconcile current ThinkPad checkpoint and dependencies; plan a separate isolated build and validation.
+- [ ] Obtain authorization for any privileged native deployment.
 
-No roadmap item implies a production deployment or authorizes changes to the live system.
+## Upstream and distribution
+
+- [ ] Clean up the patch against a verified upstream revision and complete automated tests.
+- [ ] Review license and source-distribution obligations before binary distribution.
+- [ ] Obtain separate authorization for any public release or upstream submission.
+
+No roadmap item authorizes system changes. Android A08.6 is a reported functional milestone, not a general compatibility or public release certification. See [deployment](docs/ANDROID_RELEASE.md).
