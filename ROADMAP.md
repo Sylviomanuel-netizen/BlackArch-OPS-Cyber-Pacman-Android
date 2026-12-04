@@ -9,7 +9,7 @@
 - [x] A07.2 package-level rollback rehearsal (reported).
 - [x] A07.3 local download and removal checkpoint (accepted as reported).
 - [ ] Independently review the underlying Android device evidence.
-- [ ] A08.1 Android release preparation and dependency inventory.
+- [ ] Proposed: A08.1 Android release preparation and dependency inventory (not started).
 - [ ] Resolve the Arch Linux ARM package recipe provenance discrepancy.
 - [ ] Complete renderer edge-case coverage and regression tests.
 - [ ] Validate reproducible AArch64 packaging, signatures, repository metadata and HTTPS transport.
