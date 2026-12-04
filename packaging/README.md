@@ -6,7 +6,7 @@
 - No production package or installer is published.
 - Laboratory binaries and synthetic packages are not release artifacts.
 - The exact official ARM recipe provenance discrepancy remains unresolved.
-- A08.1 is the planned Android release-preparation checkpoint; it is not marked complete.
+- A08.1 remains proposed and has not started.
 
 ## Release gates
 
