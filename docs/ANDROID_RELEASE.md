@@ -1,0 +1,91 @@
+# Android AArch64 deployment | Cyber Pacman V1.2-2
+
+**Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Final checkpoint: A08.6. This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
+
+## Installed commands
+
+| Command | Purpose |
+|---|---|
+| `pacman` | Original system package manager |
+| `cyber-pacman` | CyberProgress frontend |
+| `cyber-pacman-conf` | Patched configuration inspector |
+| `CYBER_PACMAN_STYLE=stealth cyber-pacman` | StealthMatrix frontend |
+| `stealth-pacman` | Optional local convenience launcher, reported working by the operator; not included in the signed package |
+
+Read-only checks after installation:
+
+~~~bash
+pacman -Q blackarch-ops-cyber-pacman
+cyber-pacman --version
+cyber-pacman-conf CyberProgress
+CYBER_PACMAN_STYLE=stealth cyber-pacman-conf StealthMatrix
+CYBER_PACMAN_STYLE=stealth cyber-pacman -Q pacman
+~~~
+
+For an independently authorized full-system upgrade, the equivalent commands are `sudo cyber-pacman -Syu` (CyberProgress) and `sudo CYBER_PACMAN_STYLE=stealth /usr/bin/cyber-pacman -Syu` (StealthMatrix). If the optional launcher exists, `sudo /usr/local/bin/stealth-pacman -Syu` is equivalent to the latter. These are real package upgrades, not animation previews. Do not execute them merely to test appearance. Upgrade of Pacman/libalpm may invalidate the compatibility baseline. Use official Pacman explicitly for system maintenance and reassess compatibility afterward.
+
+## Configuration and installed layout
+
+Both modes include the existing /etc/pacman.conf, then enable Color and their custom directive in separate files. Do not add custom directives to the official configuration.
+
+| Installed path | Role |
+|---|---|
+| /usr/bin/cyber-pacman | Compatibility-checking launcher |
+| /usr/bin/cyber-pacman-conf | Configuration launcher |
+| /usr/lib/blackarch-ops/cyber-pacman/pacman | Patched AArch64 frontend |
+| /usr/lib/blackarch-ops/cyber-pacman/pacman-conf | Patched inspector |
+| /usr/share/blackarch-ops/cyber-pacman/ABI-SHA256.txt | Recorded compatibility hashes |
+| /usr/share/blackarch-ops/cyber-pacman/PROVENANCE.txt | Provenance record |
+| /usr/share/blackarch-ops/cyber-pacman/cyber.conf | CyberProgress configuration |
+| /usr/share/blackarch-ops/cyber-pacman/stealth.conf | StealthMatrix configuration |
+| /usr/share/licenses/blackarch-ops-cyber-pacman/COPYING | License notice |
+
+The optional /usr/local/bin/stealth-pacman launcher is outside package ownership. It selects the stealth environment value and executes /usr/bin/cyber-pacman. Its creation was reported successful by the operator, but no separate integrity transcript was supplied.
+
+## Package and trust
+
+- Package: blackarch-ops-cyber-pacman-1.2-2-aarch64.pkg.tar.gz; installed size approximately 0.38 MiB.
+- Pacman frontend 7.1.0, libalpm 16.0.1; installed official pacman package 7.1.0.r9.g54d9411-4.
+- Runtime dependencies: pacman, glibc, libarchive, bash, coreutils.
+- Independent Ed25519 release signature; detached signature and checksum manifest verified on device.
+- Public release-key fingerprint: `535B10972E173E580C01E14033774CA5474ACCAC`.
+- Revision 1.2-2 preserves the previously compiled binaries and removes automatic fallback to official Pacman; compatibility mismatch stops with exit 78. Unsupported style exits 1.
+- The compatibility check is not a security sandbox or a guarantee against concurrent upgrades.
+- Native installation used official Pacman, a root-owned staging directory, a separate single-key trust store, strict local signature policy, and a repository-free temporary configuration. Dependency checks and original hooks were active. No -dd, --overwrite or signature bypass in the native transaction.
+
+## Deployment checkpoints
+
+| Phase | Reported outcome |
+|---|---|
+| A08.1–A08.2 | Dependencies reviewed; 295/295 build tasks; AArch64 PIE, full RELRO, NX; official libalpm linkage |
+| A08.3 / A08.3-R1 | Private staging, package 1.2-1 and detached signature |
+| A08.4-A | Signature, tamper rejection, payload inventory, ownership, permissions and repo/query equivalence |
+| A08.4-B1 | Signed revision 1.2-2; fail-closed regression passed; original compiled binaries unchanged |
+| A08.4-B2 | Unsigned input rejected; private install, upgrade, removal, reinstall and final removal passed |
+| A08.5-A / A-R1–R3 | Nine paths checked; 43 hooks reviewed; 3 potential matches reviewed; recovery archive compared to live files (~38 MiB) |
+| A08.5-B / B-R1 | Safe stops before transaction: repository key absent from private keyring, then equivalent DBPath spelling difference |
+| A08.5-B-R2 | Native installation completed; 2 post-transaction hooks ran; 9/9 payload files matched; 19 package entries, 0 altered; inventory gained only Cyber Pacman |
+| A08.6 | Installed launchers, both style directives, all five repo names, query equivalence, invalid style rejection and official hashes passed |
+
+The two hooks that ran were systemd ConditionNeedsUpdate marking and BlackArch menu generation. Final checks reported no unexpected menu entries.
+
+## Recovery
+
+For authorized removal, first review the package transaction and removal hook, ensure no concurrent package manager activity, then use official Pacman:
+
+~~~bash
+sudo /usr/bin/pacman -R blackarch-ops-cyber-pacman
+~~~
+
+Confirm only the intended package. Verify the nine owned files are absent and original Pacman/libalpm/configuration are unchanged. The optional local launcher is not removed by Pacman; review it separately before any authorized removal. A versioned recovery archive of the local package DB and official files was compared with live files before installation; full restoration has not been rehearsed. Never overwrite a live package DB with a backup without filesystem reconciliation and separate authorization.
+
+## Limits and next steps
+
+- Evidence is operator-supplied terminal output, not an independent forensic review. Final installed-mode validation checked configuration and queries, not live visual animation in both modes.
+- Laboratory rendering and signed loopback HTTP tests passed earlier; HTTPS transport, broader terminal coverage, native upgrade/downgrade and interruption recovery remain open.
+- Exact official ARM recipe provenance remains unresolved; no reproducible-build claim.
+- The repository contains source patch and documentation, not the signed package, full source checkout, reviewed packaging recipe or release key files. The fingerprint is informational, not a trust distribution mechanism.
+- No independent before/after official keyring comparison was performed. The deployment used an isolated keyring by design. Pre-existing sandbox-disable options were preserved, not introduced.
+- ThinkPad x86_64 remains pending separate planning and authorization. No upstream submission or public binary release is claimed.
+
+See [checkpoints](CHECKPOINTS.md), [provenance](PROVENANCE.md), [security](../SECURITY.md) and [packaging](../packaging/README.md).
