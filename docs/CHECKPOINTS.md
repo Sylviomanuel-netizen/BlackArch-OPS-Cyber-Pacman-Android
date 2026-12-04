@@ -16,7 +16,7 @@
 - A07.3 was accepted as reported.
 - The repository records the checkpoint summaries, not the raw logs or a forensic device image.
 - Independent review of the underlying test evidence remains pending.
-- A08.1 release preparation is a planned next Android research checkpoint, not a completed result.
+- A08.1 remains a proposed Android research checkpoint. It has not started and is not a completed result.
 - Android AArch64 remains the active authorized scope.
 - ThinkPad / x86_64 work remains deferred until the Android edition is functional.
 - No production release or upstream submission is claimed.
