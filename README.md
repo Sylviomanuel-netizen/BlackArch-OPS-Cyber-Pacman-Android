@@ -1,0 +1,119 @@
+![BLACKARCH OPS | Cyber Pacman](assets/cyber-pacman-banner.svg)
+
+<h1 align="center">BlackArch OPS | Cyber Pacman</h1>
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
+
+<p align="center">
+  <a href="https://blackarch.org/"><img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127"></a>
+  <a href="https://archlinux.org/"><img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127"></a>
+  <a href="https://gitlab.archlinux.org/pacman/pacman"><img alt="Pacman" src="https://img.shields.io/badge/Pacman-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127"></a>
+  <img alt="AArch64 research" src="https://img.shields.io/badge/AArch64-ANDROID_RESEARCH-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
+  <img alt="C language" src="https://img.shields.io/badge/C-101015?style=for-the-badge&amp;logo=c&amp;logoColor=E82127">
+  <img alt="GPL-2.0-or-later" src="https://img.shields.io/badge/GPL-2.0--or--later-101015?style=for-the-badge&amp;logo=gnu&amp;logoColor=E82127">
+</p>
+
+[English](README.md) · [Español](README.es.md) · [BLACKARCH OPS profile](https://github.com/Sylviomanuel-netizen)
+
+Independent research into optional Pacman terminal progress-rendering modes: **CyberProgress** and **StealthMatrix**. The current snapshot preserves a four-file downstream patch and documents reported AArch64 Android laboratory validation.
+
+> **RESEARCH ONLY · ISOLATION FIRST:** This repository is not an installer, production package, or official Arch Linux / BlackArch release. Do not apply the experimental patch to a live package manager. All reported transactions used private laboratory roots; no global installation is reported.
+
+## Project at a glance
+
+| **FIELD** | **DETAILS** |
+|:---|:---|
+| Project | Cyber Pacman V1.2 research snapshot |
+| Upstream project | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
+| Current research target | AArch64 / BlackArch Android |
+| Current checkpoint | A07.3 accepted as reported |
+| Patch scope | Four Pacman frontend files; 66 insertions and 3 deletions |
+| Library boundary | This patch does not modify libalpm |
+| x86_64 / ThinkPad | Deferred until the Android edition reaches its functional milestone |
+| Release status | No production release; no upstream submission |
+| Evidence status | Owner-supplied terminal transcripts; independent device-evidence review pending |
+
+## 01 / Features
+
+| **MODE** | **RENDERING** | **BEHAVIOR** |
+|:---|:---|:---|
+| **CyberProgress** | ▓ filled · ▒ remaining · ◆ marker | Red/grey cyber progress treatment when terminal width and Unicode support permit |
+| **StealthMatrix** | · cells · ◆ marker | Minimal matrix-style progress treatment; takes priority over CyberProgress |
+| **ASCII fallback** | # filled · - remaining · > marker | Used when the required Unicode glyph widths are unavailable |
+| **NoProgressBar** | No progress bar | Existing Pacman behavior; suppresses progress display |
+
+Illustrative preview only:
+
+~~~text
+CyberProgress  [▓▓▓▓▓▓▓◆▒▒▒▒▒▒]  50%
+StealthMatrix  [·······◆······]  50%
+~~~
+
+These examples are not captured screenshots. Color output depends on Pacman's color setting; Unicode rendering depends on terminal glyph-width checks. See [Rendering behavior](docs/RENDERING.md).
+
+## 02 / Technical modules
+
+| **MODULE** | **DOCUMENTATION** | **PURPOSE** |
+|:---|:---|:---|
+| **01 / Architecture** | [Architecture](docs/ARCHITECTURE.md) | Patch boundaries, configuration parsing and renderer flow |
+| **02 / Android lab** | [Android laboratory](docs/ANDROID_LAB.md) | AArch64 test scope and isolation model |
+| **03 / Rendering** | [Rendering matrix](docs/RENDERING.md) | Glyphs, colors, precedence and fallback behavior |
+| **04 / Checkpoints** | [Research checkpoints](docs/CHECKPOINTS.md) | Reported test results and limitations |
+| **05 / Provenance** | [Source provenance](docs/PROVENANCE.md) | Upstream anchors, patch identity and unresolved recipe discrepancy |
+| **06 / Packaging** | [Packaging status](packaging/README.md) | Release blockers and package boundaries |
+| **07 / Tests** | [Test inventory](tests/README.md) | Completed laboratory exercises and pending coverage |
+
+## 03 / Reported validation
+
+The following results are transcribed from operator-provided terminal output. They have not been independently reproduced or forensically reviewed from the Android device.
+
+| **CHECKPOINT** | **REPORTED RESULT** |
+|:---|:---|
+| A06.1-R3 | Private TCP fakeroot runtime; simulated UID 0 while kernel UID remained 1001; successful bind/listen on 127.0.0.1; original system files unchanged |
+| A06.1-R5 | 6/6 transactions; 12/12 package installations; 6/6 progress-rendering checks; NoProgressBar produced zero captured progress frames |
+| A06.2-R1 | Trusted package accepted; unsigned, tampered and untrusted-signature packages rejected; zero rejected packages installed |
+| A07.1 | Official recovery package signature verified; activation and rollback rehearsed in a private laboratory |
+| A07.2 | Official Pacman package installed and reinstalled in a private root; original payload and saved configuration verified |
+| A07.3 | 2/2 signed local-HTTP download/install/removal cycles; custom glyph and ANSI color output observed; temporary loopback server stopped |
+
+**Important test boundaries:** A07.3 used a temporary HTTP server bound to loopback, not a production HTTPS repository. A07.2 used **-dd** and **--noscriptlet** in an empty laboratory root, so it does not establish dependency-resolution or scriptlet behavior. The private fakeroot helper is not a security sandbox and is not part of the Pacman patch.
+
+See the complete [checkpoint record](docs/CHECKPOINTS.md).
+
+## 04 / Security and release status
+
+- The original system /usr/bin/pacman, /usr/bin/pacman-conf and /etc/pacman.conf were checked against recorded hashes in the supplied test transcripts.
+- The patch is a frontend experiment; it does not replace libalpm or provide package-signing infrastructure.
+- Signature-policy tests were performed with isolated keyrings and test packages.
+- No production package, installer, executable release, or permanent system activation is included.
+- The exact official ARM package recipe provenance remains unresolved. This is an open verification issue, not evidence of malicious activity.
+- Android AArch64 remains the authorized active research scope. ThinkPad/x86_64 work is deferred until the Android edition is functional.
+
+Read [SECURITY.md](SECURITY.md), [source provenance](docs/PROVENANCE.md), and the [roadmap](ROADMAP.md) before reusing any artifact.
+
+## 05 / Source patch
+
+The preserved patch is [patches/cyber-pacman-v1.2.patch](patches/cyber-pacman-v1.2.patch).
+
+From the repository root, verify its recorded digest:
+
+~~~bash
+sha256sum -c SHA256SUMS
+~~~
+
+Expected SHA-256:
+
+~~~text
+5a5c4866bc78b50fd1e8ba2944543f24b087ba5cb0ce23b52987fdda326de884  patches/cyber-pacman-v1.2.patch
+~~~
+
+This initial snapshot does not include a complete upstream source checkout, a validated PKGBUILD, production binaries, signing keys, or raw device logs. A matching patch digest establishes file identity only; it does not prove build reproducibility or upstream compatibility.
+
+## 06 / References and independence
+
+[Pacman upstream](https://gitlab.archlinux.org/pacman/pacman) · [Pacman contribution guide](https://pacman.archlinux.page/submitting-patches.html) · [Arch Linux](https://archlinux.org/) · [BlackArch](https://blackarch.org/) · [GNU GPL](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
+
+This is an independent research project. It is not affiliated with, endorsed by, or an official distribution of Arch Linux, Arch Linux ARM, BlackArch or the Pacman maintainers. Preserve upstream copyright and license notices when redistributing derived source.
+
+**BLACKARCH OPS | Research. Render. Verify. Preserve.**
+
+[BLACKARCH OPS profile](https://github.com/Sylviomanuel-netizen) · [Hydra Lab](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Hydra-Lab) · [Traffic Ops](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Traffic-Ops) · [SimpleX](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-SimpleX)
