@@ -2,31 +2,31 @@
 
 ## Reported completed exercises
 
-| **TEST AREA** | **CHECKPOINT** | **REPORTED OUTCOME** |
-|:---|:---|:---|
-| Private fakeroot TCP runtime | A06.1-R3 | Simulated ownership; real kernel UID unchanged; loopback bind/listen |
-| Transaction and installation | A06.1-R5 | 6/6 transactions; 12/12 package installation operations |
-| Progress rendering | A06.1-R5 | 6/6 style checks; zero progress frames with NoProgressBar |
+| Test area | Checkpoint | Reported outcome |
+|---|---|---|
+| Private TCP fakeroot | A06.1-R3 | Simulated UID 0; real UID unchanged; loopback bind/listen |
+| Transactions and rendering | A06.1-R5 | 6/6 transactions, 12/12 installs, 6/6 rendering checks; NoProgressBar zero frames |
 | Signature policy | A06.2-R1 | Trusted accepted; unsigned, altered and untrusted rejected |
-| Recovery rehearsal | A07.1 | Official package authentication and private-root rollback rehearsal |
-| Package-level rollback | A07.2 | Official package restored in a private root |
-| Download and removal | A07.3 | 2/2 signed local-HTTP download/install/removal cycles |
+| Recovery rehearsal | A07.1–A07.2 | Official package authentication and private-root rollback |
+| Download and removal | A07.3 | 2/2 signed local-HTTP cycles |
+| Build and package hardening | A08.1–A08.4-A | 295/295 build tasks; PIE, RELRO, NX; signed payload validated |
+| Compatibility gate | A08.4-B1 | Both launchers reject simulated mismatch with exit 78 |
+| Package lifecycle | A08.4-B2 | Unsigned rejected; private install, upgrade, removal and reinstall passed |
+| Native deployment | A08.5-B-R2 | Dependencies, signatures and hooks active; 9/9 payload files verified; 19 entries, 0 altered |
+| Installed frontend | A08.6 | Both mode directives, full query and repository equivalence, invalid style rejection; official checksums matched |
 
-All outcomes are based on operator-provided transcripts and have not been independently reproduced for this publication.
+All outcomes are operator-supplied transcripts, not independently reproduced tests. Earlier private-root transactions intentionally omitted dependencies or scriptlets in specific fixtures; the native installation did not.
 
-## Pending test coverage
+## Pending coverage
 
-- Narrow terminal widths and terminal resize behavior.
-- Unicode wcwidth differences across terminals, fonts and locales.
-- Color enabled/disabled and redirected/non-interactive output.
-- ASCII fallback and missing glyph behavior.
-- Simultaneous option settings and precedence regression tests.
-- Package upgrades, downgrades and interrupted transactions.
-- Dependency resolution and scriptlet behavior in a disposable full root.
-- HTTPS transport, repository metadata and keyring lifecycle.
-- Clean reproducible AArch64 packaging and complete provenance.
-- x86_64 testing after the Android milestone is complete.
+- Controlled visual capture of both installed launcher animations.
+- Narrow terminals, resize, locale/font width, no-color and redirected output.
+- Complete ASCII fallback, simultaneous option and precedence regressions.
+- Native upgrade/downgrade, interruption recovery and full restoration rehearsal.
+- HTTPS repository transport, metadata and keyring lifecycle.
+- Independent reproducible AArch64 build and provenance review.
+- Separate x86_64 tests after planning and authorization.
 
 ## Evidence policy
 
-Do not publish raw device logs, internal file paths, account identifiers, IP addresses, private keys, signing tokens or internal Central Command records. Publish sanitized, reproducible summaries only.
+Do not publish raw device logs, internal research paths, account identifiers, IP addresses, private keys, signing tokens or internal Central Command records. Use sanitized summaries only. See [checkpoints](../docs/CHECKPOINTS.md) and [deployment](../docs/ANDROID_RELEASE.md).
