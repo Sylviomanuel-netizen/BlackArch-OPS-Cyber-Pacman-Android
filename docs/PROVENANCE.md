@@ -7,7 +7,7 @@
 - Reported Android downstream reference tree: b63e8a7adb1b6c969d1171822fc7010045a970db
 - Reported candidate tree: e7828313444e3563e30d71c4f4fa1225f018b104
 
-The identifiers above are recorded as source-tree identifiers in the research notes, not release commit identifiers.
+The reported upstream anchor is a commit identifier; the downstream reference and candidate identifiers are Git tree object IDs, not commit IDs. A10.2-B2 independently calculated the local archive's Git tree ID from its contents in memory (operator-reported), matching the historical upstream record: `9dc1e247c594720387187fb50ef709c87a4ab4a3`. External confirmation that the official upstream commit points to that tree remains pending.
 
 ## Preserved patch
 
@@ -36,6 +36,25 @@ bc9cc8ad709ced9fdac85b779c867723ba3e5f8be4eccd3417d1b04bf852bf95
 ~~~
 
 The public recipe reference was recorded as commit 9234c345c2af760eaf12b7f50d41a689bef1743f. The discrepancy remains unresolved. It is a provenance verification item, not evidence of malicious tampering.
+
+## A10.2-B3 / Local source lineage
+
+| Step | Tree ID | Reported result |
+|---|---|---|
+| Upstream archive | `9dc1e247c594720387187fb50ef709c87a4ab4a3` | PASS |
+| Apply combined ARM64 distribution patch | `b63e8a7adb1b6c969d1171822fc7010045a970db` | PASS |
+| Apply Cyber Pacman patch | `e7828313444e3563e30d71c4f4fa1225f018b104` | PASS |
+| Reverse Cyber Pacman patch | `b63e8a7adb1b6c969d1171822fc7010045a970db` | PASS |
+| Reverse combined distribution patch | `9dc1e247c594720387187fb50ef709c87a4ab4a3` | PASS |
+
+- Historical upstream TAR SHA-256: `49e9f94553e8d3589830e2023ac0f536389cc01356a349236ea45770d482940f`.
+- Combined ARM64 distribution patch SHA-256: `ace5cfc6bce3ef873c70d59e94a7ea762e756ae795279c92f4fb48b0bdba0b9f`.
+- Patch-chain evidence manifest SHA-256: `3cc4e45457d2aa5da6fac6358d8fb2a753e5fa3f64bdf016150f257887844e71`.
+- The local upstream archive had 824 regular files and six symlinks; 830 Git blob entries. The reference and candidate each had 831. Combined distribution patch changed exactly 11 paths, Cyber Pacman patch exactly four.
+- All five tree IDs and both reversals matched; original inputs and system integrity checks passed. The seven constituent distribution patches were not replayed individually.
+- Four GPL COPYING copies (archive, release source, recipe and installed file) shared SHA-256 `ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6`. Original notices were present in all four modified frontend files. This is not a completed GPL compliance audit.
+- Historical embedded PROVENANCE.txt predates native installation and says deployment was not executed. This statement is historical, superseded by the reported A08.5-B-R2 and A08.6 deployment checkpoints. The signed package is not rewritten.
+- A10.2-B4: external upstream commit/tree authentication proposed, not yet authorized. Exact official ARM PKGBUILD discrepancy remains unresolved.
 
 ## Signed Android deployment
 
