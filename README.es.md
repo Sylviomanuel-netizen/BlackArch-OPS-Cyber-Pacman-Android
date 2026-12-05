@@ -16,7 +16,7 @@
 
 Investigación independiente de dos estilos opcionales de progreso para la terminal de Pacman: **CyberProgress** y **StealthMatrix**. Este repositorio conserva un parche downstream de cuatro archivos y documenta la instalación nativa firmada V1.2-2 en BlackArch Android AArch64.
 
-> **ANDROID AARCH64 · OPERATIVO (REPORTADO):** A08.6 completado en el chroot Android del operador; A09 (validación y recuperación), A10.1 (reproducibilidad local) y A10.2-B3 (trazabilidad fuente) completados según lo reportado. Pacman original permanece intacto. Este repositorio privado documenta la instalación; no distribuye un instalador ni un lanzamiento oficial.
+> **ANDROID AARCH64 · OPERATIVO (REPORTADO):** A08.6 completado en el chroot Android del operador; A09 (validación y recuperación), A10.1 (reproducibilidad local) y A10.2-B4 (identidad upstream y trazabilidad fuente) completados según lo reportado. Pacman original permanece intacto. Este repositorio privado documenta la instalación; no distribuye un instalador ni un lanzamiento oficial.
 
 ## Resumen del proyecto
 
@@ -25,7 +25,7 @@ Investigación independiente de dos estilos opcionales de progreso para la termi
 | Proyecto | Cyber Pacman V1.2-2 |
 | Proyecto upstream | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Objetivo activo | AArch64 / BlackArch Android |
-| Último checkpoint | A10.2-B3 completado según lo reportado |
+| Último checkpoint | A10.2-B4 completado según lo reportado |
 | Alcance del parche | Cuatro archivos del frontend; 66 inserciones y 3 eliminaciones |
 | Límite de biblioteca | Este parche no modifica libalpm |
 | x86_64 / ThinkPad | Pendiente de planificación y autorización separadas |
@@ -102,7 +102,7 @@ Los resultados siguientes proceden de transcripciones de terminal aportadas por 
 | A10.1-D3 | 20/22 entradas del archivo idénticas en atributos y contenido comparados; diferencias en BUILDINFO y MTREE; archivo completo no idéntico byte por byte |
 | A10.2-B3 | 5/5 identidades Git exactas; parches de distribución y Cyber Pacman aplicados y revertidos en aislamiento |
 
-La reproducibilidad local y la trazabilidad del código se demostraron según los resultados aportados, para el entorno examinado. Autenticación upstream externa, revisión independiente de la evidencia, cumplimiento GPL y auditoría final pendientes. ThinkPad permanece pausado y la distribución pública en HOLD.
+La reproducibilidad local y la trazabilidad del código se demostraron según los resultados aportados, para el entorno examinado. A10.2-B4 confirmó la coincidencia del commit y árbol recuperados mediante HTTPS oficial; no se encontró firma incorporada. Revisión independiente de la evidencia, cumplimiento GPL y auditoría final pendientes. ThinkPad permanece pausado y la distribución pública en HOLD.
 
 Consulta el [registro completo de checkpoints](docs/CHECKPOINTS.md), [reproducibilidad](docs/REPRODUCIBILITY.md) y [recuperación](docs/RECOVERY.md).
 
