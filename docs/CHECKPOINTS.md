@@ -26,16 +26,41 @@
 
 See [Android deployment](ANDROID_RELEASE.md) for limitations and operational usage.
 
+## A09 / Native regression and recovery
+
+| Phase | Reported outcome | Boundary |
+|---|---|---|
+| A09.1 | Official ABI hash checks; 19 package entries, zero altered; configuration differs from historical backup in ILoveCandy setting | Origin of config difference unconfirmed |
+| A09.2 | Both installed frontends used in isolated signed-fixture PTY transactions; CyberProgress and StealthMatrix distinct glyph counts and completion frames | Private laboratory, direct frontend execution |
+| A09.3 | Widths 40/60/120, locale and color fallback, precedence, NoProgressBar, noninteractive output and dynamic resizing; 20/20 reported regression transactions and 40/40 payload checks | 40-column text may exceed terminal width; no universal rendering certification |
+| A09.4 | Cancellation and SIGINT at confirmation, stale-lock tests, consistency detection/restoration, signed revision lifecycle and selective backup restore passed | Not mid-write interruption, full OS recovery or live rollback |
+
+See [Recovery](RECOVERY.md).
+
+## A10 / Reproducibility and source lineage
+
+| Phase | Reported outcome | Boundary |
+|---|---|---|
+| A10.1-A–B3 | Recovered toolchain and recipe; 831 source entries matched; historical staging matched both signed binaries | Exact official ARM recipe discrepancy open |
+| A10.1-C1-R1–C3 | Manifest ordering reconciled; 57/57 clean build tasks; raw and final binary pairs 2/2 byte-identical | Same Android environment; no independent third-party reproduction |
+| A10.1-D1–D3 | Independent local package generation; 9/9 payloads; 22 archive entries in same order, 20 identical; differences isolated to BUILDINFO and its MTREE record | Full archive NOT byte-identical |
+| A10.2-A–B2 | Patch and reference checksums, reverse applicability, 830 upstream blob entries, four identical GPL license copies | Local archive identity, not external authentication |
+| A10.2-B3 | Five exact Git tree matches; combined ARM64 distribution patch scope 11 paths; Cyber Pacman scope four paths; both transformations reversible | Individual seven distribution patch transitions not replayed; upstream external authentication pending |
+
+See [Reproducibility](REPRODUCIBILITY.md) and [Provenance](PROVENANCE.md).
+
 ## Acceptance and publication state
 
 - A07.3 was accepted as reported.
 - The repository records the checkpoint summaries, not the raw logs or a forensic device image.
 - Independent review of the underlying test evidence remains pending.
 - A08.1 through A08.6 are complete as reported, including authorized native installation.
+- Latest checkpoint: A10.2-B3 complete as reported. A10.2-B4 external authentication is proposed, not yet authorized.
+- GPL compliance and A10.3 final audit are pending; public release remains HOLD.
 - Android AArch64 remains the active authorized scope.
 - ThinkPad / x86_64 work remains pending separate planning and authorization.
 - No public binary release or upstream submission is claimed.
 
 ## Interpretation
 
-A passing laboratory transaction is evidence for that fixture and configuration only. It does not establish general package-manager compatibility, production safety, update reliability, HTTPS security, build reproducibility or upstream acceptance.
+A passing laboratory transaction is evidence for that fixture and configuration only. It does not establish general package-manager compatibility, production safety, update reliability, HTTPS security, universal build reproducibility or upstream acceptance. The narrower local reproducibility result is documented separately in A10.1.
