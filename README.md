@@ -16,7 +16,7 @@
 
 Independent research into optional Pacman terminal progress-rendering modes: **CyberProgress** and **StealthMatrix**. The repository preserves a four-file downstream patch and documents the signed V1.2-2 native deployment on BlackArch Android AArch64.
 
-> **ANDROID AARCH64 · OPERATIONAL (REPORTED):** A08.6 passed on the operator's Android chroot; A09 validation and recovery, A10.1 local reproducibility and A10.2-B3 source lineage checks are now complete as reported. The original Pacman remains intact. This private repository documents the deployment; it does not distribute an installer or an official Arch Linux / BlackArch release.
+> **ANDROID AARCH64 · OPERATIONAL (REPORTED):** A08.6 passed on the operator's Android chroot; A09 validation and recovery, A10.1 local reproducibility and A10.2-B4 upstream identity and source lineage checks are now complete as reported. The original Pacman remains intact. This private repository documents the deployment; it does not distribute an installer or an official Arch Linux / BlackArch release.
 
 ## Project at a glance
 
@@ -25,7 +25,7 @@ Independent research into optional Pacman terminal progress-rendering modes: **C
 | Project | Cyber Pacman V1.2-2 |
 | Upstream project | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Current research target | AArch64 / BlackArch Android |
-| Current checkpoint | A10.2-B3 complete as reported |
+| Current checkpoint | A10.2-B4 complete as reported |
 | Patch scope | Four Pacman frontend files; 66 insertions and 3 deletions |
 | Library boundary | This patch does not modify libalpm |
 | x86_64 / ThinkPad | Pending separate planning and authorization |
@@ -102,7 +102,7 @@ The following results are transcribed from operator-provided terminal output. Th
 | A10.1-D3 | 20/22 archive entries identical for tested attributes/content; only BUILDINFO and MTREE differ; complete archive not byte-identical |
 | A10.2-B3 | 5/5 exact Git tree checkpoints; distribution and Cyber Pacman patches applied and reversed in isolation |
 
-Local reproducibility and source lineage are established as reported for the examined environment. External upstream authentication, independent device-evidence review, GPL compliance and final release audit remain pending. ThinkPad remains deferred and public distribution is on HOLD.
+Local reproducibility and source lineage are established as reported for the examined environment. A10.2-B4 matched the official HTTPS-fetched commit and tree; no embedded commit signature was found. Independent device-evidence review, GPL compliance and final release audit remain pending. ThinkPad remains deferred and public distribution is on HOLD.
 
 See the complete [checkpoint record](docs/CHECKPOINTS.md), [reproducibility report](docs/REPRODUCIBILITY.md) and [recovery report](docs/RECOVERY.md).
 
