@@ -16,7 +16,7 @@
 
 Independent research into optional Pacman terminal progress-rendering modes: **CyberProgress** and **StealthMatrix**. The repository preserves a four-file downstream patch and documents the signed V1.2-2 native deployment on BlackArch Android AArch64.
 
-> **ANDROID AARCH64 · OPERATIONAL (REPORTED):** A08.6 passed on the operator's Android chroot. The original Pacman remains intact. This private repository documents the deployment; it does not distribute an installer or an official Arch Linux / BlackArch release.
+> **ANDROID AARCH64 · OPERATIONAL (REPORTED):** A08.6 passed on the operator's Android chroot; A09 validation and recovery, A10.1 local reproducibility and A10.2-B3 source lineage checks are now complete as reported. The original Pacman remains intact. This private repository documents the deployment; it does not distribute an installer or an official Arch Linux / BlackArch release.
 
 ## Project at a glance
 
@@ -25,7 +25,7 @@ Independent research into optional Pacman terminal progress-rendering modes: **C
 | Project | Cyber Pacman V1.2-2 |
 | Upstream project | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Current research target | AArch64 / BlackArch Android |
-| Current checkpoint | A08.6 complete as reported |
+| Current checkpoint | A10.2-B3 complete as reported |
 | Patch scope | Four Pacman frontend files; 66 insertions and 3 deletions |
 | Library boundary | This patch does not modify libalpm |
 | x86_64 / ThinkPad | Pending separate planning and authorization |
@@ -71,7 +71,9 @@ These examples are not captured screenshots. Color output depends on Pacman's co
 | **04 / Checkpoints** | [Research checkpoints](docs/CHECKPOINTS.md) | Reported test results and limitations |
 | **05 / Provenance** | [Source provenance](docs/PROVENANCE.md) | Upstream anchors, patch identity and unresolved recipe discrepancy |
 | **06 / Packaging** | [Packaging status](packaging/README.md) | Release blockers and package boundaries |
-| **07 / Tests** | [Test inventory](tests/README.md) | Completed laboratory exercises and pending coverage |
+| **07 / Tests** | [Test inventory](tests/README.md) | Laboratory exercises and coverage |
+| **08 / Reproducibility** | [Reproducibility report](docs/REPRODUCIBILITY.md) | Clean rebuild, final binary and package comparisons |
+| **09 / Recovery** | [Recovery report](docs/RECOVERY.md) | Cancellation, revision lifecycle and selective backup restoration |
 
 ## 03 / Reported validation
 
@@ -90,7 +92,19 @@ The following results are transcribed from operator-provided terminal output. Th
 
 **Important test boundaries:** A07.3 used a temporary HTTP server bound to loopback, not a production HTTPS repository. A07.2 used **-dd** and **--noscriptlet** in an empty laboratory root, so it does not establish dependency-resolution or scriptlet behavior. The private fakeroot helper is not a security sandbox and is not part of the Pacman patch.
 
-See the complete [checkpoint record](docs/CHECKPOINTS.md).
+### Latest research milestones (reported)
+
+| Checkpoint | Result |
+|---|---|
+| A09.2–A09.3 | Installed-mode visual validation and 20 isolated terminal regression transactions; 40/40 payload checks |
+| A09.4 | Cancellation, pre-commit interruption, stale-lock handling, revision lifecycle and selective recovery; 3,077 restored files and 1,008 historical DB records |
+| A10.1 | 831 source entries verified; 57/57 clean build tasks; 2/2 final binaries and 9/9 payloads byte-identical |
+| A10.1-D3 | 20/22 archive entries identical for tested attributes/content; only BUILDINFO and MTREE differ; complete archive not byte-identical |
+| A10.2-B3 | 5/5 exact Git tree checkpoints; distribution and Cyber Pacman patches applied and reversed in isolation |
+
+Local reproducibility and source lineage are established as reported for the examined environment. External upstream authentication, independent device-evidence review, GPL compliance and final release audit remain pending. ThinkPad remains deferred and public distribution is on HOLD.
+
+See the complete [checkpoint record](docs/CHECKPOINTS.md), [reproducibility report](docs/REPRODUCIBILITY.md) and [recovery report](docs/RECOVERY.md).
 
 ## 04 / Security and release status
 
