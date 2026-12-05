@@ -1,6 +1,6 @@
 # Android AArch64 deployment | Cyber Pacman V1.2-2
 
-**Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Final checkpoint: A08.6. This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
+**Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Native deployment checkpoint: A08.6. Latest research checkpoint: A10.2-B3 (reported). This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
 
 ## Installed commands
 
@@ -77,15 +77,15 @@ For authorized removal, first review the package transaction and removal hook, e
 sudo /usr/bin/pacman -R blackarch-ops-cyber-pacman
 ~~~
 
-Confirm only the intended package. Verify the nine owned files are absent and original Pacman/libalpm/configuration are unchanged. The optional local launcher is not removed by Pacman; review it separately before any authorized removal. A versioned recovery archive of the local package DB and official files was compared with live files before installation; full restoration has not been rehearsed. Never overwrite a live package DB with a backup without filesystem reconciliation and separate authorization.
+Confirm only the intended package. Verify the nine owned files are absent and original Pacman/libalpm/configuration are unchanged. The optional local launcher is not removed by Pacman; review it separately before any authorized removal. A versioned recovery archive of the local package DB and official files was compared with live files before installation; A09.4-E1 subsequently rehearsed selective restoration in a private copy: 3,077 regular files and 1,008 historical DB records, with a successful database consistency check. Full operating-system restoration has not been rehearsed. Never overwrite a live package DB with a backup without filesystem reconciliation and separate authorization.
 
 ## Limits and next steps
 
-- Evidence is operator-supplied terminal output, not an independent forensic review. Final installed-mode validation checked configuration and queries, not live visual animation in both modes.
-- Laboratory rendering and signed loopback HTTP tests passed earlier; HTTPS transport, broader terminal coverage, native upgrade/downgrade and interruption recovery remain open.
-- Exact official ARM recipe provenance remains unresolved; no reproducible-build claim.
+- Evidence is operator-supplied terminal output, not an independent forensic review. A08.6 checked configuration and queries; A09.2 subsequently exercised visual output using the installed frontends with isolated signed fixtures.
+- Laboratory rendering and signed loopback HTTP tests passed earlier; A09.3 added terminal-width, locale, color, precedence, noninteractive and resize coverage. A09.4 exercised signed revision upgrade/downgrade and pre-commit cancellation/interruption in isolated roots, not live-system lifecycle or mid-write recovery. HTTPS transport remains open.
+- Exact official ARM recipe provenance remains unresolved. A10.1 demonstrated local byte-identical reconstruction of both final binaries and all nine payloads; the full archive was not byte-identical. A10.2-B3 verified the local patch chain, not external upstream authenticity.
 - The repository contains source patch and documentation, not the signed package, full source checkout, reviewed packaging recipe or release key files. The fingerprint is informational, not a trust distribution mechanism.
 - No independent before/after official keyring comparison was performed. The deployment used an isolated keyring by design. Pre-existing sandbox-disable options were preserved, not introduced.
 - ThinkPad x86_64 remains pending separate planning and authorization. No upstream submission or public binary release is claimed.
 
-See [checkpoints](CHECKPOINTS.md), [provenance](PROVENANCE.md), [security](../SECURITY.md) and [packaging](../packaging/README.md).
+See [recovery](RECOVERY.md), [reproducibility](REPRODUCIBILITY.md), [checkpoints](CHECKPOINTS.md), [provenance](PROVENANCE.md), [security](../SECURITY.md) and [packaging](../packaging/README.md).
