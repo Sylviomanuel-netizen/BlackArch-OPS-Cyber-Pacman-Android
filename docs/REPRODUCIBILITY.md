@@ -49,7 +49,7 @@ SOURCE_DATE_EPOCH was set to 1796354162. The only differing entries under the te
 | Final binary reproduction | `fba49fd3bc81a3401f85e10d77152ee59f1db8fb968f143075ff4587c17eb526` |
 | Package reconstruction | `95f208f42fe7d6f83c368e133184cc857a580cf132a695cb6dba7ef3f3376815` |
 
-Evidence remains on the research device; no raw logs or binary packages are included. Seven compiler warnings about discarded const qualifiers were reported (six source locations); review remains pending. Official ARM recipe provenance, external upstream authentication, GPL compliance and public release authorization remain open.
+Evidence remains on the research device; no raw logs or binary packages are included. Seven compiler warnings about discarded const qualifiers were reported (six source locations); review remains pending. A10.2-B4 subsequently matched the official HTTPS-fetched commit and tree (see Provenance); no embedded signature found. Official ARM recipe provenance, GPL compliance and public release authorization remain open.
 
 [Checkpoints](CHECKPOINTS.md) · [Provenance](PROVENANCE.md) · [Recovery](RECOVERY.md) · [Español](../README.es.md)
 
