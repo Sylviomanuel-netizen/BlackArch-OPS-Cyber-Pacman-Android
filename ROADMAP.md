@@ -34,10 +34,10 @@
 ## Upstream and distribution
 
 - [x] A10.2-B3 local patch-chain reproduction: five exact tree IDs, both combined transformations reversible (reported).
-- [ ] A10.2-B4 external authentication of upstream commit/tree (separate authorization pending).
+- [x] A10.2-B4 official HTTPS upstream commit/tree identity match (reported); no embedded signature.
 - [ ] Review remaining compiler warnings and complete appropriate automated tests.
 - [ ] A10.3 final release audit.
 - [ ] Review license and source-distribution obligations before binary distribution.
 - [ ] Obtain separate authorization for any public release or upstream submission.
 
-No roadmap item authorizes system changes. Latest checkpoint A10.2-B3; A08.6 is a reported functional milestone, not a general compatibility or public release certification. See [deployment](docs/ANDROID_RELEASE.md).
+No roadmap item authorizes system changes. Latest checkpoint A10.2-B4; A08.6 is a reported functional milestone, not a general compatibility or public release certification. See [deployment](docs/ANDROID_RELEASE.md).
