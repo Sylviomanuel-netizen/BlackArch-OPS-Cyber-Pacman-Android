@@ -14,12 +14,15 @@
 
 ## Follow-up research
 
-- [ ] Capture controlled visual tests of both installed progress modes.
+- [x] A09.2 controlled visual tests of both installed progress modes in isolated fixtures.
 - [ ] Independently review underlying Android evidence.
 - [ ] Resolve official ARM recipe provenance discrepancy.
-- [ ] Review and preserve packaging recipe and complete source/build inputs; establish reproducible build evidence.
-- [ ] Extend terminal rendering edge-case tests.
-- [ ] Validate native upgrade/downgrade, interruption recovery and full backup restoration in disposable environments.
+- [x] A10.1 recover recipe, compare source inputs, clean rebuild and verify both final binaries plus all nine payloads (reported).
+- [ ] Full archive byte-identical reproduction in an equivalent historical environment, if pursued; current metadata differences documented.
+- [ ] Prepare and review complete corresponding source and build/install materials before distribution.
+- [x] A09.3 terminal width, locale, color, precedence, noninteractive and dynamic resize cases (reported).
+- [x] A09.4 isolated revision lifecycle, pre-commit interruption, stale-lock and consistency tests; selective backup restoration (reported).
+- [ ] Mid-write/power-loss recovery, full OS recovery and broader lifecycle coverage, if separately authorized.
 - [ ] Review HTTPS transport, repository metadata and key lifecycle if distribution is planned.
 - [ ] Review optional stealth-pacman launcher for inclusion in a future signed package.
 
@@ -30,8 +33,11 @@
 
 ## Upstream and distribution
 
-- [ ] Clean up the patch against a verified upstream revision and complete automated tests.
+- [x] A10.2-B3 local patch-chain reproduction: five exact tree IDs, both combined transformations reversible (reported).
+- [ ] A10.2-B4 external authentication of upstream commit/tree (separate authorization pending).
+- [ ] Review remaining compiler warnings and complete appropriate automated tests.
+- [ ] A10.3 final release audit.
 - [ ] Review license and source-distribution obligations before binary distribution.
 - [ ] Obtain separate authorization for any public release or upstream submission.
 
-No roadmap item authorizes system changes. Android A08.6 is a reported functional milestone, not a general compatibility or public release certification. See [deployment](docs/ANDROID_RELEASE.md).
+No roadmap item authorizes system changes. Latest checkpoint A10.2-B3; A08.6 is a reported functional milestone, not a general compatibility or public release certification. See [deployment](docs/ANDROID_RELEASE.md).
