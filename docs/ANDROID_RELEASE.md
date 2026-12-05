@@ -1,6 +1,6 @@
 # Android AArch64 deployment | Cyber Pacman V1.2-2
 
-**Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Native deployment checkpoint: A08.6. Latest research checkpoint: A10.2-B3 (reported). This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
+**Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Native deployment checkpoint: A08.6. Latest research checkpoint: A10.2-B4 (reported). This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
 
 ## Installed commands
 
@@ -83,7 +83,7 @@ Confirm only the intended package. Verify the nine owned files are absent and or
 
 - Evidence is operator-supplied terminal output, not an independent forensic review. A08.6 checked configuration and queries; A09.2 subsequently exercised visual output using the installed frontends with isolated signed fixtures.
 - Laboratory rendering and signed loopback HTTP tests passed earlier; A09.3 added terminal-width, locale, color, precedence, noninteractive and resize coverage. A09.4 exercised signed revision upgrade/downgrade and pre-commit cancellation/interruption in isolated roots, not live-system lifecycle or mid-write recovery. HTTPS transport remains open.
-- Exact official ARM recipe provenance remains unresolved. A10.1 demonstrated local byte-identical reconstruction of both final binaries and all nine payloads; the full archive was not byte-identical. A10.2-B3 verified the local patch chain, not external upstream authenticity.
+- Exact official ARM recipe provenance remains unresolved. A10.1 demonstrated local byte-identical reconstruction of both final binaries and all nine payloads; the full archive was not byte-identical. A10.2-B3 verified the local patch chain; A10.2-B4 matched the official HTTPS-fetched upstream commit and tree. No embedded commit signature found.
 - The repository contains source patch and documentation, not the signed package, full source checkout, reviewed packaging recipe or release key files. The fingerprint is informational, not a trust distribution mechanism.
 - No independent before/after official keyring comparison was performed. The deployment used an isolated keyring by design. Pre-existing sandbox-disable options were preserved, not introduced.
 - ThinkPad x86_64 remains pending separate planning and authorization. No upstream submission or public binary release is claimed.
