@@ -1,13 +1,14 @@
 # Changelog
 
-## V1.2-2 Android research documentation | A09–A10.2-B3
+## V1.2-2 Android research documentation | A09–A10.2-B4
 
 - Record native signed deployment (A08.5-B-R2/A08.6) and preserve original Pacman/libalpm boundaries.
 - A09.2–A09.3: isolated installed-mode visual tests and 20 terminal regression transactions, 40/40 payload checks.
 - A09.4: pre-commit cancellation and interruption, stale-lock and consistency exercises, signed revision lifecycle, selective restoration of 3,077 files and 1,008 DB records.
 - A10.1: clean 57-task rebuild, two raw and two staged binary matches, nine identical payloads. Full archive remains non-identical; BUILDINFO and dependent MTREE differences isolated.
 - A10.2-B3: local upstream archive tree identity, combined distribution patch and Cyber Pacman patch reversibility, five exact tree checkpoints; GPL license copies identical.
-- Preserve compiler warnings, official recipe discrepancy, external upstream authentication, GPL compliance, third-party review and final audit as open items.
+- A10.2-B4: official HTTPS upstream fetch, exact commit/tree identity and Git fsck passed; no embedded signature found.
+- Preserve compiler warnings, official recipe discrepancy, GPL compliance, third-party review and final audit as open items.
 - Documentation only; no binary release, upstream submission, source patch or banner changes. Public release HOLD.
 
 ## V1.2 research snapshot | 2026-12-03
