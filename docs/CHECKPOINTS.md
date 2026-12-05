@@ -45,7 +45,8 @@ See [Recovery](RECOVERY.md).
 | A10.1-C1-R1–C3 | Manifest ordering reconciled; 57/57 clean build tasks; raw and final binary pairs 2/2 byte-identical | Same Android environment; no independent third-party reproduction |
 | A10.1-D1–D3 | Independent local package generation; 9/9 payloads; 22 archive entries in same order, 20 identical; differences isolated to BUILDINFO and its MTREE record | Full archive NOT byte-identical |
 | A10.2-A–B2 | Patch and reference checksums, reverse applicability, 830 upstream blob entries, four identical GPL license copies | Local archive identity, not external authentication |
-| A10.2-B3 | Five exact Git tree matches; combined ARM64 distribution patch scope 11 paths; Cyber Pacman scope four paths; both transformations reversible | Individual seven distribution patch transitions not replayed; upstream external authentication pending |
+| A10.2-B3 | Five exact Git tree matches; combined ARM64 distribution patch scope 11 paths; Cyber Pacman scope four paths; both transformations reversible | Individual seven distribution patch transitions not replayed |
+| A10.2-B4 | Official HTTPS fetch, exact commit/tree hashes and relationship, Git fsck and license match | No embedded commit signature; author authentication not established |
 
 See [Reproducibility](REPRODUCIBILITY.md) and [Provenance](PROVENANCE.md).
 
@@ -55,7 +56,7 @@ See [Reproducibility](REPRODUCIBILITY.md) and [Provenance](PROVENANCE.md).
 - The repository records the checkpoint summaries, not the raw logs or a forensic device image.
 - Independent review of the underlying test evidence remains pending.
 - A08.1 through A08.6 are complete as reported, including authorized native installation.
-- Latest checkpoint: A10.2-B3 complete as reported. A10.2-B4 external authentication is proposed, not yet authorized.
+- Latest checkpoint: A10.2-B4 complete as reported; official HTTPS commit/tree identity matched.
 - GPL compliance and A10.3 final audit are pending; public release remains HOLD.
 - Android AArch64 remains the active authorized scope.
 - ThinkPad / x86_64 work remains pending separate planning and authorization.
