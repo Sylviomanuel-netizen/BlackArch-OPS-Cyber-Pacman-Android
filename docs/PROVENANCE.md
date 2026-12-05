@@ -7,7 +7,7 @@
 - Reported Android downstream reference tree: b63e8a7adb1b6c969d1171822fc7010045a970db
 - Reported candidate tree: e7828313444e3563e30d71c4f4fa1225f018b104
 
-The reported upstream anchor is a commit identifier; the downstream reference and candidate identifiers are Git tree object IDs, not commit IDs. A10.2-B2 independently calculated the local archive's Git tree ID from its contents in memory (operator-reported), matching the historical upstream record: `9dc1e247c594720387187fb50ef709c87a4ab4a3`. External confirmation that the official upstream commit points to that tree remains pending.
+The reported upstream anchor is a commit identifier; the downstream reference and candidate identifiers are Git tree object IDs, not commit IDs. A10.2-B2 independently calculated the local archive's Git tree ID from its contents in memory (operator-reported), matching the historical upstream record: `9dc1e247c594720387187fb50ef709c87a4ab4a3`. A10.2-B4 subsequently confirmed this relationship through an official HTTPS fetch, as reported by the operator.
 
 ## Preserved patch
 
@@ -54,7 +54,14 @@ The public recipe reference was recorded as commit 9234c345c2af760eaf12b7f50d41a
 - All five tree IDs and both reversals matched; original inputs and system integrity checks passed. The seven constituent distribution patches were not replayed individually.
 - Four GPL COPYING copies (archive, release source, recipe and installed file) shared SHA-256 `ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6`. Original notices were present in all four modified frontend files. This is not a completed GPL compliance audit.
 - Historical embedded PROVENANCE.txt predates native installation and says deployment was not executed. This statement is historical, superseded by the reported A08.5-B-R2 and A08.6 deployment checkpoints. The signed package is not rewritten.
-- A10.2-B4: external upstream commit/tree authentication proposed, not yet authorized. Exact official ARM PKGBUILD discrepancy remains unresolved.
+## A10.2-B4 / External upstream identity (reported)
+
+- Authorized shallow fetch from https://gitlab.archlinux.org/pacman/pacman.git with TLS verification enabled.
+- Commit: `54d94116164b0b2202c6061c4a59c6f3e70820d8`; tree: `9dc1e247c594720387187fb50ef709c87a4ab4a3`. Both object hashes and their relationship matched; Git fsck passed.
+- COPYING SHA-256 matched the historical license. No embedded commit signature found; author signature authentication is not established.
+- Evidence manifest SHA-256: `7ef55f329fa03be2426368b4568b41e3578f35e22d90a1f78f737ce5e708ff4f`. Five listed evidence files verified in the operator transcript; the bare repository itself is not covered by that manifest.
+- Original ABI checks passed; installed package reported 19 entries, zero altered. No installation or keyring changes reported.
+- Exact official ARM PKGBUILD discrepancy remains unresolved. Independent evidence review and GPL compliance remain pending.
 
 ## Signed Android deployment
 
