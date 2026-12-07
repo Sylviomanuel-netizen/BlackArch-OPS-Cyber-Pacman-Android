@@ -19,6 +19,20 @@ Revision 1.2-1 was staged privately using a TCP fakeroot runtime. Revision 1.2-2
 
 The native transaction used official Pacman, strict local signature policy, root-owned staging and a dedicated release keyring with no remote repositories registered in the temporary configuration. Dependency checks and system hooks remained active. See [Android deployment](../docs/ANDROID_RELEASE.md) for operating and recovery details.
 
+## Android AArch64 | private candidate V1.2-3
+
+| Item | Reported value |
+|---|---|
+| Archive | `blackarch-ops-cyber-pacman-1.2-3-aarch64.pkg.tar.zst` |
+| Size | 123,078 bytes (compressed) |
+| SHA-256 | `4bae556180e7c9bc6fc05374be79448452ee092339e52c2ce7d1d0a86f995405` |
+| Dependencies | pacman, glibc, libarchive, bash, coreutils |
+| Payload | Nine regular files verified against the package recipe |
+| Signature and deployment | Unsigned, uninstalled and unexecuted |
+| Validation | C4-D.2 build and C4-D.3 static audit passed. C4-D.4.1 awaits Android isolation. |
+
+The private binary recipe packaged the staged executables without compiling them during C4-D.2. Makepkg reported a formatting warning for `PACKAGER`. The audit found all nine destination paths already owned by the installed `1.2-2`. See [the checkpoint record](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
+
 ## Remaining distribution gates
 
 - Resolve the exact official ARM recipe provenance discrepancy.

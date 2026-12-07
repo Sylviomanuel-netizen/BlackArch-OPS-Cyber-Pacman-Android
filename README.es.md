@@ -22,14 +22,15 @@ Investigación independiente de dos estilos opcionales de progreso para la termi
 
 | **CAMPO** | **DETALLES** |
 |:---|:---|
-| Proyecto | Cyber Pacman V1.2-2 |
+| Versión instalada en Android | Cyber Pacman `1.2-2` (reportado) |
+| Candidato privado para Android | Cyber Pacman `1.2-3` AArch64, sin firma |
 | Proyecto upstream | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Objetivo activo | AArch64 / BlackArch Android |
-| Último checkpoint | A10.2-B4 completado según lo reportado |
+| Último checkpoint | C4-D.3 aprobó la auditoría estática. C4-D.4.1 espera verificar el aislamiento en Android. |
 | Alcance del parche | Cuatro archivos del frontend; 66 inserciones y 3 eliminaciones |
 | Límite de biblioteca | Este parche no modifica libalpm |
-| x86_64 / ThinkPad | Pendiente de planificación y autorización separadas |
-| Lanzamiento | Instalación Android firmada; sin distribución pública ni envío upstream |
+| x86_64 / ThinkPad | Pruebas posteriores a la publicación de Android y sujetas a autorización separada de Central Command |
+| Lanzamiento | `1.2-2` firmado e instalado según lo reportado. `1.2-3` privado y sin instalar. Publicación en HOLD. |
 | Evidencia | Transcripciones aportadas por el operador; revisión independiente pendiente |
 
 ## Uso rápido (edición Android instalada)
@@ -101,6 +102,8 @@ Los resultados siguientes proceden de transcripciones de terminal aportadas por 
 | A10.1 | 831 entradas fuente verificadas; 57/57 tareas de compilación limpia; 2/2 binarios finales y 9/9 payloads idénticos |
 | A10.1-D3 | 20/22 entradas del archivo idénticas en atributos y contenido comparados; diferencias en BUILDINFO y MTREE; archivo completo no idéntico byte por byte |
 | A10.2-B3 | 5/5 identidades Git exactas; parches de distribución y Cyber Pacman aplicados y revertidos en aislamiento |
+| C4-D.2–D.3 | Paquete privado AArch64 `1.2-3` generado. Sus nueve archivos y la auditoría estática pasaron. |
+| C4-D.4.1 | Integridad del paquete y del ABI original verificada. Aislamiento y validación funcional en Android pendientes. |
 
 La reproducibilidad local y la trazabilidad del código se demostraron según los resultados aportados, para el entorno examinado. A10.2-B4 confirmó la coincidencia del commit y árbol recuperados mediante HTTPS oficial; no se encontró firma incorporada. Revisión independiente de la evidencia, cumplimiento GPL y auditoría final pendientes. ThinkPad permanece pausado y la distribución pública en HOLD.
 
@@ -113,7 +116,7 @@ Consulta el [registro completo de checkpoints](docs/CHECKPOINTS.md), [reproducib
 - Las pruebas de política de firmas utilizaron keyrings aislados y paquetes de prueba.
 - Se instaló un paquete firmado en el chroot Android; el repositorio no distribuye binarios, instaladores ni archivos de claves.
 - La procedencia exacta de la receta oficial del paquete ARM sigue sin resolverse. Es una cuestión de verificación pendiente, no evidencia de actividad maliciosa.
-- Android AArch64 alcanzó su hito funcional. ThinkPad/x86_64 queda pendiente de planificación y autorización separadas.
+- Android alcanzó el hito funcional reportado de `1.2-2`. El paquete `1.2-3` queda pendiente de validación aislada en Android.
 
 Lee [SECURITY.md](SECURITY.md), [procedencia](docs/PROVENANCE.md) y el [roadmap](ROADMAP.md) antes de reutilizar cualquier artefacto.
 

@@ -50,16 +50,32 @@ See [Recovery](RECOVERY.md).
 
 See [Reproducibility](REPRODUCIBILITY.md) and [Provenance](PROVENANCE.md).
 
+## C4-D / Private Android AArch64 candidate
+
+| Phase | Reported result | Boundary |
+|---|---|---|
+| C4-D.1 | PASS. Staging payload and original Pacman ABI verified. | Private staging. |
+| C4-D.2 | PASS. Generated the `1.2-3` package and verified nine payload files, ownership and modes. | Private, unsigned build. |
+| C4-D.3 | PASS. Static archive and ELF review, local SONAME and ALPM symbol checks, launcher and configuration review. The installed `1.2-2` owns all nine existing paths. | Static evidence only. Compatibility at runtime remains unverified for the packaged candidate. |
+| C4-D.4.1 | HOLD. Package and ABI manifest hashes matched and all three original ABI files passed. Android rejected `unshare --net` with `Operation not permitted` and the combined user/network namespace attempt with `Invalid argument`. | Network and filesystem isolation remain unverified in that Android session. |
+
+Archive `blackarch-ops-cyber-pacman-1.2-3-aarch64.pkg.tar.zst` measures **123,078 bytes**. Its recorded SHA-256 is `4bae556180e7c9bc6fc05374be79448452ee092339e52c2ce7d1d0a86f995405`. See [packaging](../packaging/README.md) for the candidate metadata.
+
+C4-D.3 found ELF64 AArch64 PIE binaries with full RELRO, non-executable stacks and no RPATH or RUNPATH entries. The local `libalpm.so.16` and `libarchive.so.13` SONAMEs matched, `GLIBC_2.38` was present, and the checked `alpm_*` imports matched local exports. Two installed files matched the candidate payload byte for byte and seven differed. The reported audit left the installed package and the original Pacman binaries and libalpm intact.
+
+After confirming isolation, exercise the exact `1.2-3` archive, both launchers and both rendering modes, and check the ABI guard in the private Android lab. Use the earlier rendering and package lifecycle results recorded in [the test inventory](../tests/README.md) as the baseline. Keep the lab separate from BlackArch Termux.
+
+ThinkPad preparation verified that a private copy of QEMU 11.1.3 exposes the ARM `virt` machine. No AArch64 guest boot or candidate execution was reported there. Further ThinkPad testing follows the Android release milestone with separate Central Command authorization.
+
 ## Acceptance and publication state
 
 - A07.3 was accepted as reported.
 - The repository records the checkpoint summaries, not the raw logs or a forensic device image.
 - Independent review of the underlying test evidence remains pending.
 - A08.1 through A08.6 are complete as reported, including authorized native installation.
-- Latest checkpoint: A10.2-B4 complete as reported; official HTTPS commit/tree identity matched.
-- GPL compliance and A10.3 final audit are pending; public release remains HOLD.
-- Android AArch64 remains the active authorized scope.
-- ThinkPad / x86_64 work remains pending separate planning and authorization.
+- Latest checkpoint is C4-D.4.1 on HOLD pending Android isolation. C4-D.3 is the latest completed checkpoint.
+- C4-E corresponding-source review, GPL compliance and the final release audit are pending. C4-F signing and public release require separate authorization.
+- Android AArch64 remains the active validation scope. ThinkPad testing is deferred until after the Android release milestone.
 - No public binary release or upstream submission is claimed.
 
 ## Interpretation

@@ -28,13 +28,19 @@ The reported runtime test executed as a normal user. Fakeroot displayed simulate
 - Recovery tests operated inside private roots and did not replace the system Pacman.
 - Download/removal tests used a temporary local HTTP server bound to loopback. The server was reported stopped after testing.
 
+## C4-D.4.1 / Isolation for the private 1.2-3 package
+
+The package and original ABI checks passed. Two attempts to create a network namespace failed in the Android AArch64 session. The historical private roots, database paths and loopback fixtures are useful for controlling test inputs. C4-D.4 requires verified network and filesystem boundaries before the candidate runs.
+
+Use a dedicated lab with its own writable root and database, separate from the active Android installation and BlackArch Termux. See [the current checkpoint](CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
+
 ## Safety boundaries
 
 - Do not run experimental laboratory package transactions against the active Android chroot or system root. The separately authorized native deployment is documented in ANDROID_RELEASE.md.
 - Do not treat fakeroot as a sandbox or as a replacement for filesystem isolation.
 - Do not reuse laboratory signing keys as production trust anchors.
 - Do not infer HTTPS transport security from the local HTTP fixture.
-- Do not install a candidate package until source provenance, dependencies, update behavior, recovery and release gates have been reviewed.
+- Review source provenance, dependencies, update behavior, recovery and release gates before considering deployment to an active system.
 
 ## Evidence status
 

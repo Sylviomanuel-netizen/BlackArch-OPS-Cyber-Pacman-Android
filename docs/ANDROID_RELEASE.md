@@ -1,6 +1,8 @@
 # Android AArch64 deployment | Cyber Pacman V1.2-2
 
-**Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Native deployment checkpoint: A08.6. Latest research checkpoint: A10.2-B4 (reported). This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
+**Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Native deployment checkpoint: A08.6. This page covers the signed `1.2-2` deployment. This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
+
+The unsigned `1.2-3` candidate is tracked in the [C4-D checkpoint](CHECKPOINTS.md#c4-d--private-android-aarch64-candidate). Its static audit passed and Android isolation remains pending.
 
 ## Installed commands
 

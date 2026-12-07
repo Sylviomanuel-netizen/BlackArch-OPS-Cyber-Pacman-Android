@@ -26,9 +26,20 @@
 - [ ] Review HTTPS transport, repository metadata and key lifecycle if distribution is planned.
 - [ ] Review optional stealth-pacman launcher for inclusion in a future signed package.
 
+## Android AArch64 | private 1.2-3 candidate
+
+- [x] C4-D.1 verified the staging payload and original ABI.
+- [x] C4-D.2 generated the private unsigned archive and verified all nine payload files.
+- [x] C4-D.3 completed static package, ELF, launcher and local library checks.
+- [ ] C4-D.4.1 verify network and filesystem isolation on Android. Package and ABI integrity passed.
+- [ ] C4-D.4 complete functional checks of the packaged `1.2-3` in a dedicated Android lab.
+- [ ] C4-E review corresponding source and distribution materials.
+- [ ] C4-F evaluate signing under separate authorization.
+
 ## ThinkPad / x86_64
 
-- [ ] Reconcile current ThinkPad checkpoint and dependencies; plan a separate isolated build and validation.
+- [x] Verified that the locally staged QEMU 11.1.3 exposes the ARM `virt` machine.
+- [ ] Plan further ThinkPad validation after the Android release and separate Central Command authorization.
 - [ ] Obtain authorization for any privileged native deployment.
 
 ## Upstream and distribution
@@ -40,4 +51,4 @@
 - [ ] Review license and source-distribution obligations before binary distribution.
 - [ ] Obtain separate authorization for any public release or upstream submission.
 
-No roadmap item authorizes system changes. Latest checkpoint A10.2-B4; A08.6 is a reported functional milestone, not a general compatibility or public release certification. See [deployment](docs/ANDROID_RELEASE.md).
+Public release remains on HOLD. The active checkpoint is C4-D.4.1. See the [checkpoint record](docs/CHECKPOINTS.md) and the [reported `1.2-2` deployment](docs/ANDROID_RELEASE.md).

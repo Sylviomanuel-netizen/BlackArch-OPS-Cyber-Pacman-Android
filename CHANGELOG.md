@@ -1,5 +1,12 @@
 # Changelog
 
+## V1.2-3 private Android candidate | C4-D.1–C4-D.4.1
+
+- Verified the staging payload and built the private AArch64 package. All nine payload files passed inspection.
+- Completed the static package audit, including archive contents, ELF hardening, checks against local library dependencies and review of the launchers and mode configurations. The installed `1.2-2` owns all nine existing paths.
+- Verified package and original ABI integrity for the C4-D.4.1 preflight. Two Android network namespace attempts failed, so isolation and functional validation of the packaged `1.2-3` remain pending.
+- The signed `1.2-2` remains the reported native Android deployment. The `1.2-3` archive is unsigned, has not been installed or executed, and remains on public release hold.
+
 ## V1.2-2 Android research documentation | A09–A10.2-B4
 
 - Record native signed deployment (A08.5-B-R2/A08.6) and preserve original Pacman/libalpm boundaries.

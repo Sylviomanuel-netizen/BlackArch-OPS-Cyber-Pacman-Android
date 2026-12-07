@@ -22,14 +22,15 @@ Independent research into optional Pacman terminal progress-rendering modes: **C
 
 | **FIELD** | **DETAILS** |
 |:---|:---|
-| Project | Cyber Pacman V1.2-2 |
+| Installed Android version | Cyber Pacman `1.2-2` (reported) |
+| Private Android candidate | Cyber Pacman `1.2-3` AArch64, unsigned |
 | Upstream project | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Current research target | AArch64 / BlackArch Android |
-| Current checkpoint | A10.2-B4 complete as reported |
+| Current checkpoint | C4-D.3 static audit passed. C4-D.4.1 awaits verified Android isolation. |
 | Patch scope | Four Pacman frontend files; 66 insertions and 3 deletions |
 | Library boundary | This patch does not modify libalpm |
-| x86_64 / ThinkPad | Pending separate planning and authorization |
-| Release status | Signed native Android deployment; no public binary release or upstream submission |
+| x86_64 / ThinkPad | Further testing deferred until after Android release and separate Central Command authorization |
+| Release status | Signed `1.2-2` installed as reported. `1.2-3` is private and uninstalled. Public release HOLD. |
 | Evidence status | Owner-supplied terminal transcripts; independent device-evidence review pending |
 
 ## Quick usage (installed Android edition)
@@ -101,6 +102,8 @@ The following results are transcribed from operator-provided terminal output. Th
 | A10.1 | 831 source entries verified; 57/57 clean build tasks; 2/2 final binaries and 9/9 payloads byte-identical |
 | A10.1-D3 | 20/22 archive entries identical for tested attributes/content; only BUILDINFO and MTREE differ; complete archive not byte-identical |
 | A10.2-B3 | 5/5 exact Git tree checkpoints; distribution and Cyber Pacman patches applied and reversed in isolation |
+| C4-D.2–D.3 | Private AArch64 `1.2-3` package built. All nine payload files and static audit checks passed. |
+| C4-D.4.1 | Package and original ABI integrity verified. Android isolation and runtime validation remain pending. |
 
 Local reproducibility and source lineage are established as reported for the examined environment. A10.2-B4 matched the official HTTPS-fetched commit and tree; no embedded commit signature was found. Independent device-evidence review, GPL compliance and final release audit remain pending. ThinkPad remains deferred and public distribution is on HOLD.
 
@@ -113,7 +116,7 @@ See the complete [checkpoint record](docs/CHECKPOINTS.md), [reproducibility repo
 - Signature-policy tests were performed with isolated keyrings and test packages.
 - A signed package was built and installed on the Android chroot; no package binary, installer or signing key files are distributed in this repository.
 - The exact official ARM package recipe provenance remains unresolved. This is an open verification issue, not evidence of malicious activity.
-- Android AArch64 reached its functional milestone; ThinkPad/x86_64 remains pending separate planning and authorization.
+- The Android `1.2-2` deployment reached its reported functional milestone. The packaged `1.2-3` remains pending isolated Android validation.
 
 Read [SECURITY.md](SECURITY.md), [source provenance](docs/PROVENANCE.md), and the [roadmap](ROADMAP.md) before reusing any artifact.
 

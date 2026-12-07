@@ -14,18 +14,21 @@
 | Package lifecycle | A08.4-B2 | Unsigned rejected; private install, upgrade, removal and reinstall passed |
 | Native deployment | A08.5-B-R2 | Dependencies, signatures and hooks active; 9/9 payload files verified; 19 entries, 0 altered |
 | Installed frontend | A08.6 | Both mode directives, full query and repository equivalence, invalid style rejection; official checksums matched |
+| Installed-mode visual and terminal regressions | A09.2–A09.3 | Both modes, width, ASCII fallback, Unicode rendering, color, precedence, noninteractive output and dynamic resize. 20 transactions and 40/40 payload checks. |
+| Lifecycle and recovery baselines | A09.4 | Pre-commit interruption, lock handling and restoration. Signed `1.2-1` and `1.2-2` lifecycle passed 4/4 transactions and 36/36 payload checks. |
+| Local reconstruction | A10.1 | 57/57 clean build tasks, two final binaries and nine payload files byte-identical. Archive metadata differences remain documented. |
+| Private candidate integrity and static audit | C4-D.2–D.4.1 | Package and original ABI hashes passed, all nine payload files verified, ELF and checked local library dependencies reviewed. |
 
 All outcomes are operator-supplied transcripts, not independently reproduced tests. Earlier private-root transactions intentionally omitted dependencies or scriptlets in specific fixtures; the native installation did not.
 
 ## Pending coverage
 
-- Controlled visual capture of both installed launcher animations.
-- Narrow terminals, resize, locale/font width, no-color and redirected output.
-- Complete ASCII fallback, simultaneous option and precedence regressions.
-- Native upgrade/downgrade, interruption recovery and full restoration rehearsal.
-- HTTPS repository transport, metadata and keyring lifecycle.
-- Independent reproducible AArch64 build and provenance review.
-- Separate x86_64 tests after planning and authorization.
+- Verify network and filesystem isolation for C4-D.4.1 on Android. The two namespace attempts are recorded in [checkpoints](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
+- Exercise the exact packaged `1.2-3` in the verified lab. Check both launchers, both mode configurations and the fail-closed ABI guard. Use the existing visual and lifecycle results as baselines.
+- Extend the recovery tests to native upgrade and downgrade, mid-write interruption and full OS restoration if pursued.
+- Verify HTTPS repository transport, metadata and keyring lifecycle if distribution is planned.
+- Independently reproduce the AArch64 build and review source provenance.
+- Defer further ThinkPad testing until after the Android release and separate Central Command authorization.
 
 ## Evidence policy
 

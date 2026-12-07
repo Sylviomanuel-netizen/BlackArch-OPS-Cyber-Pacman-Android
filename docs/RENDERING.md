@@ -29,13 +29,13 @@ The patch applies custom colors only when Pacman's color mode is enabled:
 - Brackets use ANSI 256-color value 252.
 - The renderer resets to Pacman's configured no-color sequence after colored output.
 
-Custom color is conditional on Pacman's color setting. No-color Unicode behavior, especially StealthMatrix, is not certified by the reported tests; the installed custom configurations enable Color.
+Custom color is conditional on Pacman's color setting. A09.3 exercised no-color output in both modes under the recorded test conditions. The installed custom configurations enable Color.
 
 ## Width and fallback
 
 The patch checks the terminal width of the required Unicode characters using wcwidth. Unicode glyphs are used only when each required glyph occupies exactly one column. Otherwise the renderer uses ASCII fallback characters.
 
-The checks do not establish consistent rendering across every terminal emulator, font, locale or narrow terminal width. Those cases remain part of the pending test matrix.
+A09.3 checked widths of 40, 60 and 120 columns, locale and glyph fallback, noninteractive output and dynamic resizing in the Android lab. Coverage applies to the tested fixtures and terminal settings. The exact packaged `1.2-3` remains pending functional validation.
 
 ## Configuration reporting
 
