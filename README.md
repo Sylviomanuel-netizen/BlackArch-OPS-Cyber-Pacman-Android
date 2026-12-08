@@ -18,6 +18,10 @@ Independent research into optional Pacman terminal progress-rendering modes: **C
 
 > **ANDROID AARCH64 · OPERATIONAL (REPORTED):** A08.6 passed on the operator's Android chroot; A09 validation and recovery, A10.1 local reproducibility and A10.2-B4 upstream identity and source lineage checks are now complete as reported. The original Pacman remains intact. This private repository documents the deployment; it does not distribute an installer or an official Arch Linux / BlackArch release.
 
+## Latest checkpoint | 2026-12-08
+
+C4-G.4 PASS: [Android technical closure](docs/ANDROID_CLOSURE.md). Public release and desktop development remain on HOLD.
+
 ## Project at a glance
 
 | **FIELD** | **DETAILS** |
@@ -26,7 +30,7 @@ Independent research into optional Pacman terminal progress-rendering modes: **C
 | Private Android candidate | Cyber Pacman `1.2-3` AArch64, unsigned |
 | Upstream project | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Current research target | AArch64 / BlackArch Android |
-| Current checkpoint | C4-D.4.3 passed as reported. C4-D.4.4 is on HOLD during isolated signature lookup. |
+| Current checkpoint | C4-G.4 PASS: Android laboratory validation complete (reported). [Final closure](docs/ANDROID_CLOSURE.md). |
 | Patch scope | Four Pacman frontend files; 66 insertions and 3 deletions |
 | Library boundary | This patch does not modify libalpm |
 | x86_64 / ThinkPad | Further testing deferred until after Android release and separate Central Command authorization |
@@ -117,7 +121,7 @@ See the complete [checkpoint record](docs/CHECKPOINTS.md), [reproducibility repo
 - Signature-policy tests were performed with isolated keyrings and test packages.
 - A signed package was built and installed on the Android chroot; no package binary, installer or signing key files are distributed in this repository.
 - The exact official ARM package recipe provenance remains unresolved. This is an open verification issue, not evidence of malicious activity.
-- The Android `1.2-2` deployment reached its reported functional milestone. The packaged `1.2-3` passed launcher checks in isolation; its signed-fixture rendering transactions remain blocked by a laboratory key lookup failure.
+- The Android `1.2-2` deployment reached its reported functional milestone. The final `1.2-3` candidate passed isolated rendering, launcher, signature-enforced installation and removal checks as reported. The historical key lookup failure was superseded by successful laboratory recovery.
 
 Read [SECURITY.md](SECURITY.md), [source provenance](docs/PROVENANCE.md), and the [roadmap](ROADMAP.md) before reusing any artifact.
 
