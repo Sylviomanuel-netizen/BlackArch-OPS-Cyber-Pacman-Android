@@ -20,13 +20,14 @@
 | Private candidate integrity and static audit | C4-D.2–D.3 | Package and original ABI hashes passed, all nine payload files verified, ELF and checked local library dependencies reviewed. |
 | Candidate isolation and staging | C4-D.4.1–D.4.2 | Privileged filesystem/network isolation with an unprivileged process established; candidate staging authenticated. |
 | Candidate launchers and ABI guard | C4-D.4.3 | Both mode directives and both intentional mismatch rejection paths passed with exit 78. |
+| Fixture keyring diagnostic | C4-D.4.4 | Key present but expired; same default/explicit key lookup and EXPKEYSIG with and without fakeroot. Zero candidate transactions; original-system preservation passed. |
 | Preservation after failed rendering attempt | C4-D.4.4 | Original binaries, libalpm, configuration and active `1.2-2` matched after the key lookup failure. This is not a successful rendering transaction. |
 
 All outcomes are operator-supplied transcripts, not independently reproduced tests. Earlier private-root transactions intentionally omitted dependencies or scriptlets in specific fixtures; the native installation did not.
 
 ## Pending coverage
 
-- Diagnose the isolated local key lookup failure from C4-D.4.4. Both fixture signatures passed external `gpgv`, but Pacman stopped before installation. See [checkpoints](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
+- Obtain scoped approval for fresh laboratory fixture signatures and validate their lifetime, signer and trust before retrying C4-D.4.4. The completed diagnostic identified the existing key as expired; repeating the same lookup tests is unnecessary. See [checkpoints](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
 - After resolving that cause, complete the two signed-fixture rendering transactions for the exact `1.2-3` candidate and the final preservation checks. The launchers, mode configurations and ABI rejection paths already passed. Existing visual and lifecycle campaigns remain historical baselines; do not repeat them solely for this harness failure.
 - Extend the recovery tests to native upgrade and downgrade, mid-write interruption and full OS restoration if pursued.
 - Verify HTTPS repository transport, metadata and keyring lifecycle if distribution is planned.

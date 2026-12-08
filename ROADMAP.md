@@ -34,7 +34,9 @@
 - [x] C4-D.4.1 establish privileged network/filesystem isolation with an unprivileged test process (reported).
 - [x] C4-D.4.2 authenticate and extract the private candidate into Android staging (reported).
 - [x] C4-D.4.3 verify launchers, mode directives and both ABI rejection paths with exit 78 (reported).
-- [ ] C4-D.4.4 resolve local key lookup in the isolated harness, then complete both signed-fixture rendering transactions. First attempt stopped before installation; StealthMatrix was not reached.
+- [x] C4-D.4.4 diagnose the fixture key: present but expired in both native and fakeroot GnuPG checks; zero candidate transactions (reported).
+- [ ] Obtain narrow authorization for fresh signatures on the two synthetic fixtures; the current C4-D.4 scope excludes signing. A guarded revision is prepared but unexecuted.
+- [ ] C4-D.4.4 complete both signed-fixture rendering transactions with valid fixture trust material. First attempt stopped before installation; StealthMatrix was not reached.
 - [ ] C4-D.4.5 close preservation checks after successful functional validation. Checks after the failed attempt already matched the originals and active `1.2-2`.
 - [ ] C4-E review corresponding source and distribution materials.
 - [ ] C4-F evaluate signing under separate authorization.

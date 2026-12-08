@@ -1,6 +1,15 @@
 # Changelog
 
+## C4-D.4.4 diagnostic | expired fixture key | 2026-12-07
+
+- Record GnuPG 2.4.9 finding the laboratory key in both keyring selection modes, with and without fakeroot. The key expired on 2026-12-04 at 23:12:24 UTC; verification reported KEYEXPIRED and EXPKEYSIG despite VALIDSIG and exit 0.
+- Correct the interpretation of earlier gpgv prechecks: they authenticated the known fixture bytes/signatures but did not check key expiry or revocation.
+- Record zero candidate transactions during the diagnostic and successful post-diagnostic original-system/version checks. C4-D.4.4 remains HOLD; no functional acceptance is claimed.
+- Prepare, but do not execute, a revision requiring explicit laboratory-signing authorization. It would sign only unchanged alpha/bravo fixture copies with a temporary 30-day key, reject expired/revoked/untrusted signatures, and retry only the two incomplete rendering transactions. The candidate remains unsigned; no clock or signature-policy weakening is proposed.
+
 ## V1.2-3 private Android validation | C4-D.4.2–C4-D.4.4 | 2026-12-07
+
+Historical first-attempt snapshot; the subsequent keyring diagnosis is recorded above.
 
 - Record operator-reported privileged network/filesystem isolation, authenticated staging, launcher and mode checks, and both ABI rejection paths with exit 78.
 - Record the first isolated rendering attempt as HOLD. Both fixtures passed external `gpgv` authentication, but Pacman could not locate the laboratory key inside the isolated transaction. CyberProgress stopped during package loading; no fixture installation completed and StealthMatrix was not reached. The cause remains unconfirmed.
