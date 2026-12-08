@@ -25,10 +25,12 @@
 
 All outcomes are operator-supplied transcripts, not independently reproduced tests. Earlier private-root transactions intentionally omitted dependencies or scriptlets in specific fixtures; the native installation did not.
 
+## Final candidate coverage (reported)
+
+C4-G.4 PASS: two rendering transactions, four fixture payloads, both launchers, invalid mode and ABI rejection 2/2 each, unsigned rejection, trusted signed-copy installation, nine payload and ownership checks, 19 inventory entries with zero altered, removal and zero residual candidate payload. See [closure](../docs/ANDROID_CLOSURE.md).
+
 ## Pending coverage
 
-- Obtain scoped approval for fresh laboratory fixture signatures and validate their lifetime, signer and trust before retrying C4-D.4.4. The completed diagnostic identified the existing key as expired; repeating the same lookup tests is unnecessary. See [checkpoints](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
-- After resolving that cause, complete the two signed-fixture rendering transactions for the exact `1.2-3` candidate and the final preservation checks. The launchers, mode configurations and ABI rejection paths already passed. Existing visual and lifecycle campaigns remain historical baselines; do not repeat them solely for this harness failure.
 - Extend the recovery tests to native upgrade and downgrade, mid-write interruption and full OS restoration if pursued.
 - Verify HTTPS repository transport, metadata and keyring lifecycle if distribution is planned.
 - Independently reproduce the AArch64 build and review source provenance.
