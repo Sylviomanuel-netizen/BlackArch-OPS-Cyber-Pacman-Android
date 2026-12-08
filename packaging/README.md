@@ -28,8 +28,8 @@ The native transaction used official Pacman, strict local signature policy, root
 | SHA-256 | `4bae556180e7c9bc6fc05374be79448452ee092339e52c2ce7d1d0a86f995405` |
 | Dependencies | pacman, glibc, libarchive, bash, coreutils |
 | Payload | Nine regular files verified against the package recipe |
-| Signature and deployment | Unsigned, uninstalled and unexecuted |
-| Validation | C4-D.2 build and C4-D.3 static audit passed. C4-D.4.1 awaits Android isolation. |
+| Signature and deployment | Unsigned; not installed on the active system; executed only in the private Android laboratory |
+| Validation | C4-D.4.3 launchers and ABI guard passed as reported. C4-D.4.4 signed-fixture transactions are on HOLD during key lookup. |
 
 The private binary recipe packaged the staged executables without compiling them during C4-D.2. Makepkg reported a formatting warning for `PACKAGER`. The audit found all nine destination paths already owned by the installed `1.2-2`. See [the checkpoint record](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
 

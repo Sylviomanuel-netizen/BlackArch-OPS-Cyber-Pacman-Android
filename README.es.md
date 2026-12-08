@@ -26,7 +26,7 @@ Investigación independiente de dos estilos opcionales de progreso para la termi
 | Candidato privado para Android | Cyber Pacman `1.2-3` AArch64, sin firma |
 | Proyecto upstream | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Objetivo activo | AArch64 / BlackArch Android |
-| Último checkpoint | C4-D.3 aprobó la auditoría estática. C4-D.4.1 espera verificar el aislamiento en Android. |
+| Último checkpoint | C4-D.4.3 pasó según lo reportado. C4-D.4.4 está en HOLD por la búsqueda de la clave dentro del aislamiento. |
 | Alcance del parche | Cuatro archivos del frontend; 66 inserciones y 3 eliminaciones |
 | Límite de biblioteca | Este parche no modifica libalpm |
 | x86_64 / ThinkPad | Pruebas posteriores a la publicación de Android y sujetas a autorización separada de Central Command |
@@ -103,7 +103,8 @@ Los resultados siguientes proceden de transcripciones de terminal aportadas por 
 | A10.1-D3 | 20/22 entradas del archivo idénticas en atributos y contenido comparados; diferencias en BUILDINFO y MTREE; archivo completo no idéntico byte por byte |
 | A10.2-B3 | 5/5 identidades Git exactas; parches de distribución y Cyber Pacman aplicados y revertidos en aislamiento |
 | C4-D.2–D.3 | Paquete privado AArch64 `1.2-3` generado. Sus nueve archivos y la auditoría estática pasaron. |
-| C4-D.4.1 | Integridad del paquete y del ABI original verificada. Aislamiento y validación funcional en Android pendientes. |
+| C4-D.4.1–D.4.3 | Aislamiento Android y staging autenticado establecidos; launchers, directivas de modo y rechazo de ABI de ambos launchers aprobados según lo reportado. |
+| C4-D.4.4 | HOLD: la transacción aislada no encontró la clave de firma del laboratorio. No se completó ninguna instalación de las muestras; la preservación posterior de los originales pasó. |
 
 La reproducibilidad local y la trazabilidad del código se demostraron según los resultados aportados, para el entorno examinado. A10.2-B4 confirmó la coincidencia del commit y árbol recuperados mediante HTTPS oficial; no se encontró firma incorporada. Revisión independiente de la evidencia, cumplimiento GPL y auditoría final pendientes. ThinkPad permanece pausado y la distribución pública en HOLD.
 
@@ -116,7 +117,7 @@ Consulta el [registro completo de checkpoints](docs/CHECKPOINTS.md), [reproducib
 - Las pruebas de política de firmas utilizaron keyrings aislados y paquetes de prueba.
 - Se instaló un paquete firmado en el chroot Android; el repositorio no distribuye binarios, instaladores ni archivos de claves.
 - La procedencia exacta de la receta oficial del paquete ARM sigue sin resolverse. Es una cuestión de verificación pendiente, no evidencia de actividad maliciosa.
-- Android alcanzó el hito funcional reportado de `1.2-2`. El paquete `1.2-3` queda pendiente de validación aislada en Android.
+- Android alcanzó el hito funcional reportado de `1.2-2`. El paquete `1.2-3` pasó las comprobaciones de los launchers en aislamiento; las transacciones de renderizado con muestras firmadas siguen bloqueadas por la búsqueda de la clave del laboratorio.
 
 Lee [SECURITY.md](SECURITY.md), [procedencia](docs/PROVENANCE.md) y el [roadmap](ROADMAP.md) antes de reutilizar cualquier artefacto.
 

@@ -2,7 +2,7 @@
 
 **Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Native deployment checkpoint: A08.6. This page covers the signed `1.2-2` deployment. This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
 
-The unsigned `1.2-3` candidate is tracked in the [C4-D checkpoint](CHECKPOINTS.md#c4-d--private-android-aarch64-candidate). Its static audit passed and Android isolation remains pending.
+The unsigned `1.2-3` candidate is tracked in the [C4-D checkpoint](CHECKPOINTS.md#c4-d--private-android-aarch64-candidate). Its isolated launcher and ABI-guard checks passed as reported. C4-D.4.4 is on HOLD because the isolated transaction could not locate its laboratory signing key. The active installation remains `1.2-2`; no `1.2-3` installation on the live system is claimed.
 
 ## Installed commands
 

@@ -1,6 +1,16 @@
 # Changelog
 
+## V1.2-3 private Android validation | C4-D.4.2–C4-D.4.4 | 2026-12-07
+
+- Record operator-reported privileged network/filesystem isolation, authenticated staging, launcher and mode checks, and both ABI rejection paths with exit 78.
+- Record the first isolated rendering attempt as HOLD. Both fixtures passed external `gpgv` authentication, but Pacman could not locate the laboratory key inside the isolated transaction. CyberProgress stopped during package loading; no fixture installation completed and StealthMatrix was not reached. The cause remains unconfirmed.
+- Record successful post-failure checks of the original Pacman, pacman-conf, libalpm, pacman.conf and the active `1.2-2` version. Final C4-D.4.5 closure after successful rendering transactions remains pending.
+- Continue with focused local keyring diagnostics before retrying C4-D.4.4. Existing historical test campaigns remain recorded and are not scheduled for repetition.
+- Documentation only. The candidate remains unsigned and uninstalled on the active system; private laboratory execution has occurred. No public release, source-patch change or BlackArch Termux change.
+
 ## V1.2-3 private Android candidate | C4-D.1–C4-D.4.1
+
+Historical checkpoint snapshot, superseded by the validation update above.
 
 - Verified the staging payload and built the private AArch64 package. All nine payload files passed inspection.
 - Completed the static package audit, including archive contents, ELF hardening, checks against local library dependencies and review of the launchers and mode configurations. The installed `1.2-2` owns all nine existing paths.

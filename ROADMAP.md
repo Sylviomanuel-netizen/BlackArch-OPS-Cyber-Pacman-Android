@@ -31,8 +31,11 @@
 - [x] C4-D.1 verified the staging payload and original ABI.
 - [x] C4-D.2 generated the private unsigned archive and verified all nine payload files.
 - [x] C4-D.3 completed static package, ELF, launcher and local library checks.
-- [ ] C4-D.4.1 verify network and filesystem isolation on Android. Package and ABI integrity passed.
-- [ ] C4-D.4 complete functional checks of the packaged `1.2-3` in a dedicated Android lab.
+- [x] C4-D.4.1 establish privileged network/filesystem isolation with an unprivileged test process (reported).
+- [x] C4-D.4.2 authenticate and extract the private candidate into Android staging (reported).
+- [x] C4-D.4.3 verify launchers, mode directives and both ABI rejection paths with exit 78 (reported).
+- [ ] C4-D.4.4 resolve local key lookup in the isolated harness, then complete both signed-fixture rendering transactions. First attempt stopped before installation; StealthMatrix was not reached.
+- [ ] C4-D.4.5 close preservation checks after successful functional validation. Checks after the failed attempt already matched the originals and active `1.2-2`.
 - [ ] C4-E review corresponding source and distribution materials.
 - [ ] C4-F evaluate signing under separate authorization.
 
@@ -51,4 +54,4 @@
 - [ ] Review license and source-distribution obligations before binary distribution.
 - [ ] Obtain separate authorization for any public release or upstream submission.
 
-Public release remains on HOLD. The active checkpoint is C4-D.4.1. See the [checkpoint record](docs/CHECKPOINTS.md) and the [reported `1.2-2` deployment](docs/ANDROID_RELEASE.md).
+Public release remains on HOLD. The active checkpoint is C4-D.4.4 on HOLD; C4-D.4.3 is the latest completed functional checkpoint. See the [checkpoint record](docs/CHECKPOINTS.md) and the [reported `1.2-2` deployment](docs/ANDROID_RELEASE.md).

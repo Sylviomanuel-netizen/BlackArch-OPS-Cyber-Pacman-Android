@@ -17,14 +17,17 @@
 | Installed-mode visual and terminal regressions | A09.2–A09.3 | Both modes, width, ASCII fallback, Unicode rendering, color, precedence, noninteractive output and dynamic resize. 20 transactions and 40/40 payload checks. |
 | Lifecycle and recovery baselines | A09.4 | Pre-commit interruption, lock handling and restoration. Signed `1.2-1` and `1.2-2` lifecycle passed 4/4 transactions and 36/36 payload checks. |
 | Local reconstruction | A10.1 | 57/57 clean build tasks, two final binaries and nine payload files byte-identical. Archive metadata differences remain documented. |
-| Private candidate integrity and static audit | C4-D.2–D.4.1 | Package and original ABI hashes passed, all nine payload files verified, ELF and checked local library dependencies reviewed. |
+| Private candidate integrity and static audit | C4-D.2–D.3 | Package and original ABI hashes passed, all nine payload files verified, ELF and checked local library dependencies reviewed. |
+| Candidate isolation and staging | C4-D.4.1–D.4.2 | Privileged filesystem/network isolation with an unprivileged process established; candidate staging authenticated. |
+| Candidate launchers and ABI guard | C4-D.4.3 | Both mode directives and both intentional mismatch rejection paths passed with exit 78. |
+| Preservation after failed rendering attempt | C4-D.4.4 | Original binaries, libalpm, configuration and active `1.2-2` matched after the key lookup failure. This is not a successful rendering transaction. |
 
 All outcomes are operator-supplied transcripts, not independently reproduced tests. Earlier private-root transactions intentionally omitted dependencies or scriptlets in specific fixtures; the native installation did not.
 
 ## Pending coverage
 
-- Verify network and filesystem isolation for C4-D.4.1 on Android. The two namespace attempts are recorded in [checkpoints](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
-- Exercise the exact packaged `1.2-3` in the verified lab. Check both launchers, both mode configurations and the fail-closed ABI guard. Use the existing visual and lifecycle results as baselines.
+- Diagnose the isolated local key lookup failure from C4-D.4.4. Both fixture signatures passed external `gpgv`, but Pacman stopped before installation. See [checkpoints](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
+- After resolving that cause, complete the two signed-fixture rendering transactions for the exact `1.2-3` candidate and the final preservation checks. The launchers, mode configurations and ABI rejection paths already passed. Existing visual and lifecycle campaigns remain historical baselines; do not repeat them solely for this harness failure.
 - Extend the recovery tests to native upgrade and downgrade, mid-write interruption and full OS restoration if pursued.
 - Verify HTTPS repository transport, metadata and keyring lifecycle if distribution is planned.
 - Independently reproduce the AArch64 build and review source provenance.

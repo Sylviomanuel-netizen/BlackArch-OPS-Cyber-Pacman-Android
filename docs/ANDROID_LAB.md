@@ -28,9 +28,13 @@ The reported runtime test executed as a normal user. Fakeroot displayed simulate
 - Recovery tests operated inside private roots and did not replace the system Pacman.
 - Download/removal tests used a temporary local HTTP server bound to loopback. The server was reported stopped after testing.
 
-## C4-D.4.1 / Isolation for the private 1.2-3 package
+## C4-D.4 / Isolation and private 1.2-3 validation
 
-The package and original ABI checks passed. Two attempts to create a network namespace failed in the Android AArch64 session. The historical private roots, database paths and loopback fixtures are useful for controlling test inputs. C4-D.4 requires verified network and filesystem boundaries before the candidate runs.
+The package and original ABI checks passed. Rootless namespace attempts failed because the available Android kernel lacks user namespace support. The operator subsequently established a privileged network/mount sandbox and dropped privileges for the test process. The reported checks confirmed read-only system inputs, writable memory-backed temporary storage, and only loopback interfaces/routes active inside the private network namespace. Loopback remains available for the private fakeroot TCP runtime.
+
+C4-D.4.2 authenticated the candidate staging. C4-D.4.3 passed launcher/configuration checks and both deliberate ABI mismatch cases with exit 78. In C4-D.4.4, external `gpgv` authentication passed for both fixtures, but the isolated Pacman process could not locate the laboratory signing key. CyberProgress stopped during package loading, before fixture installation; StealthMatrix was not reached. The cause is unconfirmed. The next step is a focused local GnuPG/keyring diagnostic under the same boundaries, preserving signature enforcement.
+
+After the failed attempt, the reported original binary, library and configuration checks matched, and the active package remained `1.2-2`. This preservation result does not close functional C4-D.4.4 or final C4-D.4.5.
 
 Use a dedicated lab with its own writable root and database, separate from the active Android installation and BlackArch Termux. See [the current checkpoint](CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
 
