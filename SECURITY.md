@@ -4,6 +4,8 @@
 
 Cyber Pacman V1.2-2 is an independent downstream frontend with a reported signed native installation on one BlackArch Android AArch64 chroot (A08.6). This private repository contains documentation and a source patch, not an installer, public binary release or supported replacement for official Pacman.
 
+The final 1.2-3 candidate passed the reported C4-G.4 Android laboratory campaign, including mandatory trusted signatures, unsigned rejection, isolated installation and removal. It remains unsigned and uninstalled on the host. See [closure](docs/ANDROID_CLOSURE.md). Laboratory trust is not production trust.
+
 ## Safe use
 
 - Preserve system Pacman, pacman-conf, libalpm and pacman.conf. Keep custom directives in the separate Cyber Pacman configurations.
