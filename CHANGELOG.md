@@ -1,5 +1,15 @@
 # Changelog
 
+## C4-G.4 | Android laboratory closure | 2026-12-08
+
+- Supersede the expired fixture-key hold with successful C4-D.4.4-R1 and D.4.5 laboratory validation.
+- Record integrated source reconstruction, native archive generation, both rendering modes, launcher and ABI rejection tests, mandatory signature enforcement, isolated installation and removal.
+- Six evidence manifests, 13 protected originals, nine installed payloads and ownership checks passed; 19 inventory entries, zero altered.
+- Original final candidate unsigned; active 1.2-2 preserved. No host installation, desktop development or public release.
+- See [bilingual closure record](docs/ANDROID_CLOSURE.md) for hashes, limitations and remaining release gates.
+
+Earlier entries below are historical snapshots, not current status.
+
 ## C4-D.4.4 diagnostic | expired fixture key | 2026-12-07
 
 - Record GnuPG 2.4.9 finding the laboratory key in both keyring selection modes, with and without fakeroot. The key expired on 2026-12-04 at 23:12:24 UTC; verification reported KEYEXPIRED and EXPKEYSIG despite VALIDSIG and exit 0.
