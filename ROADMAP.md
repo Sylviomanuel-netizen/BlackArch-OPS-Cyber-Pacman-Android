@@ -35,11 +35,13 @@
 - [x] C4-D.4.2 authenticate and extract the private candidate into Android staging (reported).
 - [x] C4-D.4.3 verify launchers, mode directives and both ABI rejection paths with exit 78 (reported).
 - [x] C4-D.4.4 diagnose the fixture key: present but expired in both native and fakeroot GnuPG checks; zero candidate transactions (reported).
-- [ ] Obtain narrow authorization for fresh signatures on the two synthetic fixtures; the current C4-D.4 scope excludes signing. A guarded revision is prepared but unexecuted.
-- [ ] C4-D.4.4 complete both signed-fixture rendering transactions with valid fixture trust material. First attempt stopped before installation; StealthMatrix was not reached.
-- [ ] C4-D.4.5 close preservation checks after successful functional validation. Checks after the failed attempt already matched the originals and active `1.2-2`.
-- [ ] C4-E review corresponding source and distribution materials.
-- [ ] C4-F evaluate signing under separate authorization.
+- [x] Scoped fixture-signing authorization and successful R1 recovery (reported).
+- [x] C4-D.4.4-R1 both signed-fixture rendering transactions passed (reported).
+- [x] C4-D.4.5 preservation checks passed (reported).
+- [x] C4-E technical source/license inventory (reported); final distribution review remains pending.
+- [x] C4-F portable build materials prepared (reported).
+- [x] C4-G integrated reconstruction, native package, functional and lifecycle validation; final closure PASS (reported).
+- [ ] C4-H final GPL review, release audit and upgrade/rollback preparation. Production signing requires separate authorization.
 
 ## ThinkPad / x86_64
 
@@ -56,4 +58,4 @@
 - [ ] Review license and source-distribution obligations before binary distribution.
 - [ ] Obtain separate authorization for any public release or upstream submission.
 
-Public release remains on HOLD. The active checkpoint is C4-D.4.4 on HOLD; C4-D.4.3 is the latest completed functional checkpoint. See the [checkpoint record](docs/CHECKPOINTS.md) and the [reported `1.2-2` deployment](docs/ANDROID_RELEASE.md).
+Public release remains on HOLD. The latest completed checkpoint is [C4-G.4](docs/ANDROID_CLOSURE.md); desktop development remains on HOLD. See the [checkpoint record](docs/CHECKPOINTS.md) and the [reported `1.2-2` deployment](docs/ANDROID_RELEASE.md).
