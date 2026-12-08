@@ -28,15 +28,17 @@ The reported runtime test executed as a normal user. Fakeroot displayed simulate
 - Recovery tests operated inside private roots and did not replace the system Pacman.
 - Download/removal tests used a temporary local HTTP server bound to loopback. The server was reported stopped after testing.
 
-## C4-D.4 / Isolation and private 1.2-3 validation
+## C4-D.4 / Isolation and private 1.2-3 validation (historical)
+
+The initial failure and proposed recovery below are historical. C4-D.4.4-R1 subsequently passed under scoped authorization, followed by C4-D.4.5 and C4-G.4. See [final closure](ANDROID_CLOSURE.md).
 
 The package and original ABI checks passed. Rootless namespace attempts failed because the available Android kernel lacks user namespace support. The operator subsequently established a privileged network/mount sandbox and dropped privileges for the test process. The reported checks confirmed read-only system inputs, writable memory-backed temporary storage, and only loopback interfaces/routes active inside the private network namespace. Loopback remains available for the private fakeroot TCP runtime.
 
 C4-D.4.2 authenticated the candidate staging. C4-D.4.3 passed launcher/configuration checks and both deliberate ABI mismatch cases with exit 78. In C4-D.4.4, external `gpgv` authentication passed for both fixtures, but the isolated Pacman process could not locate the laboratory signing key. CyberProgress stopped during package loading, before fixture installation; StealthMatrix was not reached. The subsequent diagnostic found the key present in default and explicit keyrings, both with and without fakeroot, but expired. It reported KEYEXPIRED and EXPKEYSIG; zero candidate transactions ran. The recorded expiry is 2026-12-04 at 23:12:24 UTC. GnuPG documents that gpgv does not check key expiration or revocation, so the outer precheck had not established current key validity.
 
-A prepared revision would create a temporary 30-day signing key inside the isolated lab and sign only byte-identical copies of the two synthetic fixtures. It adds explicit key lifetime, signer, signature-status and trust checks before transactions, preserves only public evidence, and removes the temporary private key before candidate execution. This revision is not executed: new laboratory signing requires a scoped exception to the current no-signing authorization. The candidate package, original fixtures, system clock and signature policy remain unchanged.
+A prepared revision would create a temporary 30-day signing key inside the isolated lab and sign only byte-identical copies of the two synthetic fixtures. It adds explicit key lifetime, signer, signature-status and trust checks before transactions, preserves only public evidence, and removes the temporary private key before candidate execution. At the historical checkpoint this revision was unexecuted; scoped authorization and successful execution followed. The candidate package, original fixtures, system clock and signature policy remain unchanged.
 
-After the failed attempt, the reported original binary, library and configuration checks matched, and the active package remained `1.2-2`. This preservation result does not close functional C4-D.4.4 or final C4-D.4.5.
+After the failed attempt, the reported original binary, library and configuration checks matched, and the active package remained `1.2-2`. This preservation result alone did not close functional C4-D.4.4 or final C4-D.4.5; the subsequent R1 run did.
 
 Use a dedicated lab with its own writable root and database, separate from the active Android installation and BlackArch Termux. See [the current checkpoint](CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
 
