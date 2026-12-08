@@ -19,7 +19,11 @@ Revision 1.2-1 was staged privately using a TCP fakeroot runtime. Revision 1.2-2
 
 The native transaction used official Pacman, strict local signature policy, root-owned staging and a dedicated release keyring with no remote repositories registered in the temporary configuration. Dependency checks and system hooks remained active. See [Android deployment](../docs/ANDROID_RELEASE.md) for operating and recovery details.
 
-## Android AArch64 | private candidate V1.2-3
+## Android AArch64 | final native candidate V1.2-3
+
+Final C4-G native archive: **92,873 bytes**, SHA-256 `71c7551e366e1f3fe070248dacfedac0121f5eefd9df83f58705ee22390754fa`. Original unsigned; temporary signed copy passed isolated install/removal, nine payload and ownership checks, 19 inventory entries with zero altered. Native BUILDINFO is not makepkg-generated. See [closure](../docs/ANDROID_CLOSURE.md).
+
+## Android AArch64 | historical C4-D candidate V1.2-3
 
 | Item | Reported value |
 |---|---|
@@ -29,7 +33,7 @@ The native transaction used official Pacman, strict local signature policy, root
 | Dependencies | pacman, glibc, libarchive, bash, coreutils |
 | Payload | Nine regular files verified against the package recipe |
 | Signature and deployment | Unsigned; not installed on the active system; executed only in the private Android laboratory |
-| Validation | C4-D.4.3 launchers and ABI guard passed as reported. C4-D.4.4 signed-fixture transactions are on HOLD during key lookup. |
+| Validation | C4-D.4.3 launchers and ABI guard passed as reported. C4-D.4.4 initially stopped during key lookup; subsequent R1 recovery passed. |
 
 The private binary recipe packaged the staged executables without compiling them during C4-D.2. Makepkg reported a formatting warning for `PACKAGER`. The audit found all nine destination paths already owned by the installed `1.2-2`. See [the checkpoint record](../docs/CHECKPOINTS.md#c4-d--private-android-aarch64-candidate).
 
