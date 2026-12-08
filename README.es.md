@@ -18,6 +18,10 @@ Investigación independiente de dos estilos opcionales de progreso para la termi
 
 > **ANDROID AARCH64 · OPERATIVO (REPORTADO):** A08.6 completado en el chroot Android del operador; A09 (validación y recuperación), A10.1 (reproducibilidad local) y A10.2-B4 (identidad upstream y trazabilidad fuente) completados según lo reportado. Pacman original permanece intacto. Este repositorio privado documenta la instalación; no distribuye un instalador ni un lanzamiento oficial.
 
+## Último checkpoint | 2026-12-08
+
+C4-G.4 PASS: [cierre técnico Android](docs/ANDROID_CLOSURE.md). Publicación y desarrollo desktop en HOLD.
+
 ## Resumen del proyecto
 
 | **CAMPO** | **DETALLES** |
@@ -26,7 +30,7 @@ Investigación independiente de dos estilos opcionales de progreso para la termi
 | Candidato privado para Android | Cyber Pacman `1.2-3` AArch64, sin firma |
 | Proyecto upstream | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Objetivo activo | AArch64 / BlackArch Android |
-| Último checkpoint | C4-D.4.3 pasó según lo reportado. C4-D.4.4 está en HOLD por la búsqueda de la clave dentro del aislamiento. |
+| Último checkpoint | C4-G.4 PASS: validación de laboratorio Android completada (reportada). [Cierre final](docs/ANDROID_CLOSURE.md). |
 | Alcance del parche | Cuatro archivos del frontend; 66 inserciones y 3 eliminaciones |
 | Límite de biblioteca | Este parche no modifica libalpm |
 | x86_64 / ThinkPad | Pruebas posteriores a la publicación de Android y sujetas a autorización separada de Central Command |
@@ -117,7 +121,7 @@ Consulta el [registro completo de checkpoints](docs/CHECKPOINTS.md), [reproducib
 - Las pruebas de política de firmas utilizaron keyrings aislados y paquetes de prueba.
 - Se instaló un paquete firmado en el chroot Android; el repositorio no distribuye binarios, instaladores ni archivos de claves.
 - La procedencia exacta de la receta oficial del paquete ARM sigue sin resolverse. Es una cuestión de verificación pendiente, no evidencia de actividad maliciosa.
-- Android alcanzó el hito funcional reportado de `1.2-2`. El paquete `1.2-3` pasó las comprobaciones de los launchers en aislamiento; las transacciones de renderizado con muestras firmadas siguen bloqueadas por la búsqueda de la clave del laboratorio.
+- Android alcanzó el hito funcional reportado de `1.2-2`. El candidato final `1.2-3` superó las pruebas aisladas de renderizado, launchers, instalación con firma obligatoria y eliminación. El fallo histórico de clave fue superado mediante recuperación de laboratorio.
 
 Lee [SECURITY.md](SECURITY.md), [procedencia](docs/PROVENANCE.md) y el [roadmap](ROADMAP.md) antes de reutilizar cualquier artefacto.
 
