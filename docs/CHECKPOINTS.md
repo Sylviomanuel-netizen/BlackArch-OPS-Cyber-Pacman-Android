@@ -50,7 +50,9 @@ See [Recovery](RECOVERY.md).
 
 See [Reproducibility](REPRODUCIBILITY.md) and [Provenance](PROVENANCE.md).
 
-## C4-D / Private Android AArch64 candidate
+## C4-D / Private Android AArch64 candidate (historical)
+
+The initial hold and pending actions below describe the historical attempt. C4-D.4.4-R1 and D.4.5 subsequently passed; see [C4-G.4 closure](ANDROID_CLOSURE.md).
 
 | Phase | Reported result | Boundary |
 |---|---|---|
@@ -80,8 +82,8 @@ ThinkPad preparation verified that a private copy of QEMU 11.1.3 exposes the ARM
 - The repository records the checkpoint summaries, not the raw logs or a forensic device image.
 - Independent review of the underlying test evidence remains pending.
 - A08.1 through A08.6 are complete as reported, including authorized native installation.
-- Latest checkpoint is C4-D.4.4 on HOLD with an expired fixture key diagnosed; fixture-signing authorization and successful transactions remain pending. C4-D.4.3 is the latest completed functional checkpoint. Original-system preservation after the failed attempt passed as reported.
-- C4-E corresponding-source review, GPL compliance and the final release audit are pending. C4-F signing and public release require separate authorization.
+- Latest checkpoint is C4-G.4 PASS (2026-12-08). Both rendering modes, final native package lifecycle and preservation passed as reported. See [closure](ANDROID_CLOSURE.md).
+- C4-E/F technical source review and build materials prepared as reported; final GPL compliance and release audit remain pending. Production signing and public release require separate authorization.
 - Android AArch64 remains the active validation scope. ThinkPad testing is deferred until after the Android release milestone.
 - No public binary release or upstream submission is claimed.
 
