@@ -1,3 +1,18 @@
+## Current Android release-readiness state | C4-I.4-A.5 / C4-I.5 | 2026-12-10
+
+The operator-reported C4-I.4-A.5 cryptographic closure passed. See [cryptographic validation](../docs/ANDROID_KEYRING_VALIDATION.md) and [private release-readiness checklist](../docs/ANDROID_RELEASE_READINESS.md).
+
+- Active Android installation: 1.2-2, preserved.
+- Final 1.2-3 candidate: 92,873 bytes, SHA-256 `71c7551e366e1f3fe070248dacfedac0121f5eefd9df83f58705ee22390754fa`; original archive remains unsigned.
+- Isolated positive and negative Pacman/libalpm transaction tests: PASS as reported.
+- Production keyring/configuration unchanged; no live 1.2-3 installation.
+- Source completeness, exact ARM recipe provenance, component-level GPL review and independent reproduction remain release gates.
+- Production signing, live installation, binary upload, public distribution and x86_64 work remain HOLD.
+
+C4-I.5 is private documentation/evidence preparation only. It does not authorize a release or change the historical package records below.
+
+---
+
 # Packaging status
 
 ## Android AArch64 | V1.2-2
