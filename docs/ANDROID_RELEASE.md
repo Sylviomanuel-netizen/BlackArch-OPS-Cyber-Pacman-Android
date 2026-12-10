@@ -1,3 +1,15 @@
+# Current status addendum | 2026-12-10
+
+The earlier deployment narrative below is a historical account of the signed 1.2-2 deployment and earlier 1.2-3 checkpoints. Current cryptographic closure is recorded in [C4-I.4 validation](ANDROID_KEYRING_VALIDATION.md).
+
+C4-I.4-A.1–A.5 passed according to the operator-supplied terminal evidence. The isolated lab accepted a trusted temporary signature, rejected unsigned input, rejected an invalid signature and a valid signature with insufficient signer trust, and completed disposable install/removal checks. Production keyring/configuration remained unchanged; active 1.2-2 remains preserved; the original 1.2-3 candidate remains unsigned and not installed.
+
+C4-I.5 is open for private release-readiness documentation only. Source completeness, ARM recipe provenance, GPL/component review and independent reproduction remain outstanding. See [release-readiness checklist](ANDROID_RELEASE_READINESS.md).
+
+Production signing, live installation, package upload, public distribution and ThinkPad x86_64 development remain HOLD. This addendum does not supersede historical transcripts or authorize deployment.
+
+---
+
 # Android AArch64 deployment | Cyber Pacman V1.2-2
 
 **Status:** operational on the operator's BlackArch Android chroot, as reported in terminal transcripts dated 2026-12-04 UTC. Native deployment checkpoint: A08.6. This page covers the signed `1.2-2` deployment. This is an independent, limited-device deployment, not an official Arch/BlackArch release or a general-purpose installer.
