@@ -36,3 +36,10 @@ Only sanitized operator-reported summaries are stored here, not raw logs, privat
 Reconstrucción de ambos binarios idéntica en el entorno examinado; CyberProgress y StealthMatrix aprobados (2/2 transacciones, 4/4 archivos de muestras); rechazo de modo inválido y ABI alterada 2/2 cada uno. Pacman original rechazó el paquete sin firma y aceptó una copia firmada temporalmente en laboratorio. Instalación y eliminación aisladas aprobadas; 9/9 archivos y propietarios, 19 entradas MTREE sin alteraciones, cero archivos residuales del candidato, 13/13 originales protegidos y 6/6 manifiestos verificados.
 
 **Límites:** aislamiento con kernel compartido, propiedad simulada, registros de dependencias copiados, sin prueba de actualización real ni sistema operativo independiente. Scriptlets y hooks fuera del alcance. Advertencia de keyring documentada; eliminación de clave temporal no equivale a borrado seguro de memoria. BUILDINFO nativo no generado por makepkg. Revisión GPL, procedencia de receta ARM, reproducción independiente y auditoría final pendientes. Publicación, firma de producción y desarrollo desktop en HOLD.
+
+
+## C4-I.4-A.5 cryptographic closure addendum | 2026-12-10
+
+The subsequent operator-reported C4-I.4-A.5 closure is documented in [ANDROID_KEYRING_VALIDATION.md](ANDROID_KEYRING_VALIDATION.md). It records trusted-signature acceptance, unsigned/invalid/untrusted-signature rejection, isolated package lifecycle checks, and preservation of production keyring/configuration and active 1.2-2. The original 1.2-3 candidate remains unsigned.
+
+This later closure does not remove the limitations above: shared-kernel isolation, simulated ownership, no live production upgrade, no independent reproduction, unresolved exact ARM recipe provenance, and incomplete GPL distribution review. C4-I.5 readiness preparation is tracked separately in [ANDROID_RELEASE_READINESS.md](ANDROID_RELEASE_READINESS.md). Production signing, live installation, public distribution and desktop development remain on HOLD.
