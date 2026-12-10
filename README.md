@@ -18,9 +18,9 @@ Independent research into optional Pacman terminal progress-rendering modes: **C
 
 > **ANDROID AARCH64 · OPERATIONAL (REPORTED):** A08.6 passed on the operator's Android chroot; A09 validation and recovery, A10.1 local reproducibility and A10.2-B4 upstream identity and source lineage checks are now complete as reported. The original Pacman remains intact. This private repository documents the deployment; it does not distribute an installer or an official Arch Linux / BlackArch release.
 
-## Latest checkpoint | 2026-12-08
+## Latest checkpoint | 2026-12-10
 
-C4-G.4 PASS: [Android technical closure](docs/ANDROID_CLOSURE.md). Public release and desktop development remain on HOLD.
+C4-I.4-A.5 PASS (operator-reported): [cryptographic validation](docs/ANDROID_KEYRING_VALIDATION.md). C4-I.5 private release-readiness preparation is in progress: [readiness gates](docs/ANDROID_RELEASE_READINESS.md). Production signing, live installation, binary upload, public distribution and desktop development remain on HOLD.
 
 ## Project at a glance
 
@@ -30,11 +30,11 @@ C4-G.4 PASS: [Android technical closure](docs/ANDROID_CLOSURE.md). Public releas
 | Private Android candidate | Cyber Pacman `1.2-3` AArch64, unsigned |
 | Upstream project | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Current research target | AArch64 / BlackArch Android |
-| Current checkpoint | C4-G.4 PASS: Android laboratory validation complete (reported). [Final closure](docs/ANDROID_CLOSURE.md). |
+| Current checkpoint | C4-I.4-A.5 cryptographic closure PASS (reported); C4-I.5 private readiness preparation in progress. [Validation](docs/ANDROID_KEYRING_VALIDATION.md) · [Readiness](docs/ANDROID_RELEASE_READINESS.md) |
 | Patch scope | Four Pacman frontend files; 66 insertions and 3 deletions |
 | Library boundary | This patch does not modify libalpm |
 | x86_64 / ThinkPad | Further testing deferred until after Android release and separate Central Command authorization |
-| Release status | Signed `1.2-2` installed as reported. `1.2-3` is private and uninstalled. Public release HOLD. |
+| Release status | Signed `1.2-2` installed as reported. `1.2-3` remains unsigned and uninstalled. Production signing, live installation and distribution HOLD. |
 | Evidence status | Owner-supplied terminal transcripts; independent device-evidence review pending |
 
 ## Quick usage (installed Android edition)
