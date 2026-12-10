@@ -1,3 +1,13 @@
+## C4-I.4-A.5 / C4-I.5 | Android cryptographic closure and private readiness | 2026-12-10
+
+- Record operator-reported C4-I.4-A.5 cryptographic operational closure, including positive and negative isolated libalpm signature tests.
+- Preserve active Android 1.2-2 and the original unsigned 1.2-3 candidate; production keyring/configuration unchanged in supplied evidence.
+- Update [Android keyring validation](docs/ANDROID_KEYRING_VALIDATION.md), [Android release status](docs/ANDROID_RELEASE.md), and [packaging status](packaging/README.md).
+- Open [C4-I.5 private release-readiness preparation](docs/ANDROID_RELEASE_READINESS.md): source completeness, ARM recipe provenance, license review, reproducibility, package integrity and trust-plan gates documented.
+- No production signing, live installation, binary upload, public release, repository visibility change, or x86_64 development.
+
+Earlier entries below are historical snapshots, not current status.
+
 # Changelog
 
 ## C4-G.4 | Android laboratory closure | 2026-12-08
