@@ -18,9 +18,9 @@ Investigación independiente de dos estilos opcionales de progreso para la termi
 
 > **ANDROID AARCH64 · OPERATIVO (REPORTADO):** A08.6 completado en el chroot Android del operador; A09 (validación y recuperación), A10.1 (reproducibilidad local) y A10.2-B4 (identidad upstream y trazabilidad fuente) completados según lo reportado. Pacman original permanece intacto. Este repositorio privado documenta la instalación; no distribuye un instalador ni un lanzamiento oficial.
 
-## Último checkpoint | 2026-12-08
+## Último checkpoint | 2026-12-10
 
-C4-G.4 PASS: [cierre técnico Android](docs/ANDROID_CLOSURE.md). Publicación y desarrollo desktop en HOLD.
+C4-I.4-A.5 PASS (según evidencia del operador): [validación criptográfica](docs/ANDROID_KEYRING_VALIDATION.md). C4-I.5: preparación privada de requisitos de lanzamiento en curso: [lista de verificación](docs/ANDROID_RELEASE_READINESS.md). Firma de producción, instalación real, carga de binarios, distribución pública y desarrollo desktop permanecen en HOLD.
 
 ## Resumen del proyecto
 
@@ -30,11 +30,11 @@ C4-G.4 PASS: [cierre técnico Android](docs/ANDROID_CLOSURE.md). Publicación y 
 | Candidato privado para Android | Cyber Pacman `1.2-3` AArch64, sin firma |
 | Proyecto upstream | [Pacman](https://gitlab.archlinux.org/pacman/pacman) |
 | Objetivo activo | AArch64 / BlackArch Android |
-| Último checkpoint | C4-G.4 PASS: validación de laboratorio Android completada (reportada). [Cierre final](docs/ANDROID_CLOSURE.md). |
+| Último checkpoint | C4-I.4-A.5 cierre criptográfico PASS (reportado); C4-I.5 preparación privada en curso. [Validación](docs/ANDROID_KEYRING_VALIDATION.md) · [Requisitos](docs/ANDROID_RELEASE_READINESS.md) |
 | Alcance del parche | Cuatro archivos del frontend; 66 inserciones y 3 eliminaciones |
 | Límite de biblioteca | Este parche no modifica libalpm |
 | x86_64 / ThinkPad | Pruebas posteriores a la publicación de Android y sujetas a autorización separada de Central Command |
-| Lanzamiento | `1.2-2` firmado e instalado según lo reportado. `1.2-3` privado y sin instalar. Publicación en HOLD. |
+| Lanzamiento | `1.2-2` firmado e instalado según lo reportado. `1.2-3` permanece sin firma y sin instalar. Firma de producción, instalación real y distribución en HOLD. |
 | Evidencia | Transcripciones aportadas por el operador; revisión independiente pendiente |
 
 ## Uso rápido (edición Android instalada)
