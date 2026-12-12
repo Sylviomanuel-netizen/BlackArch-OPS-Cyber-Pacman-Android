@@ -1,0 +1,92 @@
+[
+  {
+    "patch": "revertme-makepkg-remove-libdepends-and-libprovides.patch",
+    "declared_author": "Allan McRae <allan@archlinux.org>",
+    "declared_patch_date": "Sun, 12 Dec 2021 12:24:04 +1000",
+    "application_direction": "REVERSE",
+    "expected_tree": "1c2c74c6dce1374ec0a56db7f8903cc50fdb9df0",
+    "sha256": "b3bce9d662e189e8e49013b818f255d08494a57e13fc264625f852f087d3def2",
+    "paths": [
+      "doc/PKGBUILD.5.asciidoc",
+      "scripts/makepkg.sh.in"
+    ],
+    "author_authentication": "UNVERIFIED"
+  },
+  {
+    "patch": "patch-reproducible-builds.patch",
+    "declared_author": "Jelle van der Waa <jelle@archlinux.org>",
+    "declared_patch_date": "Sat, 17 Aug 2024 15:58:36 +0200",
+    "application_direction": "FORWARD",
+    "expected_tree": "8457fba3a6dd4d1a10e4793c30441f1a371a0f09",
+    "sha256": "de428b496a825772ef49ec5555a386a4b23ffa10b9dfd9907f0671d5c1dc2178",
+    "paths": [
+      "lib/libalpm/add.c",
+      "test/pacman/README",
+      "test/pacman/meson.build",
+      "test/pacman/pmrule.py",
+      "test/pacman/pmtest.py",
+      "test/pacman/tests/source_date_epoch_install.py"
+    ],
+    "author_authentication": "UNVERIFIED"
+  },
+  {
+    "patch": "0001-libalpm-invalidate-curl-data-in-child.patch",
+    "declared_author": "Christian Hesse <mail@eworm.de>",
+    "declared_patch_date": "Thu, 30 Apr 2026 12:31:13 +0200",
+    "application_direction": "FORWARD",
+    "expected_tree": "2b98a564b9b8b39799022ca05e56144c86cac10d",
+    "sha256": "9a734e5d75be603d58aa92e8d29a15466b3ac2af6b7d6f6728dd5c3e5ed8758d",
+    "paths": [
+      "lib/libalpm/util.c"
+    ],
+    "author_authentication": "UNVERIFIED"
+  },
+  {
+    "patch": "0002-libalpm-use-curl-s-effective-url-without-authenticat.patch",
+    "declared_author": "Christian Hesse <mail@eworm.de>",
+    "declared_patch_date": "Thu, 15 Oct 2026 10:08:48 +0200",
+    "application_direction": "FORWARD",
+    "expected_tree": "38c882bb0dfcb67e35e8d8ad42e386281d5582a1",
+    "sha256": "021893dd44ec23251cfc0f2b81c12d832927ea60095d4d2956d9760e8bbfaa58",
+    "paths": [
+      "lib/libalpm/dload.c"
+    ],
+    "author_authentication": "UNVERIFIED"
+  },
+  {
+    "patch": "0001-Sychronize-filesystem.patch",
+    "declared_author": "Kevin Mihelich <kevin@archlinuxarm.org>",
+    "declared_patch_date": "Sat, 13 Sep 2014 18:58:16 -0600",
+    "application_direction": "FORWARD",
+    "expected_tree": "1e4606ea526304c38aa1561c14ddd0566b666190",
+    "sha256": "6c379199a6f5bdd64cfa7bd6b3c4acc6f34590fd1ff41e145627b113b59f9b56",
+    "paths": [
+      "lib/libalpm/trans.c"
+    ],
+    "author_authentication": "UNVERIFIED"
+  },
+  {
+    "patch": "0002-Revert-close-stdin-before-running-install-scripts.patch",
+    "declared_author": "Kevin Mihelich <kevin@archlinuxarm.org>",
+    "declared_patch_date": "Sat, 30 Jan 2016 17:19:03 -0700",
+    "application_direction": "FORWARD",
+    "expected_tree": "0a565e8cffee8b57a8bc57136f60d9eecbd9bc11",
+    "sha256": "c23f425e063a500fd7242bfff5a8d08ce22021e07e5383533d9f52f275160fd6",
+    "paths": [
+      "lib/libalpm/util.c"
+    ],
+    "author_authentication": "UNVERIFIED"
+  },
+  {
+    "patch": "0003-Revert-alpm_run_chroot-always-connect-parent2child-p.patch",
+    "declared_author": "Kevin Mihelich <kevin@archlinuxarm.org>",
+    "declared_patch_date": "Fri, 11 Mar 2016 20:11:24 -0700",
+    "application_direction": "FORWARD",
+    "expected_tree": "b63e8a7adb1b6c969d1171822fc7010045a970db",
+    "sha256": "d356afdfab33b1a250c53758c20ef202d292896c7b1830899fb2040ff2127a76",
+    "paths": [
+      "lib/libalpm/util.c"
+    ],
+    "author_authentication": "UNVERIFIED"
+  }
+]

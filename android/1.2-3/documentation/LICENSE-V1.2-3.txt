@@ -1,0 +1,29 @@
+BLACKARCH OPS | CYBER PACMAN V1.2-3
+AArch64 Private Source Candidate
+
+Copyright (C) 2026 BLACKARCH OPS
+
+Own contributions are licensed under GPL-2.0-or-later.
+
+Original Pacman copyright and license notices remain
+preserved. Third-party patch attribution is retained
+separately. No ownership over third-party contributions
+is claimed.
+
+The historical V1.2-2 copyright declaration remains
+unchanged and is included for provenance.
+
+The V1.2-3 build, raw-output adapter, finalization and
+package-staging tools carry GPL-2.0-or-later notices.
+
+The GNU General Public License is included in
+licenses/COPYING and source/COPYING.
+
+Historical modification dates and third-party author
+authentication retain their documented limitations.
+
+Technical attribution review has been performed.
+This does not constitute legal certification.
+
+Private validation only.
+Public distribution remains on HOLD.

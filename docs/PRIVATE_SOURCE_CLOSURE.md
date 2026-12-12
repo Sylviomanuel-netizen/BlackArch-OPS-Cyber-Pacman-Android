@@ -26,3 +26,21 @@ Preparación técnica privada completada según las evidencias del operador. Cin
 Next / Siguiente: C4-H.4 private candidate readiness assessment; C4-H.5 upgrade and rollback preparation, not execution.
 
 See [Android technical closure](ANDROID_CLOSURE.md). This addendum contains sanitized summaries only, not source archives, raw logs, private paths or keys.
+
+
+---
+
+## C4-I.5-F — Source distribution preparation
+
+The historical findings above remain preserved.
+
+The Android V1.2-3 source distribution candidate is now assembled
+under [android/1.2-3](../android/1.2-3/).
+
+See the [bilingual distribution status](ANDROID_SOURCE_DISTRIBUTION.md)
+for scope, licensing, validation evidence and outstanding limitations.
+
+Exact historical ARM recipe provenance remains unresolved.
+Independent recipient reconstruction has not been established.
+Production signing, live deployment, binary uploads and public
+distribution remain on HOLD until separately authorized.

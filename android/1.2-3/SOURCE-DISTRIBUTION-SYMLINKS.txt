@@ -1,0 +1,6 @@
+./source/src/pacman/ini.c -> ../common/ini.c
+./source/src/pacman/ini.h -> ../common/ini.h
+./source/src/pacman/util-common.c -> ../common/util-common.c
+./source/src/pacman/util-common.h -> ../common/util-common.h
+./source/src/util/util-common.c -> ../common/util-common.c
+./source/src/util/util-common.h -> ../common/util-common.h

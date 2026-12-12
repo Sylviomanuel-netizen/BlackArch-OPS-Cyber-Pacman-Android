@@ -1,0 +1,43 @@
+# Copyright (C) 2026 BLACKARCH OPS
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Private packaging of verified reconstructed binaries.
+
+pkgname=blackarch-ops-cyber-pacman
+pkgver=1.2
+pkgrel=3
+pkgdesc='Independent Pacman frontend with CyberProgress and StealthMatrix'
+arch=('aarch64')
+url='https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Cyber-Pacman'
+license=('GPL-2.0-or-later')
+
+depends=('pacman' 'glibc' 'libarchive' 'bash' 'coreutils')
+
+options=('!strip' '!debug' '!lto' '!purge' '!zipman')
+
+source=()
+sha256sums=()
+
+package() {
+    (
+        cd /payload
+        sha256sum --strict \
+            -c /input/PAYLOAD-SHA256.txt
+    ) || return 1
+
+    cp -a --no-preserve=ownership \
+        /payload/. "$pkgdir/" || return 1
+
+    chown -R 0:0 "$pkgdir" || return 1
+
+    [[ "$(find "$pkgdir" -type f | wc -l)" -eq 9 ]] \
+        || return 1
+
+    [[ -z "$(find "$pkgdir" -type l -print -quit)" ]] \
+        || return 1
+
+    (
+        cd "$pkgdir"
+        sha256sum --strict \
+            -c /input/PAYLOAD-SHA256.txt
+    )
+}

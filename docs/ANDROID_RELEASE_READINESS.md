@@ -109,3 +109,21 @@ La revisión preliminar confirma que el repositorio contiene LICENSE GPL versió
 Antes de cualquier distribución de binarios se requiere el código fuente correspondiente completo, scripts de compilación e instalación, procedencia de receta resuelta, inventario de licencias de terceros, avisos de copyright, reproducción independiente y revisión de cumplimiento. Esta lista es una evaluación técnica preliminar, no asesoría legal.
 
 Firma de producción, instalación real, carga de binarios, publicación pública y desarrollo x86_64 permanecen en HOLD. No se autoriza modificar el sistema, keyrings, configuración, instalación activa ni respaldos.
+
+
+---
+
+## C4-I.5-F — Source distribution preparation
+
+The historical findings above remain preserved.
+
+The Android V1.2-3 source distribution candidate is now assembled
+under [android/1.2-3](../android/1.2-3/).
+
+See the [bilingual distribution status](ANDROID_SOURCE_DISTRIBUTION.md)
+for scope, licensing, validation evidence and outstanding limitations.
+
+Exact historical ARM recipe provenance remains unresolved.
+Independent recipient reconstruction has not been established.
+Production signing, live deployment, binary uploads and public
+distribution remain on HOLD until separately authorized.

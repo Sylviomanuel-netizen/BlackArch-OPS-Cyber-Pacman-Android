@@ -1,0 +1,65 @@
+# BLACKARCH OPS MODIFICATION RECORD
+# Copyright (C) 2026 BLACKARCH OPS
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Own contribution: Historical custom binary packaging recipe.
+# Historical timestamp evidence: 2026-12-04 UTC.
+# Exact original modification date: unconfirmed.
+# Notice added: 2026-12-06 UTC.
+
+pkgname=blackarch-ops-cyber-pacman
+pkgver=1.2
+pkgrel=2
+pkgdesc='Independent Pacman frontend with CyberProgress and StealthMatrix'
+arch=('aarch64')
+url='https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Cyber-Pacman'
+license=('GPL-2.0-or-later')
+depends=('pacman' 'glibc' 'libarchive' 'bash' 'coreutils')
+options=('!strip' '!debug' '!lto')
+
+source=(
+    'pacman.bin'
+    'pacman-conf.bin'
+    'cyber-launcher'
+    'cyber.conf'
+    'stealth.conf'
+    'ABI-SHA256.txt'
+    'PROVENANCE.txt'
+    'COPYING'
+)
+
+package() {
+    local libdir="$pkgdir/usr/lib/blackarch-ops/cyber-pacman"
+    local sharedir="$pkgdir/usr/share/blackarch-ops/cyber-pacman"
+
+    install -Dm755 "$srcdir/pacman.bin" \
+        "$libdir/pacman"
+
+    install -Dm755 "$srcdir/pacman-conf.bin" \
+        "$libdir/pacman-conf"
+
+    install -Dm755 "$srcdir/cyber-launcher" \
+        "$pkgdir/usr/bin/cyber-pacman"
+
+    install -Dm755 "$srcdir/cyber-launcher" \
+        "$pkgdir/usr/bin/cyber-pacman-conf"
+
+    for file in cyber.conf stealth.conf ABI-SHA256.txt PROVENANCE.txt; do
+        install -Dm644 "$srcdir/$file" \
+            "$sharedir/$file"
+    done
+
+    install -Dm644 "$srcdir/COPYING" \
+        "$pkgdir/usr/share/licenses/$pkgname/COPYING"
+}
+
+
+sha256sums=(
+    '0e5c5a6011add2ad0cc6dd2f543c8b90571882898b1443367c22dc22fc19fbd9'
+    '5597d964798db3a9159703bbaf1018ca60ae892495b5cca2f70c048eca332b88'
+    '296f32e7e392d6431e883e8376025946612ce3e34dc9e8ff1a6e790161f1b6e6'
+    '4b22d092f42c9ca4b49676753f6fea68ce97b674e0ce2c8e79b77b6fe484adf5'
+    '34b7d54628512a45e9595ab6d600c0efa925a8ad83459b746f7754d833c9ad59'
+    '081150dbede73f853e9f485fe2a0da8287a6aa6b93370d09e0070d9f46ae000e'
+    'a9facd63a3cc70ed1d9f45d3b821f24c3f9cdcbcf8cb5b6dd7346dfc98d54ebd'
+    'ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6'
+)

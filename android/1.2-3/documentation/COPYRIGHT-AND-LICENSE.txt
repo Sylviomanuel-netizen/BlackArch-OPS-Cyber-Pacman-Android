@@ -1,0 +1,35 @@
+BLACKARCH OPS CYBER PACMAN V1.2-2
+
+Copyright (C) 2026 BLACKARCH OPS
+Own contributions: GPL-2.0-or-later
+
+The owner confirmed sufficient rights to license the
+own contributions, launcher, configurations and custom
+packaging recipe under GPL-2.0-or-later.
+
+BLACKARCH OPS is the approved public attribution identity.
+This statement does not establish a separate legal entity.
+
+Original Pacman copyright notices remain preserved.
+Third-party distribution patch attribution is recorded
+separately. No ownership over those changes is claimed.
+
+The original GPL text is retained in licenses/COPYING.
+
+Historical timestamp evidence:
+2026-12-03 UTC: Cyber C source files.
+2026-12-04 UTC: launcher, configurations and recipe.
+2026-12-05 UTC: combined Cyber patch.
+
+These timestamps are not certified authorship dates.
+Exact historical modification dates remain unconfirmed.
+
+Notice insertion date: 2026-12-06 UTC.
+
+The historical source and annotated source are distinct.
+The annotated source does not retain the historical Git
+tree identity because notice bytes have been added.
+
+This is a private review candidate.
+No public distribution is approved.
+Final GPL compliance review remains pending.

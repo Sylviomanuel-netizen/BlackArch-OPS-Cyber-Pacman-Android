@@ -1,0 +1,342 @@
+--- historical/source/src/pacman/callback.c
++++ annotated/source/src/pacman/callback.c
+@@ -1,3 +1,14 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * Copyright (C) 2026 BLACKARCH OPS
++ * Own contributions: GPL-2.0-or-later
++ * Modification: CyberProgress and StealthMatrix rendering.
++ * Historical timestamp evidence: 2026-12-03 UTC.
++ * Exact original modification date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original copyright and license notices retained.
++ */
++
+ /*
+  *  callback.c
+  *
+--- historical/source/src/pacman/conf.c
++++ annotated/source/src/pacman/conf.c
+@@ -1,3 +1,14 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * Copyright (C) 2026 BLACKARCH OPS
++ * Own contributions: GPL-2.0-or-later
++ * Modification: Parsing of CyberProgress and StealthMatrix directives.
++ * Historical timestamp evidence: 2026-12-03 UTC.
++ * Exact original modification date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original copyright and license notices retained.
++ */
++
+ /*
+  *  conf.c
+  *
+--- historical/source/src/pacman/conf.h
++++ annotated/source/src/pacman/conf.h
+@@ -1,3 +1,14 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * Copyright (C) 2026 BLACKARCH OPS
++ * Own contributions: GPL-2.0-or-later
++ * Modification: Configuration fields for Cyber and Stealth modes.
++ * Historical timestamp evidence: 2026-12-03 UTC.
++ * Exact original modification date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original copyright and license notices retained.
++ */
++
+ /*
+  *  conf.h
+  *
+--- historical/source/src/pacman/pacman-conf.c
++++ annotated/source/src/pacman/pacman-conf.c
+@@ -1,3 +1,14 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * Copyright (C) 2026 BLACKARCH OPS
++ * Own contributions: GPL-2.0-or-later
++ * Modification: Reporting of Cyber and Stealth configuration directives.
++ * Historical timestamp evidence: 2026-12-03 UTC.
++ * Exact original modification date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original copyright and license notices retained.
++ */
++
+ /*
+  *  pacman-conf.c - parse pacman configuration files
+  *
+--- historical/source/doc/PKGBUILD.5.asciidoc
++++ annotated/source/doc/PKGBUILD.5.asciidoc
+@@ -1,3 +1,17 @@
++////
++BLACKARCH OPS MODIFICATION RECORD
++This file differs from the upstream source.
++Historical distribution patches:
++revertme-makepkg-remove-libdepends-and-libprovides.patch
++Declared author: Allan McRae <allan@archlinux.org>
++Declared patch date: Sun, 12 Dec 2021 12:24:04 +1000
++Application: REVERSE
++Historical integration date: unconfirmed.
++Notice added: 2026-12-06 UTC.
++Original third-party rights and notices retained.
++No BLACKARCH OPS ownership claimed over third-party changes.
++////
++
+ PKGBUILD(5)
+ ===========
+ 
+--- historical/source/lib/libalpm/add.c
++++ annotated/source/lib/libalpm/add.c
+@@ -1,3 +1,17 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * This file differs from the upstream source.
++ * Historical distribution patches:
++ * patch-reproducible-builds.patch
++ * Declared author: Jelle van der Waa <jelle@archlinux.org>
++ * Declared patch date: Sat, 17 Aug 2024 15:58:36 +0200
++ * Application: FORWARD
++ * Historical integration date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original third-party rights and notices retained.
++ * No BLACKARCH OPS ownership claimed over third-party changes.
++ */
++
+ /*
+  *  add.c
+  *
+--- historical/source/lib/libalpm/dload.c
++++ annotated/source/lib/libalpm/dload.c
+@@ -1,3 +1,17 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * This file differs from the upstream source.
++ * Historical distribution patches:
++ * 0002-libalpm-use-curl-s-effective-url-without-authenticat.patch
++ * Declared author: Christian Hesse <mail@eworm.de>
++ * Declared patch date: Thu, 15 Oct 2026 10:08:48 +0200
++ * Application: FORWARD
++ * Historical integration date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original third-party rights and notices retained.
++ * No BLACKARCH OPS ownership claimed over third-party changes.
++ */
++
+ /*
+  *  dload.c
+  *
+--- historical/source/lib/libalpm/trans.c
++++ annotated/source/lib/libalpm/trans.c
+@@ -1,3 +1,17 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * This file differs from the upstream source.
++ * Historical distribution patches:
++ * 0001-Sychronize-filesystem.patch
++ * Declared author: Kevin Mihelich <kevin@archlinuxarm.org>
++ * Declared patch date: Sat, 13 Sep 2014 18:58:16 -0600
++ * Application: FORWARD
++ * Historical integration date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original third-party rights and notices retained.
++ * No BLACKARCH OPS ownership claimed over third-party changes.
++ */
++
+ /*
+  *  trans.c
+  *
+--- historical/source/lib/libalpm/util.c
++++ annotated/source/lib/libalpm/util.c
+@@ -1,3 +1,25 @@
++/*
++ * BLACKARCH OPS MODIFICATION RECORD
++ * This file differs from the upstream source.
++ * Historical distribution patches:
++ * 0001-libalpm-invalidate-curl-data-in-child.patch
++ * Declared author: Christian Hesse <mail@eworm.de>
++ * Declared patch date: Thu, 30 Apr 2026 12:31:13 +0200
++ * Application: FORWARD
++ * 0002-Revert-close-stdin-before-running-install-scripts.patch
++ * Declared author: Kevin Mihelich <kevin@archlinuxarm.org>
++ * Declared patch date: Sat, 30 Jan 2016 17:19:03 -0700
++ * Application: FORWARD
++ * 0003-Revert-alpm_run_chroot-always-connect-parent2child-p.patch
++ * Declared author: Kevin Mihelich <kevin@archlinuxarm.org>
++ * Declared patch date: Fri, 11 Mar 2016 20:11:24 -0700
++ * Application: FORWARD
++ * Historical integration date: unconfirmed.
++ * Notice added: 2026-12-06 UTC.
++ * Original third-party rights and notices retained.
++ * No BLACKARCH OPS ownership claimed over third-party changes.
++ */
++
+ /*
+  *  util.c
+  *
+--- historical/source/scripts/makepkg.sh.in
++++ annotated/source/scripts/makepkg.sh.in
+@@ -1,4 +1,16 @@
+ #!/bin/bash
++# BLACKARCH OPS MODIFICATION RECORD
++# This file differs from the upstream source.
++# Historical distribution patches:
++# revertme-makepkg-remove-libdepends-and-libprovides.patch
++# Declared author: Allan McRae <allan@archlinux.org>
++# Declared patch date: Sun, 12 Dec 2021 12:24:04 +1000
++# Application: REVERSE
++# Historical integration date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++# Original third-party rights and notices retained.
++# No BLACKARCH OPS ownership claimed over third-party changes.
++
+ #
+ #   makepkg - make packages compatible for use with pacman
+ #
+--- historical/source/test/pacman/README
++++ annotated/source/test/pacman/README
+@@ -1,3 +1,15 @@
++BLACKARCH OPS MODIFICATION RECORD
++This file differs from the upstream source.
++Historical distribution patches:
++patch-reproducible-builds.patch
++Declared author: Jelle van der Waa <jelle@archlinux.org>
++Declared patch date: Sat, 17 Aug 2024 15:58:36 +0200
++Application: FORWARD
++Historical integration date: unconfirmed.
++Notice added: 2026-12-06 UTC.
++Original third-party rights and notices retained.
++No BLACKARCH OPS ownership claimed over third-party changes.
++
+ README
+ ======
+ 
+--- historical/source/test/pacman/meson.build
++++ annotated/source/test/pacman/meson.build
+@@ -1,3 +1,15 @@
++# BLACKARCH OPS MODIFICATION RECORD
++# This file differs from the upstream source.
++# Historical distribution patches:
++# patch-reproducible-builds.patch
++# Declared author: Jelle van der Waa <jelle@archlinux.org>
++# Declared patch date: Sat, 17 Aug 2024 15:58:36 +0200
++# Application: FORWARD
++# Historical integration date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++# Original third-party rights and notices retained.
++# No BLACKARCH OPS ownership claimed over third-party changes.
++
+ pacman_tests = [
+   'tests/backup001.py',
+   'tests/cache-server-basic.py',
+--- historical/source/test/pacman/pmrule.py
++++ annotated/source/test/pacman/pmrule.py
+@@ -1,3 +1,15 @@
++# BLACKARCH OPS MODIFICATION RECORD
++# This file differs from the upstream source.
++# Historical distribution patches:
++# patch-reproducible-builds.patch
++# Declared author: Jelle van der Waa <jelle@archlinux.org>
++# Declared patch date: Sat, 17 Aug 2024 15:58:36 +0200
++# Application: FORWARD
++# Historical integration date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++# Original third-party rights and notices retained.
++# No BLACKARCH OPS ownership claimed over third-party changes.
++
+ #  Copyright (c) 2006 by Aurelien Foret <orelien@chez.com>
+ #  Copyright (c) 2006-2025 Pacman Development Team <pacman-dev@lists.archlinux.org>
+ #
+--- historical/source/test/pacman/pmtest.py
++++ annotated/source/test/pacman/pmtest.py
+@@ -1,3 +1,15 @@
++# BLACKARCH OPS MODIFICATION RECORD
++# This file differs from the upstream source.
++# Historical distribution patches:
++# patch-reproducible-builds.patch
++# Declared author: Jelle van der Waa <jelle@archlinux.org>
++# Declared patch date: Sat, 17 Aug 2024 15:58:36 +0200
++# Application: FORWARD
++# Historical integration date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++# Original third-party rights and notices retained.
++# No BLACKARCH OPS ownership claimed over third-party changes.
++
+ #  Copyright (c) 2006 by Aurelien Foret <orelien@chez.com>
+ #  Copyright (c) 2006-2025 Pacman Development Team <pacman-dev@lists.archlinux.org>
+ #
+--- historical/source/test/pacman/tests/source_date_epoch_install.py
++++ annotated/source/test/pacman/tests/source_date_epoch_install.py
+@@ -1,3 +1,15 @@
++# BLACKARCH OPS MODIFICATION RECORD
++# This file differs from the upstream source.
++# Historical distribution patches:
++# patch-reproducible-builds.patch
++# Declared author: Jelle van der Waa <jelle@archlinux.org>
++# Declared patch date: Sat, 17 Aug 2024 15:58:36 +0200
++# Application: FORWARD
++# Historical integration date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++# Original third-party rights and notices retained.
++# No BLACKARCH OPS ownership claimed over third-party changes.
++
+ self.description = "Check that installing a package retains INSTALL DATE with SOURCE_DATE_EPOCH"
+ 
+ p = pmpkg("pkg1")
+--- historical/launcher/cyber-launcher
++++ annotated/launcher/cyber-launcher
+@@ -1,4 +1,12 @@
+ #!/usr/bin/bash
++# BLACKARCH OPS MODIFICATION RECORD
++# Copyright (C) 2026 BLACKARCH OPS
++# SPDX-License-Identifier: GPL-2.0-or-later
++# Own contribution: Custom launcher and ABI compatibility guard.
++# Historical timestamp evidence: 2026-12-04 UTC.
++# Exact original modification date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++
+ set -Eeuo pipefail
+ 
+ unset LD_PRELOAD LD_LIBRARY_PATH LD_AUDIT
+--- historical/configuration/cyber.conf
++++ annotated/configuration/cyber.conf
+@@ -1,3 +1,11 @@
++# BLACKARCH OPS MODIFICATION RECORD
++# Copyright (C) 2026 BLACKARCH OPS
++# SPDX-License-Identifier: GPL-2.0-or-later
++# Own contribution: CyberProgress configuration.
++# Historical timestamp evidence: 2026-12-04 UTC.
++# Exact original modification date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++
+ [options]
+ Include = /etc/pacman.conf
+ 
+--- historical/configuration/stealth.conf
++++ annotated/configuration/stealth.conf
+@@ -1,3 +1,11 @@
++# BLACKARCH OPS MODIFICATION RECORD
++# Copyright (C) 2026 BLACKARCH OPS
++# SPDX-License-Identifier: GPL-2.0-or-later
++# Own contribution: StealthMatrix configuration.
++# Historical timestamp evidence: 2026-12-04 UTC.
++# Exact original modification date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++
+ [options]
+ Include = /etc/pacman.conf
+ 
+--- historical/packaging/PKGBUILD.historical
++++ annotated/packaging/PKGBUILD.historical
+@@ -1,3 +1,11 @@
++# BLACKARCH OPS MODIFICATION RECORD
++# Copyright (C) 2026 BLACKARCH OPS
++# SPDX-License-Identifier: GPL-2.0-or-later
++# Own contribution: Historical custom binary packaging recipe.
++# Historical timestamp evidence: 2026-12-04 UTC.
++# Exact original modification date: unconfirmed.
++# Notice added: 2026-12-06 UTC.
++
+ pkgname=blackarch-ops-cyber-pacman
+ pkgver=1.2
+ pkgrel=2

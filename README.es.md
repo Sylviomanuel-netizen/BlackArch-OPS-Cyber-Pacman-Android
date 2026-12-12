@@ -152,3 +152,15 @@ Proyecto de investigación independiente. No está afiliado, respaldado ni publi
 **BLACKARCH OPS | Investigar. Renderizar. Verificar. Preservar.**
 
 [Perfil BLACKARCH OPS](https://github.com/Sylviomanuel-netizen) · [Hydra Lab](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Hydra-Lab) · [Traffic Ops](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Traffic-Ops) · [SimpleX](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-SimpleX)
+
+## Android AArch64 | Distribución de código fuente V1.2-3
+
+- [Código fuente](android/1.2-3/)
+- [Estado de distribución y limitaciones](docs/ANDROID_SOURCE_DISTRIBUTION.md)
+- [Documentación de compilación](android/1.2-3/BUILDING.md)
+- [Estado de versión](android/1.2-3/RELEASE-STATUS.md)
+
+V1.2-3 es un candidato Android validado en privado.
+La reconstrucción independiente permanece sin verificar.
+No se establece despliegue de producción ni
+compatibilidad con sistemas x86_64.

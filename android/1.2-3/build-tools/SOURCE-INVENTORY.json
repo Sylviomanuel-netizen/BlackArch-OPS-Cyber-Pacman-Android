@@ -1,0 +1,4383 @@
+{
+  ".editorconfig": {
+    "mode": 420,
+    "sha256": "c7b54ecc5e5f0e0bc3b11fa9dd55b5390e9fcba4258992ed61e9bf210004d522",
+    "type": "file"
+  },
+  ".gitattributes": {
+    "mode": 420,
+    "sha256": "45f176da2a61ee2b2e38f90af5b9d8764356710e55d118885e33124b76596a04",
+    "type": "file"
+  },
+  ".gitignore": {
+    "mode": 420,
+    "sha256": "954da2ebe95bf65a1c6282723d8ba0826a34bb576db6a1954e395c2b7bc8871c",
+    "type": "file"
+  },
+  ".gitlab-ci.yml": {
+    "mode": 420,
+    "sha256": "0f2a0f43fe3dc415d18c782ee45ce596268cd56167317b8f255ad2d0c35b09ad",
+    "type": "file"
+  },
+  ".mailmap": {
+    "mode": 420,
+    "sha256": "28d4e4e87b2fdf49f0eaf05150eca8d49c5089ab43ab208d3d654393d9a74448",
+    "type": "file"
+  },
+  ".tx": {
+    "mode": 448,
+    "type": "directory"
+  },
+  ".tx/config": {
+    "mode": 420,
+    "sha256": "ac0a535f7f05057a239cae025a01af47b936d1d36f35df0118fff017bd53bcd0",
+    "type": "file"
+  },
+  "AUTHORS": {
+    "mode": 420,
+    "sha256": "da36f94d1f8fc619c5db27f581782186a2cd4302de39d792c908230927abcb92",
+    "type": "file"
+  },
+  "COPYING": {
+    "mode": 420,
+    "sha256": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+    "type": "file"
+  },
+  "HACKING": {
+    "mode": 420,
+    "sha256": "618cf4bfd2120fd9c3e8bf9dfa5d7f231c618ad7a7c1e8761d3beef18f66975a",
+    "type": "file"
+  },
+  "NEWS": {
+    "mode": 420,
+    "sha256": "30c0da27238efffb96b4fe27fcf512b2f7194f40cef4c6350681821af8d94bed",
+    "type": "file"
+  },
+  "README": {
+    "mode": 420,
+    "sha256": "2c850fa07c02b13d9fc5225f25899906a66817b97ac70e0d1a9b68ef44c2ecbf",
+    "type": "file"
+  },
+  "RELEASE": {
+    "mode": 420,
+    "sha256": "d24ca15b40be7821cf52c56fcb7f183074484eeb1140d1b54a4d3bb9e14fef0f",
+    "type": "file"
+  },
+  "TRANSLATORS": {
+    "mode": 420,
+    "sha256": "ec32eb8089d5bbf40f3d9e812e095b61ecbb0f360f48149274d912c613ec9f1b",
+    "type": "file"
+  },
+  "build-aux": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "build-aux/.gitignore": {
+    "mode": 420,
+    "sha256": "fff168bc59c51cd8672dbdea688c8e656543429f4cd7219e7c1d5e338f41e12a",
+    "type": "file"
+  },
+  "build-aux/cat-test-file": {
+    "mode": 493,
+    "sha256": "47951bc989527fe54bb320cd2ac94e7aa617209e70e22a60be4c6afc140f0629",
+    "type": "file"
+  },
+  "build-aux/edit-script.sh.in": {
+    "mode": 420,
+    "sha256": "a3c8c2d3f9d00e6bb4ae6305dc79c3df983e4e52334e3009020e40f03ccd1f6c",
+    "type": "file"
+  },
+  "build-aux/meson-make-symlink.sh": {
+    "mode": 420,
+    "sha256": "bfb3b2f7e7602c99f9c5b5758c45c1b41db0e5aff63e9e60b14e1a7c8e9514fa",
+    "type": "file"
+  },
+  "build-aux/print-failed-test-output": {
+    "mode": 493,
+    "sha256": "041c7c165a2c256556a5d278f7c8de5b9ab46a61c1b26be5f4cb4fe6a3d587be",
+    "type": "file"
+  },
+  "build-aux/script-wrapper.sh.in": {
+    "mode": 493,
+    "sha256": "2deb6cec1042031763d22785c265ad22c1252fa585421e35c0a14dd9a4213b4a",
+    "type": "file"
+  },
+  "build-aux/update-copyright": {
+    "mode": 493,
+    "sha256": "a44b5e3517ecf94b7f10d6f640a82091b5731327d39ac76f5755a0f7894ad447",
+    "type": "file"
+  },
+  "build-aux/update-po": {
+    "mode": 493,
+    "sha256": "eb4d5ec913f48f9db50218d126e4353897fc9fbf43693ea7b2b08f183c41d03e",
+    "type": "file"
+  },
+  "doc": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "doc/.gitignore": {
+    "mode": 420,
+    "sha256": "cedac14de26806d10e56420e22e1f7c4f0f7ae1b685722bf6fab6d73e923dc5b",
+    "type": "file"
+  },
+  "doc/BUILDINFO.5.asciidoc": {
+    "mode": 420,
+    "sha256": "1e910788cd08f22d51c5090c62917454d3186031b5a0d4b00e40cb80533b3484",
+    "type": "file"
+  },
+  "doc/Doxyfile.in": {
+    "mode": 420,
+    "sha256": "f22a4a7419272a46f867a8c2928758b898214d4f1d94914494d59fd9932d68da",
+    "type": "file"
+  },
+  "doc/PKGBUILD-example.txt": {
+    "mode": 420,
+    "sha256": "af375739bd74e03f619a041c04e8b8d3608bf9d6eeec4a0007522c619d581f87",
+    "type": "file"
+  },
+  "doc/PKGBUILD.5.asciidoc": {
+    "mode": 384,
+    "sha256": "9ace4b33900f91da4f6aba3a3a106c18560e7b403c99fff393267dd7894ba53d",
+    "type": "file"
+  },
+  "doc/alpm-hooks.5.asciidoc": {
+    "mode": 420,
+    "sha256": "2970cb35115a32a5d8a9652dfd795ad535d9354c36039fcc0d25929d9c3493d3",
+    "type": "file"
+  },
+  "doc/asciidoc.conf": {
+    "mode": 420,
+    "sha256": "34d7fcb89b88c09cd64ebc05bc3c6ab849db89ae75875b78ed40279ad522ccf8",
+    "type": "file"
+  },
+  "doc/footer.asciidoc": {
+    "mode": 420,
+    "sha256": "cb9b56fc6db6b2fe5f7eca1fea79f88cf744b4edb74b1d66e2e19fd3d8336949",
+    "type": "file"
+  },
+  "doc/index.asciidoc": {
+    "mode": 420,
+    "sha256": "5f8c7cff0211dbb1da4c27d8217af515a62bc0695c2ee7246d9ea18a0b78839f",
+    "type": "file"
+  },
+  "doc/makepkg-template.1.asciidoc": {
+    "mode": 420,
+    "sha256": "87360068f4035d16d804134029193f3c83d706b72a4fd50451553f9003ea6435",
+    "type": "file"
+  },
+  "doc/makepkg.8.asciidoc": {
+    "mode": 420,
+    "sha256": "a0897c0b8e9c037fd8a3d803e00d0dd8dc3533ddfe1873a3c38b2beb2b35c345",
+    "type": "file"
+  },
+  "doc/makepkg.conf.5.asciidoc": {
+    "mode": 420,
+    "sha256": "3a21c1e2f7d62b3f0fc313dddef6625216185043975e5593c6e6a5bb4dd08f15",
+    "type": "file"
+  },
+  "doc/meson.build": {
+    "mode": 420,
+    "sha256": "047fadf71571d793c8e5f4a1b095b13b4dbeff74ec74d024202c2acb99287a43",
+    "type": "file"
+  },
+  "doc/pacman-conf.8.asciidoc": {
+    "mode": 420,
+    "sha256": "a6307285a1053c5bbb5baa008bb3b35be7a455cf5943e2641c40e01fae03b79e",
+    "type": "file"
+  },
+  "doc/pacman-db-upgrade.8.asciidoc": {
+    "mode": 420,
+    "sha256": "cd0916fdc523491506819c38a698e1147d8864ccc371226e00a4cccd2f644b3a",
+    "type": "file"
+  },
+  "doc/pacman-key.8.asciidoc": {
+    "mode": 420,
+    "sha256": "abe7002f1b17014c99961a2e5b0740758591c64174155db1d9e6383fbe92668c",
+    "type": "file"
+  },
+  "doc/pacman.8.asciidoc": {
+    "mode": 420,
+    "sha256": "bf1569d62f74c1f380565ab55c4f8edb07d6d59ae3e5de3b79847ac6f520ee3b",
+    "type": "file"
+  },
+  "doc/pacman.conf.5.asciidoc": {
+    "mode": 420,
+    "sha256": "c8e659b15d77133699ac541cfdc162d66ae5580bad5996ee30149f76671fff8f",
+    "type": "file"
+  },
+  "doc/repo-add.8.asciidoc": {
+    "mode": 420,
+    "sha256": "11177a3c768e52578cfaef6b0931df5a2c733f588940e9f59ccc6b6055e6b015",
+    "type": "file"
+  },
+  "doc/submitting-patches.asciidoc": {
+    "mode": 420,
+    "sha256": "51772e3627dbea8d41fd77ed63a15fa52710781f83e0d900c45b464b569e1ad3",
+    "type": "file"
+  },
+  "doc/testpkg.8.asciidoc": {
+    "mode": 420,
+    "sha256": "2acbee0b2fefe19f0c89bb58c74cf2371cb481e0109a763e5096d823af829117",
+    "type": "file"
+  },
+  "doc/translation-help.asciidoc": {
+    "mode": 420,
+    "sha256": "78d24dc368046dad92ca92e3cea6b191b6d0a4b24995f3e2a7315aea4d1f47f5",
+    "type": "file"
+  },
+  "doc/vercmp.8.asciidoc": {
+    "mode": 420,
+    "sha256": "0f380c731056b73fbfb2178f85710c0d88cbee2372678193dc6547157a9b3fee",
+    "type": "file"
+  },
+  "etc": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "etc/.gitignore": {
+    "mode": 420,
+    "sha256": "87f1e78455d60390176947f8f52dea8b6931554540f90a586b13ebd2ebdd8162",
+    "type": "file"
+  },
+  "etc/makepkg.conf.d": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "etc/makepkg.conf.d/fortran.conf.in": {
+    "mode": 420,
+    "sha256": "2384fafe8c60c6061feb0ae5acb8a3853d8d1f6dea2b666d3d91fdfd7f3d4b09",
+    "type": "file"
+  },
+  "etc/makepkg.conf.d/rust.conf.in": {
+    "mode": 420,
+    "sha256": "efa99be43e5aef360f161c289a549e13b82d5fca98448098e61cf8c884f6de60",
+    "type": "file"
+  },
+  "etc/makepkg.conf.in": {
+    "mode": 420,
+    "sha256": "790addb328807460b9543c426eb2560ef0864f48b2b2a723157a664142a6526c",
+    "type": "file"
+  },
+  "etc/pacman.conf.in": {
+    "mode": 420,
+    "sha256": "ac3a61b3e07b280110ae666d95fca509a621e76f28fd270fba48e36192516568",
+    "type": "file"
+  },
+  "lib": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "lib/libalpm": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "lib/libalpm/.gitignore": {
+    "mode": 420,
+    "sha256": "5a88a7859feb9b684179070b91855852e7b4c50d1487d91c3004461b9e663d39",
+    "type": "file"
+  },
+  "lib/libalpm/add.c": {
+    "mode": 384,
+    "sha256": "7accfd0f9b1358cffdde5cd35b79f70c669c3221984785afa25986c41ac59e3a",
+    "type": "file"
+  },
+  "lib/libalpm/add.h": {
+    "mode": 420,
+    "sha256": "f21cb255a767f0939559231e65fecb1fab308684d563bdec31a7fe62da12dac0",
+    "type": "file"
+  },
+  "lib/libalpm/alpm.c": {
+    "mode": 420,
+    "sha256": "8bbb0a3c90f23d8904a78faaf907a645e9329ddd05652c2b410d695f18f0834a",
+    "type": "file"
+  },
+  "lib/libalpm/alpm.h": {
+    "mode": 420,
+    "sha256": "c959bb93bc24bf96c1432d0b12cc0453a796259076a28f91ba9a4cbcb3102d44",
+    "type": "file"
+  },
+  "lib/libalpm/alpm_list.c": {
+    "mode": 420,
+    "sha256": "3bb690c42eaef06e6bd2d512aadb47a61e14ab231a802d0abadb89285ece0ba3",
+    "type": "file"
+  },
+  "lib/libalpm/alpm_list.h": {
+    "mode": 420,
+    "sha256": "3d72b0f7cc518ee972ff55704c1b731d07d726084b35fe9830f5057928fb854b",
+    "type": "file"
+  },
+  "lib/libalpm/backup.c": {
+    "mode": 420,
+    "sha256": "7ea5150c7f9862341ac0c43dc4e52081431568389b162e047a8bb31892334e37",
+    "type": "file"
+  },
+  "lib/libalpm/backup.h": {
+    "mode": 420,
+    "sha256": "aab9afd7491e463a3f788249791f9de41908ee930befe38ee4d06c4068f4d0fa",
+    "type": "file"
+  },
+  "lib/libalpm/base64.c": {
+    "mode": 420,
+    "sha256": "184f8e335cf56953b8ca77e6d44dc623eec45052a09f4dff0dc8cfcf6f632581",
+    "type": "file"
+  },
+  "lib/libalpm/base64.h": {
+    "mode": 420,
+    "sha256": "6a9c626aaf4e140f05d2821b24a68eb6b20276c71436228fa798d8739345f3d6",
+    "type": "file"
+  },
+  "lib/libalpm/be_local.c": {
+    "mode": 420,
+    "sha256": "52fc17e6a34209ca93c65413f8f8b1cda863c943154626ccb60fbc6d705bb1bc",
+    "type": "file"
+  },
+  "lib/libalpm/be_package.c": {
+    "mode": 420,
+    "sha256": "24e5890647f80dd953586d8add314b396d0276a37e2f1468f685e90b809db4d7",
+    "type": "file"
+  },
+  "lib/libalpm/be_sync.c": {
+    "mode": 420,
+    "sha256": "9219f022d6a96579b9ec009a61715d09b406796dd707a2eb1b22e40c1df2683b",
+    "type": "file"
+  },
+  "lib/libalpm/conflict.c": {
+    "mode": 420,
+    "sha256": "246f14d75873d977ff94215b2f077fcecaf8ac25d7943a957cb2dc8cbfc542f5",
+    "type": "file"
+  },
+  "lib/libalpm/conflict.h": {
+    "mode": 420,
+    "sha256": "82058827379ed761be74b3b0d1a859ef9f41601978deb555f150b8af6d3a4b31",
+    "type": "file"
+  },
+  "lib/libalpm/db.c": {
+    "mode": 420,
+    "sha256": "1b572f7186866c4a4320eb907a435ab745d93cdde06f9a322862722fcebcaee4",
+    "type": "file"
+  },
+  "lib/libalpm/db.h": {
+    "mode": 420,
+    "sha256": "61e4045fe516a33b1a83ab4c4bcedefad0fc079b927b19ed2c4f287acc660fbe",
+    "type": "file"
+  },
+  "lib/libalpm/deps.c": {
+    "mode": 420,
+    "sha256": "e42e6c015dbe22107b2f79bf4137fa550a16c83ad4eaffd785cba5f750b34e56",
+    "type": "file"
+  },
+  "lib/libalpm/deps.h": {
+    "mode": 420,
+    "sha256": "f7280546d3807f9acdd1d37f9e321e453e226fae0ac916ae5f8d5387d99adcb9",
+    "type": "file"
+  },
+  "lib/libalpm/diskspace.c": {
+    "mode": 420,
+    "sha256": "ca82a13aa11fe2e192584167a14d811aed7d1bea2b971557bc18c7da5df3923e",
+    "type": "file"
+  },
+  "lib/libalpm/diskspace.h": {
+    "mode": 420,
+    "sha256": "705dd8724556b744d7a4b4e9710f2d255dfe40ec80094548e0e5f90fa4e294ca",
+    "type": "file"
+  },
+  "lib/libalpm/dload.c": {
+    "mode": 384,
+    "sha256": "62d862cef9e4fa3310e7b96383caf97b9a24af89c9d0b2da0dd34a7f05ca7832",
+    "type": "file"
+  },
+  "lib/libalpm/dload.h": {
+    "mode": 420,
+    "sha256": "ed840e834e36af00fef614c2c977e3eb3ee638634e5df73eef9bf36e11411d64",
+    "type": "file"
+  },
+  "lib/libalpm/error.c": {
+    "mode": 420,
+    "sha256": "03f2dd96ae525bfa2bce39de58136cac2dc00b8fe30b25cdcb1ddb967669dabe",
+    "type": "file"
+  },
+  "lib/libalpm/filelist.c": {
+    "mode": 420,
+    "sha256": "f6f59dadad483b44c477b0029f582e21f337f42bc49ca95dd0f707f2b9d243f8",
+    "type": "file"
+  },
+  "lib/libalpm/filelist.h": {
+    "mode": 420,
+    "sha256": "2333e01d776a534d672a550ccfcce1186f93cea79bcfcb3d0941f6191cbdd1af",
+    "type": "file"
+  },
+  "lib/libalpm/graph.c": {
+    "mode": 420,
+    "sha256": "c06482eab56a38467ff5f77544616a84928a05c16b1c0e92c4506d844bc5bfba",
+    "type": "file"
+  },
+  "lib/libalpm/graph.h": {
+    "mode": 420,
+    "sha256": "25790541f5738d2d73313e529fffe2d91c1cc4e0fb9d5ae54a7879a2b347b228",
+    "type": "file"
+  },
+  "lib/libalpm/group.c": {
+    "mode": 420,
+    "sha256": "04e167979624001ff6f0ea32540415cbb13167313c672cb27abfe005868863fe",
+    "type": "file"
+  },
+  "lib/libalpm/group.h": {
+    "mode": 420,
+    "sha256": "48ce01c9c97c2cc2a727678323bdc4f23d6e9b125d8a7909fa48938eabc2dcb7",
+    "type": "file"
+  },
+  "lib/libalpm/handle.c": {
+    "mode": 420,
+    "sha256": "3e2a3d55cab489beecd7276a8ea0adb53082be0f22a6110dcd84c62eb7c47c65",
+    "type": "file"
+  },
+  "lib/libalpm/handle.h": {
+    "mode": 420,
+    "sha256": "dbbbd0e6c537f85c7157418baf18081482a3a436cdb33cfc8613b388cce24e93",
+    "type": "file"
+  },
+  "lib/libalpm/hook.c": {
+    "mode": 420,
+    "sha256": "99f1044badd36f83bb781d9d59409b0cdff0f26e1aa95ebd88d0f25f776b199a",
+    "type": "file"
+  },
+  "lib/libalpm/hook.h": {
+    "mode": 420,
+    "sha256": "05ab14da8d7744e9a83827e2bd26f9f85fdb60f1322872820c82b343c0a8d60c",
+    "type": "file"
+  },
+  "lib/libalpm/libarchive-compat.h": {
+    "mode": 420,
+    "sha256": "3977d7040fab3aa99c8f90cbe25dd9eef9636469cc44599fa742ea7f09a2294e",
+    "type": "file"
+  },
+  "lib/libalpm/log.c": {
+    "mode": 420,
+    "sha256": "1133b633a3bcf16971a77d5cc0bc1ee6a66132c7d4eb6f8812a1e17caf950558",
+    "type": "file"
+  },
+  "lib/libalpm/log.h": {
+    "mode": 420,
+    "sha256": "d1d70a15b229ae25f2f2c3b19b46c961bcbca6245bcef83b7c83c4a2bf84d6f8",
+    "type": "file"
+  },
+  "lib/libalpm/meson.build": {
+    "mode": 420,
+    "sha256": "8a16e2211d62827172f6abdf6da8acb61e6fdf5a838e36cd08cc3e98584091d0",
+    "type": "file"
+  },
+  "lib/libalpm/package.c": {
+    "mode": 420,
+    "sha256": "08a8061b14e25f3e42100eeb4565c5e27efc102aeb7f73f1474fef5e96ed0433",
+    "type": "file"
+  },
+  "lib/libalpm/package.h": {
+    "mode": 420,
+    "sha256": "823b962955f7d6bdd33f6f2bdbd5b07d7acfad89105f9186e549fab47094dc68",
+    "type": "file"
+  },
+  "lib/libalpm/pkghash.c": {
+    "mode": 420,
+    "sha256": "2574de837d0b214fd9ce24361d92a7c5d8129318aaa6ab8fde6e82c605bf9d05",
+    "type": "file"
+  },
+  "lib/libalpm/pkghash.h": {
+    "mode": 420,
+    "sha256": "8ddd76a019a09cd1f44233f924006063ece6cfd2f92804cd7fd9b44634a3cd5d",
+    "type": "file"
+  },
+  "lib/libalpm/po": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "lib/libalpm/po/.gitignore": {
+    "mode": 420,
+    "sha256": "87621625ec707fad396bbf85b473536d1a9d50c0de9d59f3a732339b10538317",
+    "type": "file"
+  },
+  "lib/libalpm/po/LINGUAS": {
+    "mode": 420,
+    "sha256": "82078ca19a3ca6ec2250579bfd2805998e9e9063cde72d3622c2d07b462118e0",
+    "type": "file"
+  },
+  "lib/libalpm/po/Makevars": {
+    "mode": 420,
+    "sha256": "42a3ad4d7edadb3efbd64a075b1f85623484721cea76b964f615ed76406aefa7",
+    "type": "file"
+  },
+  "lib/libalpm/po/POTFILES.in": {
+    "mode": 420,
+    "sha256": "3a99b735de86a0745d55b07e6bc201d1a74740503bc2cec25195f3b6572a15f8",
+    "type": "file"
+  },
+  "lib/libalpm/po/ar.po": {
+    "mode": 420,
+    "sha256": "54f911338a9ba30f582099b4765b2c70e64411f9e5b26a5879a738d327b53241",
+    "type": "file"
+  },
+  "lib/libalpm/po/ast.po": {
+    "mode": 420,
+    "sha256": "98e911ed5b52a7fc628667e94c46084aff771d408960575f8ca798dea04142d1",
+    "type": "file"
+  },
+  "lib/libalpm/po/az_AZ.po": {
+    "mode": 420,
+    "sha256": "5792cb057051eb398520ef01288c4cfc392bdfe0d4c8bbdc5db2daef32b93da8",
+    "type": "file"
+  },
+  "lib/libalpm/po/bg.po": {
+    "mode": 420,
+    "sha256": "93b9ecbc689389a49beca9107c7d05034c8746b4b0b4aaf47171c0ec26a4c35d",
+    "type": "file"
+  },
+  "lib/libalpm/po/br.po": {
+    "mode": 420,
+    "sha256": "e03024a0015a8c568c1d46dc0936ba9d8f4c61b5d31118938e47280981d64d41",
+    "type": "file"
+  },
+  "lib/libalpm/po/ca.po": {
+    "mode": 420,
+    "sha256": "0888b521a4524c15313d4d97500b0beec456062615b9b6e2caad6ab4f7126d30",
+    "type": "file"
+  },
+  "lib/libalpm/po/cs.po": {
+    "mode": 420,
+    "sha256": "e74a880a2ebfef5ba820f7481f673833f5733ac6cf747aca5b46478547bce1ab",
+    "type": "file"
+  },
+  "lib/libalpm/po/da.po": {
+    "mode": 420,
+    "sha256": "35a614aef6a9d86e1c24be67e245602e1a59daa2ac994eed2ca9ecc2aeb44f02",
+    "type": "file"
+  },
+  "lib/libalpm/po/de.po": {
+    "mode": 420,
+    "sha256": "91cb312780c70d9bb37d16aac103fec2eca69513da6aa32ed36e4242dbe72941",
+    "type": "file"
+  },
+  "lib/libalpm/po/el.po": {
+    "mode": 420,
+    "sha256": "47fd4df542c1f64a2a4ae596eaa499a5cf5219904f921e8732a5d18f147fa3d6",
+    "type": "file"
+  },
+  "lib/libalpm/po/en_GB.po": {
+    "mode": 420,
+    "sha256": "690ed8e720f52a39818cb808b33b22509fffe98a8035579c3a6eb28a06d8f863",
+    "type": "file"
+  },
+  "lib/libalpm/po/eo.po": {
+    "mode": 420,
+    "sha256": "808636eedaf1de29aa452c4797fbe3bf13a7e6ad82ae280bc825c8b9370ae88d",
+    "type": "file"
+  },
+  "lib/libalpm/po/es.po": {
+    "mode": 420,
+    "sha256": "4cdf31ed0ca30e27f378f375298f0ff3888e06104261e790156243138c904ba6",
+    "type": "file"
+  },
+  "lib/libalpm/po/es_419.po": {
+    "mode": 420,
+    "sha256": "05c94c676af10f1243e8f23e8d3b45262314eb35272f0fab3c272ad48743c102",
+    "type": "file"
+  },
+  "lib/libalpm/po/eu.po": {
+    "mode": 420,
+    "sha256": "7b64e43f864774fe0d57950351f2bed4c9f347721efcccb431ebc352b3eae982",
+    "type": "file"
+  },
+  "lib/libalpm/po/eu_ES.po": {
+    "mode": 420,
+    "sha256": "d270ef9de613d5cd917481beb731b1311035525f193d96d61d7aace3271645d4",
+    "type": "file"
+  },
+  "lib/libalpm/po/fi.po": {
+    "mode": 420,
+    "sha256": "33ce7c816c0fe8b1b38eaa996fab9a50e4bf01998aa434a73ac219314a0da932",
+    "type": "file"
+  },
+  "lib/libalpm/po/fr.po": {
+    "mode": 420,
+    "sha256": "e51b60e75ae62965780d9d4330ca5d30c81b9c6c9ad2a5fe76494a5c2ba3bfbc",
+    "type": "file"
+  },
+  "lib/libalpm/po/gl.po": {
+    "mode": 420,
+    "sha256": "77fcb8c243e6733cc3602471225b6d1faf2f2bcadc223b1aa40a19932fd90382",
+    "type": "file"
+  },
+  "lib/libalpm/po/hi.po": {
+    "mode": 420,
+    "sha256": "d3793aa913f5e7c5bbf37b096a5e34bd0d59823302ebcd42b7448b5cb43ffd24",
+    "type": "file"
+  },
+  "lib/libalpm/po/hr.po": {
+    "mode": 420,
+    "sha256": "16989fbd5634bbf0955c1f2ae2eb39fb5dff021e68dbadbecf4d9dfb58310f13",
+    "type": "file"
+  },
+  "lib/libalpm/po/hu.po": {
+    "mode": 420,
+    "sha256": "8dbd8dd79ff1aea1ed7a6cdc1408ebd6cfffc976eb2941e9dd37dfa0b02905b4",
+    "type": "file"
+  },
+  "lib/libalpm/po/id.po": {
+    "mode": 420,
+    "sha256": "6294f13bbbb80b4fde251205095fc62a00926d4d2a8d5d43518a39a3ea616350",
+    "type": "file"
+  },
+  "lib/libalpm/po/it.po": {
+    "mode": 420,
+    "sha256": "3ea532972e338f020c658df002ebb0d6219aebecce3f4d5cd62908b98f7e4b44",
+    "type": "file"
+  },
+  "lib/libalpm/po/ja.po": {
+    "mode": 420,
+    "sha256": "3451a82a01204a759c7d9b918f224c01344515e1bc56d625fd33f9698ee7c644",
+    "type": "file"
+  },
+  "lib/libalpm/po/kk.po": {
+    "mode": 420,
+    "sha256": "608c886a18381da3857705d19e5865f2e635f3002e7cc3840ee4121eeba91125",
+    "type": "file"
+  },
+  "lib/libalpm/po/ko.po": {
+    "mode": 420,
+    "sha256": "25797ab54eec91b0ea05dd4a3804ffe62e9e5fdd3691caf6754dae4350f66bb6",
+    "type": "file"
+  },
+  "lib/libalpm/po/libalpm.pot": {
+    "mode": 420,
+    "sha256": "b3a44bd706c235b33f41eed499b8c86038f71a42373fc34e464cc91905669ebf",
+    "type": "file"
+  },
+  "lib/libalpm/po/lt.po": {
+    "mode": 420,
+    "sha256": "6d167b945811f894950559003fea87ac7050b0835111042d9d8c7706fa5b1926",
+    "type": "file"
+  },
+  "lib/libalpm/po/meson.build": {
+    "mode": 420,
+    "sha256": "6e6f73b75e01dd6226c38c9b6f698705f93466fe212f674ba2267a5519e62b75",
+    "type": "file"
+  },
+  "lib/libalpm/po/nb.po": {
+    "mode": 420,
+    "sha256": "9f27d3273bd5f21f0ea3c492382c3c8d2cd625fec028a601f6d56b748fbd79a7",
+    "type": "file"
+  },
+  "lib/libalpm/po/nl.po": {
+    "mode": 420,
+    "sha256": "90612c244f1d9c571b5be5f148891a28d75929e6f5809e29f3e50cab0b7956d8",
+    "type": "file"
+  },
+  "lib/libalpm/po/pl.po": {
+    "mode": 420,
+    "sha256": "a936f301a6dd5cf6d84c30429d41305cce8951c81b955f379e8e2d0e389c0ca2",
+    "type": "file"
+  },
+  "lib/libalpm/po/pt.po": {
+    "mode": 420,
+    "sha256": "fe4b5a45768b26434f66422ed1200f875a4ec0b4ce17abf17b96b6ff0913d55c",
+    "type": "file"
+  },
+  "lib/libalpm/po/pt_BR.po": {
+    "mode": 420,
+    "sha256": "280070c66f7b278ab3fdd4bbe4fe61369818951cfe91eb90516c57406007e524",
+    "type": "file"
+  },
+  "lib/libalpm/po/remove-potcdate.sin": {
+    "mode": 420,
+    "sha256": "9a36cf3e93b6374521c81fa4f302350d3c04b95573f5570717284107689188e6",
+    "type": "file"
+  },
+  "lib/libalpm/po/ro.po": {
+    "mode": 420,
+    "sha256": "60d8ad6c735e2f52f21356c989e4479f59506af24d92266286b5f2092ca715fc",
+    "type": "file"
+  },
+  "lib/libalpm/po/ru.po": {
+    "mode": 420,
+    "sha256": "3d0b0440c277afb24f7f538fff69f8823d171803d8c5a721b7a3230a6ec961b2",
+    "type": "file"
+  },
+  "lib/libalpm/po/sk.po": {
+    "mode": 420,
+    "sha256": "642fc3ebbf6d4c1c1e670ab4142e5b98dad8f782221261be9c2d11829f89bb4e",
+    "type": "file"
+  },
+  "lib/libalpm/po/sl.po": {
+    "mode": 420,
+    "sha256": "abcdeb9f4f3eb451b0659d9be151acfb39aa626ca026c9a1facdea8b34a9628d",
+    "type": "file"
+  },
+  "lib/libalpm/po/sr.po": {
+    "mode": 420,
+    "sha256": "57b0a995056dc2e33cc2d7b20502838e6c1bd7c28a06537790b5bada057da7fd",
+    "type": "file"
+  },
+  "lib/libalpm/po/sr@latin.po": {
+    "mode": 420,
+    "sha256": "9029b232a765a5cabe0545590d5c9772e74b0bfb4d61babc74e85f4be0c19966",
+    "type": "file"
+  },
+  "lib/libalpm/po/sv.po": {
+    "mode": 420,
+    "sha256": "ec267f90ed6441135b440d0fe0d5987d7222cf393965e1fd9ccbca09bbfea987",
+    "type": "file"
+  },
+  "lib/libalpm/po/tr.po": {
+    "mode": 420,
+    "sha256": "2e12556e199d89f32377dedfa80bf2774332e1432f97b737aced5892a8d07b2b",
+    "type": "file"
+  },
+  "lib/libalpm/po/uk.po": {
+    "mode": 420,
+    "sha256": "a467d18c3b902fa68be06334306e9c262f54e68eb3fef60a2ad76fa0c67b473f",
+    "type": "file"
+  },
+  "lib/libalpm/po/zh_CN.po": {
+    "mode": 420,
+    "sha256": "e36f83c114445865df2de1079700f1d4a246a50bf8e418c17ad38af8dea065b2",
+    "type": "file"
+  },
+  "lib/libalpm/po/zh_TW.po": {
+    "mode": 420,
+    "sha256": "29810fe458043ac556e36db95c06a5c0108f4749ec916d757d6db81e3f7ebff0",
+    "type": "file"
+  },
+  "lib/libalpm/rawstr.c": {
+    "mode": 420,
+    "sha256": "7c3307bf0e908bcfc22e0801a05f5c69e8c2c27dce2c8828289f587364fc5e11",
+    "type": "file"
+  },
+  "lib/libalpm/remove.c": {
+    "mode": 420,
+    "sha256": "a052d455f088f34bf1d713a434957de7e1b9322862a07b69160c65ee15dca314",
+    "type": "file"
+  },
+  "lib/libalpm/remove.h": {
+    "mode": 420,
+    "sha256": "58d15cf3ef298a483542fb46f3479ab643c3a8f0b3207d14ea666c4e1b5edb8d",
+    "type": "file"
+  },
+  "lib/libalpm/sandbox.c": {
+    "mode": 420,
+    "sha256": "9552878c9267e693b0e96fb7e69a6a937435ecf9fad2a6100a94a2283e3e0b8c",
+    "type": "file"
+  },
+  "lib/libalpm/sandbox.h": {
+    "mode": 420,
+    "sha256": "93b62ac272a740e30478c51581db12365ce913798c3521fbc865e281426d2a9e",
+    "type": "file"
+  },
+  "lib/libalpm/sandbox_fs.c": {
+    "mode": 420,
+    "sha256": "87901b2994d37a333c7121d8cee2cea038681783ae0728e49168c6632cb946bb",
+    "type": "file"
+  },
+  "lib/libalpm/sandbox_fs.h": {
+    "mode": 420,
+    "sha256": "e05b8fb95b62c5acaf18e13d645c5b89e6c13a09970814accaa09d2d12757969",
+    "type": "file"
+  },
+  "lib/libalpm/sandbox_syscalls.c": {
+    "mode": 420,
+    "sha256": "06eaa1362f4545e8fe9e327d373700ce3c75f04052de579c10c853cc87d9469f",
+    "type": "file"
+  },
+  "lib/libalpm/sandbox_syscalls.h": {
+    "mode": 420,
+    "sha256": "1f1bb1859bafaff9dcf32ad63eaa5e686ed3eb7817c9d2b79b1fab791a93ac6c",
+    "type": "file"
+  },
+  "lib/libalpm/signing.c": {
+    "mode": 420,
+    "sha256": "26a760d60a194158c374d9a172dea582fb6b759a816854fd24dc0b7ff2678bd0",
+    "type": "file"
+  },
+  "lib/libalpm/signing.h": {
+    "mode": 420,
+    "sha256": "717a364eae8808919e370a04d4f3b8b92fc44fe829bd6ded4f9a4f8ba60c0297",
+    "type": "file"
+  },
+  "lib/libalpm/sync.c": {
+    "mode": 420,
+    "sha256": "6b297364eaba94e82a1e30b50dde9b3b96f88075855b66ff455aca1e24995d46",
+    "type": "file"
+  },
+  "lib/libalpm/sync.h": {
+    "mode": 420,
+    "sha256": "862f5f15e5470361506438e816d97cda1286164f92cb6b82efceda753d6bc1f4",
+    "type": "file"
+  },
+  "lib/libalpm/trans.c": {
+    "mode": 384,
+    "sha256": "6ef1e767f1a17bf28642f8aefcff0100335cb151076b31012a572a1b0e5f10e1",
+    "type": "file"
+  },
+  "lib/libalpm/trans.h": {
+    "mode": 420,
+    "sha256": "4d99ff4a7961fb07313887cdb8048cf1699be42b19054bbd38bcb1ab9105d5f2",
+    "type": "file"
+  },
+  "lib/libalpm/util.c": {
+    "mode": 384,
+    "sha256": "ac7f1381097e2c5e9ccdaae60ba19262f46d01a95590ab74de608157d9072dfd",
+    "type": "file"
+  },
+  "lib/libalpm/util.h": {
+    "mode": 420,
+    "sha256": "a6b9e38001d2ec5e0e5b709c2e48b80914ff9f0d40b391b13d44c925124748f0",
+    "type": "file"
+  },
+  "lib/libalpm/version.c": {
+    "mode": 420,
+    "sha256": "fa769e3081d25d74132109ca35a1e272a44b1c5674c397f3f2a1acaf3b6ab833",
+    "type": "file"
+  },
+  "meson.build": {
+    "mode": 420,
+    "sha256": "90e296d9a889b7db9819c51093ff0ff9e7152d659699d7fb8c01fd9d0136a397",
+    "type": "file"
+  },
+  "meson_options.txt": {
+    "mode": 420,
+    "sha256": "89e5b350af2831f591334a580bfd08360f65aaff40336d6e677f5e956b55a65b",
+    "type": "file"
+  },
+  "proto": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "proto/PKGBUILD-split.proto": {
+    "mode": 420,
+    "sha256": "a5f869f692459a5a9e20038b3ca72caf1ec8218ea148afe8f8a634259755d49c",
+    "type": "file"
+  },
+  "proto/PKGBUILD-vcs.proto": {
+    "mode": 420,
+    "sha256": "683e719ae37b04f9f84a47bd3c4e524af5e3552b888a6fa976b6a636b102aecd",
+    "type": "file"
+  },
+  "proto/PKGBUILD.proto": {
+    "mode": 420,
+    "sha256": "5062298f4ce0f730baf8f1bd5736642f04d63cc09d1c07d6000d881802b22913",
+    "type": "file"
+  },
+  "proto/proto.install": {
+    "mode": 420,
+    "sha256": "d88eb0f3cfb68669dd73788c8787cb2fbf3373f5af5f90bbf635f519f5901ba0",
+    "type": "file"
+  },
+  "scripts": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/.gitignore": {
+    "mode": 420,
+    "sha256": "a34d9ec38f866b81162003f5926834c980de0356334ef77dccf07b76340417d0",
+    "type": "file"
+  },
+  "scripts/completion": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/completion/.gitignore": {
+    "mode": 420,
+    "sha256": "63829d4dd4f515eec516eba86edc6cc62cb89d5cbd75e104e93d396b9adcb9e8",
+    "type": "file"
+  },
+  "scripts/completion/bash_completion.in": {
+    "mode": 420,
+    "sha256": "2cb4994bb8ebb60226d5749cbf075916e7d9a4fd464218d9a5eaf8ad24f27850",
+    "type": "file"
+  },
+  "scripts/completion/zsh_completion.in": {
+    "mode": 420,
+    "sha256": "ed1624c5d96478514062f26618dc3d5a796990ecbdbac7d3b5d6712c73ea7f13",
+    "type": "file"
+  },
+  "scripts/libmakepkg": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg.pc.in": {
+    "mode": 420,
+    "sha256": "a3066e96bff628e840eaf1a90bbe7138ff126c5dd8d4f7a04cdf965fdb36d5fe",
+    "type": "file"
+  },
+  "scripts/libmakepkg/.gitignore": {
+    "mode": 420,
+    "sha256": "ce3c4b60736943ab65322eea44b0d20db0378c3fa46db4fa6d8cba6ae7ecb4d2",
+    "type": "file"
+  },
+  "scripts/libmakepkg/autodep": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/autodep.sh.in": {
+    "mode": 420,
+    "sha256": "bd32ad94576eb7bf0cd62b54d87e94e52448f1f86a779dddc89272fb63bc721f",
+    "type": "file"
+  },
+  "scripts/libmakepkg/autodep/library_depends.sh.in": {
+    "mode": 420,
+    "sha256": "855fe663894c1b0eb87f57f20fbee6961892207b665b31502f35e616e0df832f",
+    "type": "file"
+  },
+  "scripts/libmakepkg/autodep/library_provides.sh.in": {
+    "mode": 420,
+    "sha256": "10e65b87bdbd768c927b7668c4f940b631337cac8d4b1edfe7c504f10405d866",
+    "type": "file"
+  },
+  "scripts/libmakepkg/autodep/meson.build": {
+    "mode": 420,
+    "sha256": "f269086eb738d7ffa5eb1e32e5dbf32c5a934695bb16627fb77cfb4a80f83635",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/buildenv.sh.in": {
+    "mode": 420,
+    "sha256": "93e69d281061e4b75367f599be595b467d7dba5d38b39601f52a3f0f28c6a36c",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/buildflags.sh.in": {
+    "mode": 420,
+    "sha256": "9bc6662f22a430e3fdb5ee86bd9ce6a254815468c54899d352ed832eb58ff327",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/compiler.sh.in": {
+    "mode": 420,
+    "sha256": "1de9bf9f01ef31b6bece75629c05f875e4d8f0bd495b6d3a4b09cebb07aca654",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/debugflags.sh.in": {
+    "mode": 420,
+    "sha256": "8b25f9fbf59873683b220cc8dded77ae4050e9deeaaf76e374b7d2a2ef6e19a6",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/fortran.sh.in": {
+    "mode": 420,
+    "sha256": "bd27f55f77e66a157d94151049f7bf16b00570b07f16e922df0785c46f593c7d",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/lto.sh.in": {
+    "mode": 420,
+    "sha256": "ff353d85ce1acbd82be5b7caa0070c9f21fc7cca7fff295f21955bb85b81e21e",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/makeflags.sh.in": {
+    "mode": 420,
+    "sha256": "9e2c68f2473cb9f02f8ff7577e93c5d35064a1fd15aa4afc871b5106dbdf21e1",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/meson.build": {
+    "mode": 420,
+    "sha256": "b32fc7707678ec70e31b9ff6ccf36d9900aad42b413029b6285fddcb8e6ea1f9",
+    "type": "file"
+  },
+  "scripts/libmakepkg/buildenv/rust.sh.in": {
+    "mode": 420,
+    "sha256": "dd8be4ee4b93adb25ca14c5a1bbd3f8bf6a9ab53fa3729314c90d84fe7cf8e1a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/executable.sh.in": {
+    "mode": 420,
+    "sha256": "286a6d4b614cd8f1442d5ba08d3738e0f45f2125ea9530606ac644f61b371888",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/ccache.sh.in": {
+    "mode": 420,
+    "sha256": "47a4ce0e115308add2b1ed93797573b4abc6f980cb036d38e6ac52522ceea8fd",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/checksum.sh.in": {
+    "mode": 420,
+    "sha256": "115881e245438f8e77b923012797e169151d88f00d9bf04c644f85e3e4766335",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/debugedit.sh.in": {
+    "mode": 420,
+    "sha256": "c026569a197dcce4647027b072f4d9d505bcc694c5b7e1a602e59e9552b05494",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/distcc.sh.in": {
+    "mode": 420,
+    "sha256": "07cffe33fa91cfab5e02bb238279687615628f24e8bfa7b40eee9cdf01010047",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/fakeroot.sh.in": {
+    "mode": 420,
+    "sha256": "debc516940f8369c283741c6c7d05429f0177a853f4e99dd3bd56ad0482362b8",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/gpg.sh.in": {
+    "mode": 420,
+    "sha256": "9c6db70698917bce7df68b77ca9f709c6aa06769189fa8ae396b38ac7bd82d25",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/gzip.sh.in": {
+    "mode": 420,
+    "sha256": "cbe29b1d5356788e0fa1794abcda4486fde7b6a7396abb66d3966713da167eb7",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/meson.build": {
+    "mode": 420,
+    "sha256": "c9399c6d2bb833fd4505f2810874f64d1664a24846e40bd5db3bac57e1d22a3d",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/pacman.sh.in": {
+    "mode": 420,
+    "sha256": "d31e9fe74f047c6292b5071caa03e06b18b03cc5b27da09ea249a2e58289744f",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/strip.sh.in": {
+    "mode": 420,
+    "sha256": "d63e6d983f8b52682ebfded23f0f8efc6e05d56a195eb7b1e3299128d146f3c7",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/sudo.sh.in": {
+    "mode": 420,
+    "sha256": "f257852cd8e39f91d7e8b0af8080adee4b0e2d1531ae73b7aba6ee9acd6273ca",
+    "type": "file"
+  },
+  "scripts/libmakepkg/executable/vcs.sh.in": {
+    "mode": 420,
+    "sha256": "2ea527fd50fa06f1d19aa6e68b9aa2842372a66b60980f625cf65fa85813bb62",
+    "type": "file"
+  },
+  "scripts/libmakepkg/integrity": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/integrity.sh.in": {
+    "mode": 420,
+    "sha256": "d45459708b7e0a8705942401941d877a656b1638cb81303293c1c7c8cfa6fa3a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/integrity/generate_checksum.sh.in": {
+    "mode": 420,
+    "sha256": "b9a53b6e0c4d94eb22b02bb281b24ec2399885b1ca9981166734b02a5c1d323b",
+    "type": "file"
+  },
+  "scripts/libmakepkg/integrity/generate_signature.sh.in": {
+    "mode": 420,
+    "sha256": "e40c8f4a200b8d8b714650b7df08a793f9bb112dd6a024adceaf6e30325eb4c9",
+    "type": "file"
+  },
+  "scripts/libmakepkg/integrity/meson.build": {
+    "mode": 420,
+    "sha256": "e6d0f7db7adf46b15dccc98cccb8fc71c3ef3d4f2d8b39ae6fc71d4e71fcab27",
+    "type": "file"
+  },
+  "scripts/libmakepkg/integrity/verify_checksum.sh.in": {
+    "mode": 420,
+    "sha256": "9a9702ec35433ed0a905af6467530210cb4b7639eeab83524e2083fe1977fcb5",
+    "type": "file"
+  },
+  "scripts/libmakepkg/integrity/verify_signature.sh.in": {
+    "mode": 420,
+    "sha256": "6cbf246abe542bfa691ca60d1543439b94313a74047607945070ce12fc5e5ea2",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/lint_config.sh.in": {
+    "mode": 420,
+    "sha256": "94732b399dc552f865b39423b64c12dfff88efe81fc86f75be921bfe461e8cee",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/buildenv.sh.in": {
+    "mode": 420,
+    "sha256": "16519dff03a7b711dc9c6bee0c05f00b8ea22f70ecef2e312d1aa2bb29b86e66",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/ext.sh.in": {
+    "mode": 420,
+    "sha256": "ef7c48d79634431eed1e0a949c667f8c102c058dcccb3d1e8e657aaf6dcd61c7",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/meson.build": {
+    "mode": 420,
+    "sha256": "bcec0868d82302e05b85418060eabdb36dcf6cfc70e7342cdab74cca61c55363",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/nproc.sh.in": {
+    "mode": 420,
+    "sha256": "48969b5d04d84a71c5c002d1006df6bfdbc903e300c5ba4d22f8764b86b67e97",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/packager.sh.in": {
+    "mode": 420,
+    "sha256": "598dc2792b62c62d2e7f1352f549873cb8d0eff6d3e02148a3a7ebce957bf819",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/paths.sh.in": {
+    "mode": 420,
+    "sha256": "646103f8f4474c9ca7f73aedf2819eba4d1ed56193560d2f829108451741dad4",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/source_date_epoch.sh.in": {
+    "mode": 420,
+    "sha256": "50982e36efe3f7e309dade05629e61835a1b05e487555e07397da71a66c10820",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_config/variable.sh.in": {
+    "mode": 420,
+    "sha256": "3c0363ff10c5c71583b08a8e99ebb78da6fea1c6796068b5a947dfe018cf12d9",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_package": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/lint_package.sh.in": {
+    "mode": 420,
+    "sha256": "57d95864ae768dd03775342b5fa13dfbea1880f955761b9e74d7fb22af3fedc5",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_package/build_references.sh.in": {
+    "mode": 420,
+    "sha256": "3af5dd4c57004346f035b081c6f14674ba767c4734eedc86cb2526e4640789fa",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_package/dotfiles.sh.in": {
+    "mode": 420,
+    "sha256": "11b9a87ca98c1a1dc3f380755fd4b7b754fa0839bfea89f3c155491d03ceede7",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_package/file_names.sh.in": {
+    "mode": 420,
+    "sha256": "8074807ddc2bb3ca95f20d2da6445b4986c38e3c265a65345225c48bc722658b",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_package/meson.build": {
+    "mode": 420,
+    "sha256": "18003d6f32257df5e9e745706a2a25db7967ce6494d91c9bc727a297f4747ab5",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_package/missing_backup.sh.in": {
+    "mode": 420,
+    "sha256": "0ed7984a7016c1ce6645985eb7615d5a550e7fd7746bae4e5bdfb34804063939",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/lint_pkgbuild.sh.in": {
+    "mode": 420,
+    "sha256": "2631f56b0037877db1d7d6fdc819fe0b4846ab96ddd016f3eb939d928d0e1d04",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/arch.sh.in": {
+    "mode": 420,
+    "sha256": "dfb59e9065cd8ea9359ccc7e3604225e49d97e1a2d697bc6d6d25007bf695f27",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/arch_specific.sh.in": {
+    "mode": 420,
+    "sha256": "b825db70163a62de3d65d2df6ffab140fff5dc9c61cd5bac123e882be070a27b",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/backup.sh.in": {
+    "mode": 420,
+    "sha256": "1e06e454c9aaa47c1dc5ca6c4274186574b770d2bb8b27dd44c601817068e875",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/changelog.sh.in": {
+    "mode": 420,
+    "sha256": "209db60ac9e939370ff3bf67194d917d7c08ce17c6044b10ad9d4c2164ba9e4c",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/checkdepends.sh.in": {
+    "mode": 420,
+    "sha256": "096b4dcbc6de004d4af8266c7bb7358284336b5c9b223d6485037d4b364a1d4f",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/conflicts.sh.in": {
+    "mode": 420,
+    "sha256": "776e188deaff566c2dddc24a11d767f40a8855ed6855329d2a66093819bb22d9",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/depends.sh.in": {
+    "mode": 420,
+    "sha256": "c1472f06e0c11be1de24843441551eaeda8fd1ca00a48ef1841d721017f37a65",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/epoch.sh.in": {
+    "mode": 420,
+    "sha256": "c4aa5efcecb857e8d541dc8d0eeb55b96284c0a177922b3537831a5ef4f1abf5",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/fullpkgver.sh.in": {
+    "mode": 420,
+    "sha256": "f76e8b3febf3ac31bebcda44dcd6cce413bf54be9013a767469f75c1346f11a8",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/install.sh.in": {
+    "mode": 420,
+    "sha256": "0ecb5ce7eef4ee6142398c71d27218dbf438dabf77588de306ea7562b83bf512",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/makedepends.sh.in": {
+    "mode": 420,
+    "sha256": "01fcd2f14d139d12a07a8ad21e1579862e816b2d5535df5bdf72de76a6ef4268",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/meson.build": {
+    "mode": 420,
+    "sha256": "eff4f56c564b6d152e4e3d04b238bcc542a8e5e4a956bdad4f9b05bd6d80f907",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/optdepends.sh.in": {
+    "mode": 420,
+    "sha256": "3843f698a78fe190c32e90647f6c75f5d9d1cbfd9f2ef30b46b86c448397d5b7",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/options.sh.in": {
+    "mode": 420,
+    "sha256": "a32c0d3101d4771ab38d34a0a28cfa4ae5e936cef53efe7bc973cc3b77e2e2a6",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/package_function.sh.in": {
+    "mode": 420,
+    "sha256": "fb37301aa3a6f8626937201d4f9e3198766e115d8f957ed770beb8abceaf55cc",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/package_function_variable.sh.in": {
+    "mode": 420,
+    "sha256": "78a87578eb682bb3ba91b6833fdaed59573eb8fb20eb9eb3499d1d416cb19e78",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/pkgbase.sh.in": {
+    "mode": 420,
+    "sha256": "7abaed0705d850c4d5768541fdeadaa4b7e15daf26ef4af922542a52d969aa6a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/pkgname.sh.in": {
+    "mode": 420,
+    "sha256": "e1f602ea99aadc2e8871c14ffb3cdff5a916495ba72a6e6b62e7ad2dc8c65299",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/pkgrel.sh.in": {
+    "mode": 420,
+    "sha256": "dbc5356bc78f98fd37a705ba2932696f715d826d9d3d5f3e03ea970e01b104e6",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/pkgver.sh.in": {
+    "mode": 420,
+    "sha256": "c0202495694512839e7cc51a7a8792ed1683283635c97ed29c3a1e21fb069f39",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/provides.sh.in": {
+    "mode": 420,
+    "sha256": "4d4ae01a965698c30d04f7be7cc2dcb1bc188e05f877484fc0d64511d8f86704",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/source.sh.in": {
+    "mode": 420,
+    "sha256": "78119568bc6888167097bd5a4a85722efa2218958c85b5dfcb9aa1fedf786b51",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/util.sh.in": {
+    "mode": 420,
+    "sha256": "14cd191676d6902351da256596b85f6a2cf994a1df23f9ee253c84404003736f",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/variable.sh.in": {
+    "mode": 420,
+    "sha256": "87f156f665a8982a4838d3bd0ddf344c30c8e6aff54903769ac89ac482d68f97",
+    "type": "file"
+  },
+  "scripts/libmakepkg/lint_pkgbuild/xdata.sh.in": {
+    "mode": 420,
+    "sha256": "6dc527d4c6ed0898d9eb75cfc8e8be57fdd9aa3c66937fa2bb8d5405a6c01468",
+    "type": "file"
+  },
+  "scripts/libmakepkg/meson.build": {
+    "mode": 420,
+    "sha256": "e080b9de58f04dcbeb06d11b0c001898947342ec4a3dab98397028b2982c3d46",
+    "type": "file"
+  },
+  "scripts/libmakepkg/reproducible": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/reproducible.sh.in": {
+    "mode": 420,
+    "sha256": "caed34d6f23cd781a21bb0f7fcae32b7c5f6d4d3997372b190a240196e70e570",
+    "type": "file"
+  },
+  "scripts/libmakepkg/reproducible/meson.build": {
+    "mode": 420,
+    "sha256": "d5d8f1ab0db9902ac5e8affd304bc6a1db622a1cef49124ca9afad11d8d02b77",
+    "type": "file"
+  },
+  "scripts/libmakepkg/reproducible/source_date_epoch.sh.in": {
+    "mode": 420,
+    "sha256": "0cdd8c0bc815f8d88087040afa24cc1e4d1fd2399aff5a34e42c84c260319a7d",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/source.sh.in": {
+    "mode": 420,
+    "sha256": "1ef07c1c456beefc90c34ac878872ad813dff1efe84c5c9d3e2cf2966a311080",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/bzr.sh.in": {
+    "mode": 420,
+    "sha256": "dfce333ba8dfd46c3b40f8a6404a491b285e42fad84df1cd4fc25c6650890c0a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/file.sh.in": {
+    "mode": 420,
+    "sha256": "ca6f4e54c9f6daeca785f791ea8f6648e8defca2c9b89a1bd991310cc02d8c2b",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/fossil.sh.in": {
+    "mode": 420,
+    "sha256": "2e5b99012c467e5be71ee895a5294f51e4613764067622c4628c1047bb4bb047",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/git.sh.in": {
+    "mode": 420,
+    "sha256": "99ce1aa46f1b669a2120da29d5eab9fab085261d8238dba3ff3c3c1100bffd59",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/hg.sh.in": {
+    "mode": 420,
+    "sha256": "7f43e33c3764295c2940cea6b99b57a4c476f19e791e7771691d1d63c578b507",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/local.sh.in": {
+    "mode": 420,
+    "sha256": "de11c3d35898ef51d30613a6d769bdb18013328967b02a86bbb1111e5a2d652a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/meson.build": {
+    "mode": 420,
+    "sha256": "593df4d33eaba4ac22f8a9dce6a84c82803f3b8e0d4df804ae5c249e85036725",
+    "type": "file"
+  },
+  "scripts/libmakepkg/source/svn.sh.in": {
+    "mode": 420,
+    "sha256": "edaaaf7a10409d18929f564226b6c57ee8a23addd230a4fb6f36bf60aa3b28ce",
+    "type": "file"
+  },
+  "scripts/libmakepkg/srcinfo.sh.in": {
+    "mode": 420,
+    "sha256": "b01e402dcb43fa9981b456fbf1d6838ad5802b33f7cf784cf7389b640c47eaa4",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/tidy.sh.in": {
+    "mode": 420,
+    "sha256": "3f46383f81d432140f24684b3031ff624e5469a362377dac1b10772dd1701e89",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/10-docs.sh.in": {
+    "mode": 420,
+    "sha256": "142fcdeee7990ce258f8ddf248a3440f940ce70a65ea50f4e883ee738499cfe1",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/10-libtool.sh.in": {
+    "mode": 420,
+    "sha256": "219273b2ce07781d2475984ced8b585360fb9fe52e77f9866db41c77028db2dd",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/10-staticlibs.sh.in": {
+    "mode": 420,
+    "sha256": "54a648a9db38f38e0e3b766a059293e48bffb5d1ff4a1ba0d0444302c0734840",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/50-purge.sh.in": {
+    "mode": 420,
+    "sha256": "33ceb87c46ca08addb9520d25ec9860fc9568daaaff66a9104edbb4a7bfb4db1",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/50-strip.sh.in": {
+    "mode": 420,
+    "sha256": "1b4ecd912052289d51a25b9cb7cc2c2f2407bda612caa3b57bb9f1730069c135",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/50-zipman.sh.in": {
+    "mode": 420,
+    "sha256": "f1e4707f016343a3800cbbec2f48104aae2eb2aebec63c83629329b848ec932c",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/90-emptydirs.sh.in": {
+    "mode": 420,
+    "sha256": "86e8e8cc6bddcd306ee7edd95125f205f90a25e13cd068a2c8366e3efd645363",
+    "type": "file"
+  },
+  "scripts/libmakepkg/tidy/meson.build": {
+    "mode": 420,
+    "sha256": "140a7e987bb6cb61526ff6880587dc88c70d24e186496de669a989f5da5de622",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/libmakepkg/util.sh.in": {
+    "mode": 420,
+    "sha256": "db160b979664d4813fdd8a0fdb824e1e72732507b1a9976c543f144dde6c28ba",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/compress.sh.in": {
+    "mode": 420,
+    "sha256": "e413315ef78af25160d81efe089bfe4aa720c41ad1d242982e7879b65f74abe1",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/config.sh.in": {
+    "mode": 420,
+    "sha256": "02741ab1be9c133e55f97b5e3d9947eb8e95e1e51297027af26bd4d0c082c48a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/dirsize.sh.in": {
+    "mode": 420,
+    "sha256": "f9b16afa23489ffe41aa5cadcdea46b498101b1dae7d4c839d7577dfd94eb275",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/error.sh.in": {
+    "mode": 420,
+    "sha256": "6592fb8c7eb823c8b1d58a69bede3ba91f15544cbb170a1ec5dad89f51dba7fe",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/meson.build": {
+    "mode": 420,
+    "sha256": "bce1481ae3800fe3212063e8ec77f182349046cb5bd894ee5ddd5b7dfd76af33",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/message.sh.in": {
+    "mode": 420,
+    "sha256": "a98f9ae13f569633f420e8669781371ced12ed8d66687c603f46d405dc41166a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/option.sh.in": {
+    "mode": 420,
+    "sha256": "daa441bb83e3dd48bb41e638b8dd197b99f29fa107f1a759d715dd3a1ca50e4d",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/parseopts.sh.in": {
+    "mode": 420,
+    "sha256": "0d81eb96b921fa1ed82ee6c47d83ccac18e971d54815b0d20b669ad30a418d0a",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/pkgbuild.sh.in": {
+    "mode": 420,
+    "sha256": "14f428c60a2dc3e2ee8b18a3b3c63769d6d446a9d1abd4e67b87ac1309c6100c",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/schema.sh.in": {
+    "mode": 420,
+    "sha256": "ca228df10617f322405f21ad0689415d5208ea075c161dd7ac77b42bfaa91595",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/source.sh.in": {
+    "mode": 420,
+    "sha256": "a6e332a90c73a5af4ae0b63307e1835185c394b4ad9528c6050d614c4ad34f10",
+    "type": "file"
+  },
+  "scripts/libmakepkg/util/util.sh.in": {
+    "mode": 420,
+    "sha256": "3a79363235db2899bbe5710b80ef7b5bad6247aa204b2e702f44fc7f4ce69e05",
+    "type": "file"
+  },
+  "scripts/makepkg-template.pl.in": {
+    "mode": 493,
+    "sha256": "1392ed66c6cb0ec6d8ceba30adec15aa3e445eb3bf3770d8a99a797b08ebdac9",
+    "type": "file"
+  },
+  "scripts/makepkg.sh.in": {
+    "mode": 384,
+    "sha256": "8acf34b3cbd22d475dcd0e0a918cc336c9feab05296e4ddd15b4f41ff0bb45a3",
+    "type": "file"
+  },
+  "scripts/meson.build": {
+    "mode": 420,
+    "sha256": "60ce8abe5bb6c4089df7afd48d483b27dd9e5ca456299eecc22510515e2584e0",
+    "type": "file"
+  },
+  "scripts/pacman-db-upgrade.sh.in": {
+    "mode": 420,
+    "sha256": "951511d25f66cb2661ead41c4b867e7396d2efd5888c9336032b00f57caf49a2",
+    "type": "file"
+  },
+  "scripts/pacman-key.sh.in": {
+    "mode": 420,
+    "sha256": "7aebfbec80d93e926b8ef7b2518e6b8ad815fb811f5b8910ba2a4a149f673e83",
+    "type": "file"
+  },
+  "scripts/po": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "scripts/po/.gitignore": {
+    "mode": 420,
+    "sha256": "87621625ec707fad396bbf85b473536d1a9d50c0de9d59f3a732339b10538317",
+    "type": "file"
+  },
+  "scripts/po/LINGUAS": {
+    "mode": 420,
+    "sha256": "9b3548e4479a7a39577ae720d6365922a5160a957ce75c1c64f928dca8910331",
+    "type": "file"
+  },
+  "scripts/po/Makevars": {
+    "mode": 420,
+    "sha256": "053470e01e65a7e1e008706b2fa31b859144e26c5e99ac01b2bbf798a83f1730",
+    "type": "file"
+  },
+  "scripts/po/POTFILES.in": {
+    "mode": 420,
+    "sha256": "44aebc9aa37f42519572c10ecdb2d39ea4ad56191c907bcde100b79e9e02561e",
+    "type": "file"
+  },
+  "scripts/po/az_AZ.po": {
+    "mode": 420,
+    "sha256": "df5e8ce9c71e64b71e854dbea8662b948dd2db172db5b24d1a41382481469a50",
+    "type": "file"
+  },
+  "scripts/po/bg.po": {
+    "mode": 420,
+    "sha256": "dd7f771bde5dfda4a7b7e16342ad2f2d3ee08da467793e2ad57d205164ebd196",
+    "type": "file"
+  },
+  "scripts/po/br.po": {
+    "mode": 420,
+    "sha256": "60407fe4eb7b9b3bebc307dc4883e10caa55a57f8263d191e7e7db2ff20e9869",
+    "type": "file"
+  },
+  "scripts/po/ca.po": {
+    "mode": 420,
+    "sha256": "2325aa6e8f66efc0faca47393157527835e0f2e1bd51b9fdf8750cad968b3c9d",
+    "type": "file"
+  },
+  "scripts/po/cs.po": {
+    "mode": 420,
+    "sha256": "364c1014f694265ddf756608505c3544fab62f7454a1cb256c16fe884e187252",
+    "type": "file"
+  },
+  "scripts/po/da.po": {
+    "mode": 420,
+    "sha256": "89492d89b612edbaafef7e6d6608a9a70926c430261b90d20f20c443ddc3d436",
+    "type": "file"
+  },
+  "scripts/po/de.po": {
+    "mode": 420,
+    "sha256": "7203a9431b42d78245e1084f02bd2f02629187ee636e4caa515083eae4c4c6d3",
+    "type": "file"
+  },
+  "scripts/po/el.po": {
+    "mode": 420,
+    "sha256": "d6df7996cb3c3fc9b096970dcbf254ca03f61c4849849513c84e637957fbb7d0",
+    "type": "file"
+  },
+  "scripts/po/en_GB.po": {
+    "mode": 420,
+    "sha256": "468f1f6758214c7ad430713168eb1251e596d593d0f490b780f23720787f0055",
+    "type": "file"
+  },
+  "scripts/po/eo.po": {
+    "mode": 420,
+    "sha256": "eda9199b7b6a6399c1f0c7c19f1db6d1ab772d021e951b8a935ce5ee32c98b11",
+    "type": "file"
+  },
+  "scripts/po/es.po": {
+    "mode": 420,
+    "sha256": "29e051b46b7eb21ad8f5ea44bc2abec9d16f2256ab4332420997ecbcf79a77f7",
+    "type": "file"
+  },
+  "scripts/po/es_419.po": {
+    "mode": 420,
+    "sha256": "900bed33b9a6349753820b460f4abdfc2a8e386bcbb7aa73804137bad22f8756",
+    "type": "file"
+  },
+  "scripts/po/eu.po": {
+    "mode": 420,
+    "sha256": "2d1d2d5ea257f3dba52e3f6da0ff2c639f6698bb4beff9bbe55733a63f77d780",
+    "type": "file"
+  },
+  "scripts/po/eu_ES.po": {
+    "mode": 420,
+    "sha256": "b4efc022773fe176e543b7d523594788ce15b07debfa8e4464b408b8fbe76825",
+    "type": "file"
+  },
+  "scripts/po/fi.po": {
+    "mode": 420,
+    "sha256": "58e160aa219c667a3a071cc74cc7fbf62cedab0a5e86e0b9b74598d86b4ace0a",
+    "type": "file"
+  },
+  "scripts/po/fr.po": {
+    "mode": 420,
+    "sha256": "8c343ed32d5bb3002362e66946735f4b4c70983c54a4b656bfb92b77315d9a2c",
+    "type": "file"
+  },
+  "scripts/po/gl.po": {
+    "mode": 420,
+    "sha256": "63f1227d98bb4659e8aa29418a61d7519b1dd454e79e24d2014ce56d1cbe71c2",
+    "type": "file"
+  },
+  "scripts/po/hi.po": {
+    "mode": 420,
+    "sha256": "686f0c88d5a0543ecf5f312b51d8d9a2ce3036f22ca6e8d3a2e5da3cae3a7166",
+    "type": "file"
+  },
+  "scripts/po/hu.po": {
+    "mode": 420,
+    "sha256": "a451777cd83c64beedeee4f72c2ae8966288615079220570b3298636584374d1",
+    "type": "file"
+  },
+  "scripts/po/id.po": {
+    "mode": 420,
+    "sha256": "e58e2d05b473ae3f379a7eea5c28aa21def8466fcc3aceddeb8b7a3c744fb804",
+    "type": "file"
+  },
+  "scripts/po/it.po": {
+    "mode": 420,
+    "sha256": "a6a314ee6bdb92decfcf06b43329a854289d7da6a67aa8b7ab2597f8619a55d4",
+    "type": "file"
+  },
+  "scripts/po/ja.po": {
+    "mode": 420,
+    "sha256": "82d3aaf10997fb784a328693bc932bd14c0b20a0d60d4306b8c0a5fd3cde87cb",
+    "type": "file"
+  },
+  "scripts/po/ko.po": {
+    "mode": 420,
+    "sha256": "597a33aad54300e7e1211c68177ae6c6d7f2190d05c189125d619e3f5835e6da",
+    "type": "file"
+  },
+  "scripts/po/lt.po": {
+    "mode": 420,
+    "sha256": "5fa88308f4359a235de19e01b42f7f993f45ebfb8f2da051dc4b5ccbf6e48d8b",
+    "type": "file"
+  },
+  "scripts/po/meson.build": {
+    "mode": 420,
+    "sha256": "23235d973b126c44fcb419e2ba415b26b977ab01eeeab3e072541b5b4215c6d9",
+    "type": "file"
+  },
+  "scripts/po/nb.po": {
+    "mode": 420,
+    "sha256": "8bcf6fc69e4e1b60b528eb980791a2137cc6819e8cb354f61dbb82d4f855ef55",
+    "type": "file"
+  },
+  "scripts/po/nl.po": {
+    "mode": 420,
+    "sha256": "6c8e2f9cdfc11e385b49c0b5f53f2d9478c1b855ebbd5d809525bdbe592f5522",
+    "type": "file"
+  },
+  "scripts/po/pacman-scripts.pot": {
+    "mode": 420,
+    "sha256": "ea1f8ab9e41c5f1b52bb6ec2c3d3bcef451fab2aaf6d8e79f88dad7a1cab5fe0",
+    "type": "file"
+  },
+  "scripts/po/pl.po": {
+    "mode": 420,
+    "sha256": "529067775396c5a89ada2d30b4075c7ddcf7c57c5b3752c21df1a01ef50ecc35",
+    "type": "file"
+  },
+  "scripts/po/pt.po": {
+    "mode": 420,
+    "sha256": "4ddf6a309bed202cd74ddb0076c1a4836d1d97bd9e338d2b616bce9e0b2e20ce",
+    "type": "file"
+  },
+  "scripts/po/pt_BR.po": {
+    "mode": 420,
+    "sha256": "c47380b1aa3f3efa216fd3dd194dadf3e265ff219afa684387a1900bae9aa758",
+    "type": "file"
+  },
+  "scripts/po/remove-potcdate.sin": {
+    "mode": 420,
+    "sha256": "9a36cf3e93b6374521c81fa4f302350d3c04b95573f5570717284107689188e6",
+    "type": "file"
+  },
+  "scripts/po/ro.po": {
+    "mode": 420,
+    "sha256": "5c3848db5e70c8ec3f0716ba877d27510684adbbe5e8a95fcda2f0e87a9b6e41",
+    "type": "file"
+  },
+  "scripts/po/ru.po": {
+    "mode": 420,
+    "sha256": "f60b2424db6054d8fb6cfc6fc29c3c54607a2eda3ce6293de2b1cb5b5e2adc0f",
+    "type": "file"
+  },
+  "scripts/po/sk.po": {
+    "mode": 420,
+    "sha256": "6af242bb8be953fae8f20eb8e6d589340da1465f249b672ff6e34a23832e0539",
+    "type": "file"
+  },
+  "scripts/po/sl.po": {
+    "mode": 420,
+    "sha256": "327520cdb957376877547f1e1b9a7fd1174459c4f8c057e085e5a2d7bffbd2d3",
+    "type": "file"
+  },
+  "scripts/po/sr.po": {
+    "mode": 420,
+    "sha256": "82efef8ba3df40f5572a7f24dd4f2f333acbb0792888e2e51d9a04435ba3d149",
+    "type": "file"
+  },
+  "scripts/po/sr@latin.po": {
+    "mode": 420,
+    "sha256": "030bcb5b2fb250ddf64b5ef2620d27a51e7d406dd2e40ae2d3a443754960c025",
+    "type": "file"
+  },
+  "scripts/po/sv.po": {
+    "mode": 420,
+    "sha256": "f7321ccb017d036efa5939deb7742dd2cc50bd3ed0f65f0cd1348086c763339b",
+    "type": "file"
+  },
+  "scripts/po/tr.po": {
+    "mode": 420,
+    "sha256": "7d425c15844724cf6c2356e8d23c2e7c3aaf41457a6f58708720d20dee52f323",
+    "type": "file"
+  },
+  "scripts/po/uk.po": {
+    "mode": 420,
+    "sha256": "a0ca6f0ec500f68855f6b075206f775e01699921bbda02e94628bf9a5154f034",
+    "type": "file"
+  },
+  "scripts/po/zh_CN.po": {
+    "mode": 420,
+    "sha256": "b00efa49017dc8ce2aae49f51ce0ae8e577cb93471e5ef38e48334e54cb62a8f",
+    "type": "file"
+  },
+  "scripts/po/zh_TW.po": {
+    "mode": 420,
+    "sha256": "747a8286092832074fe2fa128d9d894ffa710297e05e65fa6aab843b3618c569",
+    "type": "file"
+  },
+  "scripts/repo-add.sh.in": {
+    "mode": 420,
+    "sha256": "08184e8e76202c6fd80e3a5b0f6e1341c78ccc57eb3e327c60e5d7daf3a7215f",
+    "type": "file"
+  },
+  "scripts/wrapper.sh.in": {
+    "mode": 420,
+    "sha256": "3923ad2816d3b55db5705a8ce90be6b9779cc26ce77912ae02fba6fe2991d05e",
+    "type": "file"
+  },
+  "src": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "src/common": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "src/common/ini.c": {
+    "mode": 420,
+    "sha256": "80ba5950664af20e6f0016c94ddf8e0f2221989f9850f82f3077da040b4ae0cd",
+    "type": "file"
+  },
+  "src/common/ini.h": {
+    "mode": 420,
+    "sha256": "464a8f0b459e9254ceb5caddc7d23e5041cc51b7901bc7f5925c6887da3ecc8e",
+    "type": "file"
+  },
+  "src/common/meson.build": {
+    "mode": 420,
+    "sha256": "77be9b85df200b1b2bcd68899eca373c98195bcc4107f8601927f4779a254922",
+    "type": "file"
+  },
+  "src/common/util-common.c": {
+    "mode": 420,
+    "sha256": "13c313bcf318b1b80ff4558dacae09e2a448d4621daf391d96f1b37e0be23ddb",
+    "type": "file"
+  },
+  "src/common/util-common.h": {
+    "mode": 420,
+    "sha256": "c2f0c29bcf819e60912e3110edc9d2696ce480ffce6e8da1b1585ce51016d6ac",
+    "type": "file"
+  },
+  "src/pacman": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "src/pacman/.gitignore": {
+    "mode": 420,
+    "sha256": "3a27dcab8e94a3b17ec5e13d989b6728f24eecb6a0c2c46482f7df8fe46bd85c",
+    "type": "file"
+  },
+  "src/pacman/callback.c": {
+    "mode": 384,
+    "sha256": "9b88bdc19d65ffa85f24a9269fc8eb07863a406944e23d68ab433272b4ba66de",
+    "type": "file"
+  },
+  "src/pacman/callback.h": {
+    "mode": 420,
+    "sha256": "b6cdf63ce06f8d87dd75d28de1c77d32f8700b7930403da641538f53f4a69916",
+    "type": "file"
+  },
+  "src/pacman/check.c": {
+    "mode": 420,
+    "sha256": "3f86aa0417963c34f524e6261b6e8150562cf678a8cedaa709ed210236c4d217",
+    "type": "file"
+  },
+  "src/pacman/check.h": {
+    "mode": 420,
+    "sha256": "ac9011c8262e4c543ddad3c3708faa8151cff903bc643e360f04f37f4edc84c1",
+    "type": "file"
+  },
+  "src/pacman/conf.c": {
+    "mode": 384,
+    "sha256": "e40676cde8a1f12879a82d5b65d5b92c36a386e2a0626ef707d68a2d46cb45d1",
+    "type": "file"
+  },
+  "src/pacman/conf.h": {
+    "mode": 384,
+    "sha256": "630bacc4964ae7d87de58b977016241f757ed826ffc716e5940ab95389cb4ae5",
+    "type": "file"
+  },
+  "src/pacman/database.c": {
+    "mode": 420,
+    "sha256": "46d22e42f3b8083d7d005241878359c8c74e49131c0003953538c155e58e1e5e",
+    "type": "file"
+  },
+  "src/pacman/deptest.c": {
+    "mode": 420,
+    "sha256": "80e0e4225322571bf24a4affbbefd34454147a36a03be4e21dfe4210b9f47626",
+    "type": "file"
+  },
+  "src/pacman/files.c": {
+    "mode": 420,
+    "sha256": "c160fda1c769d78f9942844f0c0fbaf322c67415feb5ea63cf56c496c87286aa",
+    "type": "file"
+  },
+  "src/pacman/ini.c": {
+    "target": "../common/ini.c",
+    "type": "symlink"
+  },
+  "src/pacman/ini.h": {
+    "target": "../common/ini.h",
+    "type": "symlink"
+  },
+  "src/pacman/meson.build": {
+    "mode": 420,
+    "sha256": "f5a8f90185c38b748262f50311eddc2f7ad9d9132f7776fd0c05a69ddd576836",
+    "type": "file"
+  },
+  "src/pacman/package.c": {
+    "mode": 420,
+    "sha256": "49ca62c6a235dc354f96dbcc7a62948e53f48c01a4badc6005489a800f3048db",
+    "type": "file"
+  },
+  "src/pacman/package.h": {
+    "mode": 420,
+    "sha256": "58e39a26472fe95f00f8e734cc8c7d842f3196b7362a848801d40cbc46edda67",
+    "type": "file"
+  },
+  "src/pacman/pacman-conf.c": {
+    "mode": 384,
+    "sha256": "f21218e77f78efea24cf5b95206a34f5fec17b0f8b70c1396125a98a9e0ccdfc",
+    "type": "file"
+  },
+  "src/pacman/pacman.c": {
+    "mode": 420,
+    "sha256": "197cbc422a20d274a546843b0e492545f1666ba915e6a923b97f01acb22ac6e3",
+    "type": "file"
+  },
+  "src/pacman/pacman.h": {
+    "mode": 420,
+    "sha256": "c53910cb397bbad9ac6e5c9f690f84c27203aa0938ece098edcd71a14f1bc88d",
+    "type": "file"
+  },
+  "src/pacman/po": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "src/pacman/po/.gitignore": {
+    "mode": 420,
+    "sha256": "87621625ec707fad396bbf85b473536d1a9d50c0de9d59f3a732339b10538317",
+    "type": "file"
+  },
+  "src/pacman/po/LINGUAS": {
+    "mode": 420,
+    "sha256": "e8984a2eea2a86312d523ef1b78dff0e75d3a8c8b86c9caaa382dbd90d43ff02",
+    "type": "file"
+  },
+  "src/pacman/po/Makevars": {
+    "mode": 420,
+    "sha256": "92693a32dfaa1111645bde3f09ce132f32080a563c2c09d764c5971c16fb6457",
+    "type": "file"
+  },
+  "src/pacman/po/POTFILES.in": {
+    "mode": 420,
+    "sha256": "b25093162e47a6326093c98f56f137154460fdf4e9e924599286438bb7898dba",
+    "type": "file"
+  },
+  "src/pacman/po/ar.po": {
+    "mode": 420,
+    "sha256": "d0f01f70b01c01cdb18e00a149de0b9e71fd0cd230d84fc0132deddccec23232",
+    "type": "file"
+  },
+  "src/pacman/po/ast.po": {
+    "mode": 420,
+    "sha256": "864228fa4d20fb290a3049aa48b3415d5ae92fd5cde9d6be089e79ee6f10b718",
+    "type": "file"
+  },
+  "src/pacman/po/az_AZ.po": {
+    "mode": 420,
+    "sha256": "a08879768d365e89c7db7f1eb5b027b2d159080fa30b160f43ce138ea0c1253a",
+    "type": "file"
+  },
+  "src/pacman/po/bg.po": {
+    "mode": 420,
+    "sha256": "d1ed29dad5c0a9fae33765089182b2dd46b99b4d1163800508149ba86a9f7b80",
+    "type": "file"
+  },
+  "src/pacman/po/br.po": {
+    "mode": 420,
+    "sha256": "28e75bd58fe31e53118697bf1c8d10be6144cbe00714fbc17afe5b460b490b62",
+    "type": "file"
+  },
+  "src/pacman/po/ca.po": {
+    "mode": 420,
+    "sha256": "e12690f23afbb617ddac9de93b9bff8a393c444c1d3595c0ec03e3e845bc9cb6",
+    "type": "file"
+  },
+  "src/pacman/po/cs.po": {
+    "mode": 420,
+    "sha256": "edd399c46201af2ca49dcf18b53108e610ca2f901058558df9ee4a88f077b06a",
+    "type": "file"
+  },
+  "src/pacman/po/da.po": {
+    "mode": 420,
+    "sha256": "0859b6ce861a48aa2e7fbf681cb04818d5b3acb77bfea3723a7af5881cdf324a",
+    "type": "file"
+  },
+  "src/pacman/po/de.po": {
+    "mode": 420,
+    "sha256": "12f2896012fb67dc63fd31b3d09455d8b36b7a1d4e1f8a892a014ea1a3f58703",
+    "type": "file"
+  },
+  "src/pacman/po/el.po": {
+    "mode": 420,
+    "sha256": "36ae5ad82f1c2be3b02b1c076d972ef7b5f129c222b26fa7d730a33c7f1f61e8",
+    "type": "file"
+  },
+  "src/pacman/po/en_GB.po": {
+    "mode": 420,
+    "sha256": "75595b981540903b4b6a5d0c18ee56c15879cff04b4fc7736605b2e999c4bb97",
+    "type": "file"
+  },
+  "src/pacman/po/eo.po": {
+    "mode": 420,
+    "sha256": "e3def9dda41fe059bb6bc7359d7644f4c620a40ef2e52dcb2d6474bffeaecf27",
+    "type": "file"
+  },
+  "src/pacman/po/es.po": {
+    "mode": 420,
+    "sha256": "93d8661652ac2f430979e812aecc0cf426c9a1daf623746f549110a15ed2408e",
+    "type": "file"
+  },
+  "src/pacman/po/es_419.po": {
+    "mode": 420,
+    "sha256": "ce4e6326f4b4c303119cd8cc08dba0b26db98befd451beefda26a30ecfcc3344",
+    "type": "file"
+  },
+  "src/pacman/po/eu.po": {
+    "mode": 420,
+    "sha256": "44994ef36a7c0a1004e22c1d5b92fc4e4418c5daeec68b869d41e03c4c618bac",
+    "type": "file"
+  },
+  "src/pacman/po/eu_ES.po": {
+    "mode": 420,
+    "sha256": "fc8d7ac089ee9cd48f41fde79b6a7a671236872a228e30cb9c829095e5b02df5",
+    "type": "file"
+  },
+  "src/pacman/po/fi.po": {
+    "mode": 420,
+    "sha256": "43a2492559bc0b80b4b92aa655aa282b7d889aa77f9237c8ea5cb37b5f208887",
+    "type": "file"
+  },
+  "src/pacman/po/fr.po": {
+    "mode": 420,
+    "sha256": "77f9a79d772353982ced7b23a98551d4a28895d1882a06a1f4c109aae0630e46",
+    "type": "file"
+  },
+  "src/pacman/po/gl.po": {
+    "mode": 420,
+    "sha256": "d22610be3128422d228fb3487d657f9c5107752edaf68803b1442bafaac03859",
+    "type": "file"
+  },
+  "src/pacman/po/hi.po": {
+    "mode": 420,
+    "sha256": "d158e9ca45cfe64bc3a38ac2974c4ae4aa3951f31539dd0f33e5c9d673e9d70f",
+    "type": "file"
+  },
+  "src/pacman/po/hr.po": {
+    "mode": 420,
+    "sha256": "18d250d8ca3cf6053660cc891b23ee16f6f5e0b286fe7e77a84d1399fd9ea64e",
+    "type": "file"
+  },
+  "src/pacman/po/hu.po": {
+    "mode": 420,
+    "sha256": "74e19444f80c02898dd607f53c44c638f472274cff9aa598fc3c0b240713ac2c",
+    "type": "file"
+  },
+  "src/pacman/po/id.po": {
+    "mode": 420,
+    "sha256": "098fc5fb435bfbf0a1155bca4f597c54f910edf9f5b8201d45e106a180f7c339",
+    "type": "file"
+  },
+  "src/pacman/po/it.po": {
+    "mode": 420,
+    "sha256": "a967de56db95d80de16f770f4fbaef717ad53a4cab55ee44dc2212c17b5a481a",
+    "type": "file"
+  },
+  "src/pacman/po/ja.po": {
+    "mode": 420,
+    "sha256": "7ac1d9f7fd5436ac582692934870b6a6b56181d4de085df7b7790115421af687",
+    "type": "file"
+  },
+  "src/pacman/po/ko.po": {
+    "mode": 420,
+    "sha256": "525374c2fc7589ca8381eb8792a9883f1379849da354df00a60bc77057223abe",
+    "type": "file"
+  },
+  "src/pacman/po/lt.po": {
+    "mode": 420,
+    "sha256": "7ecdaff9a09df9626f9dfd561c05d3a124ac84fb1c5a173fb9b53bf5425ddf82",
+    "type": "file"
+  },
+  "src/pacman/po/meson.build": {
+    "mode": 420,
+    "sha256": "b1421e657ceabf4e7d644b93bb9c697f2790742c3d6e963f034374933209d12f",
+    "type": "file"
+  },
+  "src/pacman/po/nb.po": {
+    "mode": 420,
+    "sha256": "05125b0c9298065a90d79476409f59655da9d88e7097000ee3e552334ab82942",
+    "type": "file"
+  },
+  "src/pacman/po/nl.po": {
+    "mode": 420,
+    "sha256": "c95fb4b09ddaa043a32a3e9ad02b526a930929d2289c2ba641ecbefa40e2490a",
+    "type": "file"
+  },
+  "src/pacman/po/pacman.pot": {
+    "mode": 420,
+    "sha256": "90e08876965f49cc1312d663329ea4def156a87a1501957d7b00f7aace30d82f",
+    "type": "file"
+  },
+  "src/pacman/po/pl.po": {
+    "mode": 420,
+    "sha256": "3125644a4505b4594abefb178fd806b0adfbd9af9275ee707314129347e865cc",
+    "type": "file"
+  },
+  "src/pacman/po/pt.po": {
+    "mode": 420,
+    "sha256": "29315277246a37e030b594f2b14cb45b8fab1d36c0547f328d25b0d3c799dc5c",
+    "type": "file"
+  },
+  "src/pacman/po/pt_BR.po": {
+    "mode": 420,
+    "sha256": "844a321b6c56649fd37a4c0ff7b5d85d05d84feda25da618521ca6084171c77e",
+    "type": "file"
+  },
+  "src/pacman/po/remove-potcdate.sin": {
+    "mode": 420,
+    "sha256": "9a36cf3e93b6374521c81fa4f302350d3c04b95573f5570717284107689188e6",
+    "type": "file"
+  },
+  "src/pacman/po/ro.po": {
+    "mode": 420,
+    "sha256": "28f411f94306b195b0a051966ed238fec49d406a402dc23c057cf7fb5efff7cd",
+    "type": "file"
+  },
+  "src/pacman/po/ru.po": {
+    "mode": 420,
+    "sha256": "ad35d7fa181209cf2323c90bb0ac90abaf43dce1026a60ac05a0018886506d43",
+    "type": "file"
+  },
+  "src/pacman/po/sk.po": {
+    "mode": 420,
+    "sha256": "2ac659ef225b59e8ae4734de2e9760fdf1083d08d1979eda664ce0a3516cefa2",
+    "type": "file"
+  },
+  "src/pacman/po/sl.po": {
+    "mode": 420,
+    "sha256": "6f6df12214f676a1907165cfff3a0717095b0670e97eef44d794f13fec52153f",
+    "type": "file"
+  },
+  "src/pacman/po/sr.po": {
+    "mode": 420,
+    "sha256": "ffceef794ea67d8c8c93074727ffa1fa5c3a833df6a603b1c3846ec45812d6ad",
+    "type": "file"
+  },
+  "src/pacman/po/sr@latin.po": {
+    "mode": 420,
+    "sha256": "df4e7a203c06fe6d660457e6220c05898d43c740687a405f9e88c85f012f63eb",
+    "type": "file"
+  },
+  "src/pacman/po/sv.po": {
+    "mode": 420,
+    "sha256": "d84a33fe1d6645ea640eb0faa7bfa708a9d61490e27cbfb2c79fa0c8d6dd354f",
+    "type": "file"
+  },
+  "src/pacman/po/tr.po": {
+    "mode": 420,
+    "sha256": "06bba61a347079fe6b217bef1582a75449e05773e342b5b5ee50148c1691b473",
+    "type": "file"
+  },
+  "src/pacman/po/uk.po": {
+    "mode": 420,
+    "sha256": "df59b574b19b4fd98a9c717cc75fec3b1a84f77a089eec6236cec9f912c9eb12",
+    "type": "file"
+  },
+  "src/pacman/po/zh_CN.po": {
+    "mode": 420,
+    "sha256": "649f2250cb5ffbdeb7733b04d96bd39c73c3c092ff7cfd0aece1eef8890819cb",
+    "type": "file"
+  },
+  "src/pacman/po/zh_TW.po": {
+    "mode": 420,
+    "sha256": "617c540619a931a76687cd86d0a398c1ff5b64339ea9bc5f97ebedfff335f35d",
+    "type": "file"
+  },
+  "src/pacman/query.c": {
+    "mode": 420,
+    "sha256": "1e13d329ac2f57653054192a8eba259849aafe45a4cbfa5f4f833e7f3880ad6a",
+    "type": "file"
+  },
+  "src/pacman/remove.c": {
+    "mode": 420,
+    "sha256": "fbd159b51e8b5f0f05805e84bd569128064de4dd8d2db7260dc045e3be740c78",
+    "type": "file"
+  },
+  "src/pacman/sighandler.c": {
+    "mode": 420,
+    "sha256": "ed533a7b9c178f7285e2a6f4ae50718aa4cce917e0eb2ee30c509338c5045046",
+    "type": "file"
+  },
+  "src/pacman/sighandler.h": {
+    "mode": 420,
+    "sha256": "c05b7fb996c8ce42c45de699c809cb54af340ebe32314f05dd309e31ebc1f347",
+    "type": "file"
+  },
+  "src/pacman/sync.c": {
+    "mode": 420,
+    "sha256": "af6f1104093c033ae90986d1861649506c8cdcf6031ef1c2138b4d9e0fae78c8",
+    "type": "file"
+  },
+  "src/pacman/upgrade.c": {
+    "mode": 420,
+    "sha256": "7be6b76f38e64e45142d271f9493d2bf56c41ecd2ff3005a1d81459068030bce",
+    "type": "file"
+  },
+  "src/pacman/util-common.c": {
+    "target": "../common/util-common.c",
+    "type": "symlink"
+  },
+  "src/pacman/util-common.h": {
+    "target": "../common/util-common.h",
+    "type": "symlink"
+  },
+  "src/pacman/util.c": {
+    "mode": 420,
+    "sha256": "6fcfb7f84def00a11959147f62d6e2f0f4e80731f5292b6593d70e0f1d4bbc96",
+    "type": "file"
+  },
+  "src/pacman/util.h": {
+    "mode": 420,
+    "sha256": "b78ce81ce3ae936a4c44d623ad1ae7cb9df6381a2d7a1c856e61543d7c70bf44",
+    "type": "file"
+  },
+  "src/util": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "src/util/.gitignore": {
+    "mode": 420,
+    "sha256": "8cfdd71e4ce3a131e7e1819476ae1261518b867640cde70d4fe0b133f1e97464",
+    "type": "file"
+  },
+  "src/util/meson.build": {
+    "mode": 420,
+    "sha256": "7f08c62b7d7a97a4dcef7bbbc1273333e165b8706c4dfd066dbdea2a0b154542",
+    "type": "file"
+  },
+  "src/util/testpkg.c": {
+    "mode": 420,
+    "sha256": "db6099bffe8ad0432114d5d70f58aedd54e465e7873c60309e82b8bd602e9dc9",
+    "type": "file"
+  },
+  "src/util/util-common.c": {
+    "target": "../common/util-common.c",
+    "type": "symlink"
+  },
+  "src/util/util-common.h": {
+    "target": "../common/util-common.h",
+    "type": "symlink"
+  },
+  "src/util/vercmp.c": {
+    "mode": 420,
+    "sha256": "ef54291363b3a8fefff8ede7becc4944a4c998ba47da95c9a59726c32303aa74",
+    "type": "file"
+  },
+  "test": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/.gitignore": {
+    "mode": 420,
+    "sha256": "f4849b2c9f49593ce3bd21ce56963ebf5ef91626220acf3a9412de03e9bd4aa6",
+    "type": "file"
+  },
+  "test/pacman": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/pacman/.gitignore": {
+    "mode": 420,
+    "sha256": "094c25031dcfe5c288666671bc2012866293b3797ea53c796af798bda4c32f01",
+    "type": "file"
+  },
+  "test/pacman/ChangeLog": {
+    "mode": 420,
+    "sha256": "65046a5286fc3c5b6d0eacda02bde14f854493ce97387d0bcab027c932f4c5c3",
+    "type": "file"
+  },
+  "test/pacman/README": {
+    "mode": 384,
+    "sha256": "9ba3424427cab5917eab7549a4cef939df358e700aa602f6d3c26c6a5924ca7c",
+    "type": "file"
+  },
+  "test/pacman/TODO": {
+    "mode": 420,
+    "sha256": "260ff02f6664926a5b9ab10b0894941a1d408affd2e8b0651b8a0700c90d3ef1",
+    "type": "file"
+  },
+  "test/pacman/ldconfig.stub": {
+    "mode": 493,
+    "sha256": "6f48fe9dc0f81c0ad34d21e1520aabeb80541fdd7c82058f99f6a456264fea5d",
+    "type": "file"
+  },
+  "test/pacman/meson.build": {
+    "mode": 384,
+    "sha256": "669446af48685eca379ed10fa402c75a208299c500b249c336ca6e9680b19a26",
+    "type": "file"
+  },
+  "test/pacman/pactest.py": {
+    "mode": 493,
+    "sha256": "21c79178bf45ae88422e651db7576bdac570ca593ae72543c33e78d37917edbf",
+    "type": "file"
+  },
+  "test/pacman/pmdb.py": {
+    "mode": 420,
+    "sha256": "e4b2cbeb5b85752e6dd9045ba291d1fca91c5f26d0bab427b85d8b090118482a",
+    "type": "file"
+  },
+  "test/pacman/pmenv.py": {
+    "mode": 420,
+    "sha256": "111ecd0a275aa37e64b14f7a79abad9ae5e3bffbd5165eb9d1223cb81445d6e4",
+    "type": "file"
+  },
+  "test/pacman/pmfile.py": {
+    "mode": 420,
+    "sha256": "269c19442c3505c8af44b785c43af625afc40b15a94254a91cb7f01986509876",
+    "type": "file"
+  },
+  "test/pacman/pmpkg.py": {
+    "mode": 420,
+    "sha256": "acd0d01b1fb3229df7498f9aef22eae98f500d0661db8185b181b40a43ca6dfe",
+    "type": "file"
+  },
+  "test/pacman/pmrule.py": {
+    "mode": 384,
+    "sha256": "19c096b7d345fee1ef8d2c09dfa77887fbe5344515195beafe267d9e2f81b81e",
+    "type": "file"
+  },
+  "test/pacman/pmserve.py": {
+    "mode": 420,
+    "sha256": "d0753c4eda4584b285cbe2468f048c17c01b332d95d93465c88a9e471fc29994",
+    "type": "file"
+  },
+  "test/pacman/pmtest.py": {
+    "mode": 384,
+    "sha256": "97723b04266dabb312bb15babbad6a43ce104ff8273e47bd030e67e65528a2d5",
+    "type": "file"
+  },
+  "test/pacman/tap.py": {
+    "mode": 420,
+    "sha256": "7bda7514c5879b972a75bf4175deadf3c3f780364df574d89f14f80eb17da614",
+    "type": "file"
+  },
+  "test/pacman/tests": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/pacman/tests/backup001.py": {
+    "mode": 420,
+    "sha256": "c5f1c2e4bfba7f2145d6d82c8632cc2f780228c80f842147c0b123f34c5fe6cb",
+    "type": "file"
+  },
+  "test/pacman/tests/cache-server-basic.py": {
+    "mode": 420,
+    "sha256": "430a9f39b59f626e311971148d45d5004badaecce04606c90b352ec029e650de",
+    "type": "file"
+  },
+  "test/pacman/tests/clean001.py": {
+    "mode": 420,
+    "sha256": "5fec1f0efbed6c61ef10bfd9ee4168144552ff847e72c34b70b3bed6ca306885",
+    "type": "file"
+  },
+  "test/pacman/tests/clean002.py": {
+    "mode": 420,
+    "sha256": "c23f0d8fc4dc073db09b13782c39f7f0825fc80fd70d3473eb0d76a6c8b31f2a",
+    "type": "file"
+  },
+  "test/pacman/tests/clean003.py": {
+    "mode": 420,
+    "sha256": "5784818af4fc998ba421fa1c15ba5f6540f1f1821713ca9b6c42dbff22b86de7",
+    "type": "file"
+  },
+  "test/pacman/tests/clean004.py": {
+    "mode": 420,
+    "sha256": "8d6a0eb9a23c61ac88f56d812c55e276193c49eee66012f0f21d9cb4655a8104",
+    "type": "file"
+  },
+  "test/pacman/tests/clean005.py": {
+    "mode": 420,
+    "sha256": "a5e73932841c8688823106ce497b5c99c7e68d111052449c6452075b524a1cb4",
+    "type": "file"
+  },
+  "test/pacman/tests/config001.py": {
+    "mode": 420,
+    "sha256": "e715ab4b2d59bc9d86ff4d5318ec33246e91ac4751351b58d68c26e6a78b529d",
+    "type": "file"
+  },
+  "test/pacman/tests/config002.py": {
+    "mode": 420,
+    "sha256": "ef16a6eb155c3ab0e64dcd529380faf9ee9d90812b471fe9dce9f51380db46e8",
+    "type": "file"
+  },
+  "test/pacman/tests/database-refresh-optional-siglevel.py": {
+    "mode": 420,
+    "sha256": "6b62e79a7a2734a453e159865db9c8efaf0581629cb1ce586b275726d409dd48",
+    "type": "file"
+  },
+  "test/pacman/tests/database001.py": {
+    "mode": 420,
+    "sha256": "896d403c3fcf529a60eb30858a621c6901fd734fb514be44fe5df38c960cb43e",
+    "type": "file"
+  },
+  "test/pacman/tests/database002.py": {
+    "mode": 420,
+    "sha256": "3bcd0dd2a0beb0c6b0356f7617b213c024735e368ab9dab878065ea32d971fa3",
+    "type": "file"
+  },
+  "test/pacman/tests/database010.py": {
+    "mode": 420,
+    "sha256": "2e4dfa48a41bbfa060100ab7749043d14c165e9777f916587442b636a0718aa3",
+    "type": "file"
+  },
+  "test/pacman/tests/database011.py": {
+    "mode": 420,
+    "sha256": "86b3230658036d1054fc7aeceff14d601f3c365ae4e0d2150e3c9a14a88983e6",
+    "type": "file"
+  },
+  "test/pacman/tests/database012.py": {
+    "mode": 420,
+    "sha256": "282e99a43c2df3a2f4a188c291f914ddf62572fe36d23ce129875bf2d3aaec78",
+    "type": "file"
+  },
+  "test/pacman/tests/dbonly-extracted-files.py": {
+    "mode": 420,
+    "sha256": "efbe9f2d72af6455b072cb885ad356399d1e204f05ab1013d797cfd4c4039616",
+    "type": "file"
+  },
+  "test/pacman/tests/depconflict100.py": {
+    "mode": 420,
+    "sha256": "47f3b15050424e8906a2c374526a9b4b92ba3c2565019f7a6c1424dcf938acb4",
+    "type": "file"
+  },
+  "test/pacman/tests/depconflict110.py": {
+    "mode": 420,
+    "sha256": "9e9d587bef78959966b9952d986df4096bd48e406ca2bff924850f29da804b25",
+    "type": "file"
+  },
+  "test/pacman/tests/depconflict111.py": {
+    "mode": 420,
+    "sha256": "c62065cd3814ed5eb9c58e28dbb7d36d167b0857b33e402259c22a791ddc757b",
+    "type": "file"
+  },
+  "test/pacman/tests/depconflict120.py": {
+    "mode": 420,
+    "sha256": "8b50e322d3cc25dedbe3a74197b07f6a840f60190fe27fd2d6cbb6bdea3c7d1b",
+    "type": "file"
+  },
+  "test/pacman/tests/dependency-cycle-fixed-by-upgrade.py": {
+    "mode": 420,
+    "sha256": "8867f0bde925f5696005517f3d2a0a28c4ec0bc399b82989c87e382e616c07b2",
+    "type": "file"
+  },
+  "test/pacman/tests/deprange001.py": {
+    "mode": 420,
+    "sha256": "08781b3ae94dcef06e5cca3ffc8f9e9ce6a58c12d9aae3fa17217bcc4ec26c76",
+    "type": "file"
+  },
+  "test/pacman/tests/deptest001.py": {
+    "mode": 420,
+    "sha256": "f01cfb542ac56bcdcb1d8c432aeb2f697b371926a29a07e845eb52346ecf9705",
+    "type": "file"
+  },
+  "test/pacman/tests/dummy001.py": {
+    "mode": 420,
+    "sha256": "3681d6b778ffadf4c878e270bb12a94bb68f6014e6f342ad0f2ff8d57b91bc95",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch001.py": {
+    "mode": 420,
+    "sha256": "7aed8ab312cd923391edcbefda2cb4d1cfcc4ccd16f52c567a1097837e89c751",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch002.py": {
+    "mode": 420,
+    "sha256": "8176f4e4b0873711bf38690bc65ba18131aa52783a4e9e09f86c2f212767fa42",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch003.py": {
+    "mode": 420,
+    "sha256": "dc0fdd580cec48eb3f081003e18e390843f17a9f35f584eccbed73584ffd28e9",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch004.py": {
+    "mode": 420,
+    "sha256": "fb62d8b2259f36ba04934cdb784eda4880e3668d9a52d4868667a5d30284978c",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch005.py": {
+    "mode": 420,
+    "sha256": "65f17ae386f832a0849aab81b44efad1a6596a0f606e0fccc11494552aed6975",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch010.py": {
+    "mode": 420,
+    "sha256": "bceaeb7db560e907f4f1547f420c04c4efaed3721dd15108e3444ef8f746363f",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch011.py": {
+    "mode": 420,
+    "sha256": "eb74b0f8dd5723a6fae7fb8256785a45abb9507034385a2623163e542623eeec",
+    "type": "file"
+  },
+  "test/pacman/tests/epoch012.py": {
+    "mode": 420,
+    "sha256": "066e0889043afaefd2359733c3e62059128360a9bd03d5e0fa6056f7f5d6b5ef",
+    "type": "file"
+  },
+  "test/pacman/tests/file-conflict-with-installed-pkg.py": {
+    "mode": 420,
+    "sha256": "624eabcba6c872a4472e6906578835fe3df36c620d20148064a86a1df9f82af2",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict001.py": {
+    "mode": 420,
+    "sha256": "c705abebe345e87fe829c5d69a49ffdb07db51e7d4598a07d3cf09637cf9d859",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict002.py": {
+    "mode": 420,
+    "sha256": "d7e5666989ef573f960c0f233f73ac5f1e3de936ec7c84aaeb8c2fc65ca580ee",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict003.py": {
+    "mode": 420,
+    "sha256": "96df3e42f96ea2e124b9a3983870d6e73c9e9193cd16699035ea8e8a0277a5a8",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict004.py": {
+    "mode": 420,
+    "sha256": "abe8a786540fd09f0001aabfd065dbe334404a3072021918427d7d6dd9935cd8",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict005.py": {
+    "mode": 420,
+    "sha256": "90e4e24eef5feec63c2267cd13957eb1ca9b050674103ab1a89782310a2a1e52",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict006.py": {
+    "mode": 420,
+    "sha256": "44069f0a456ea3770027acfae223fe6d31ae9166bfbd6bcdf91fb50bb5136b85",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict007.py": {
+    "mode": 420,
+    "sha256": "f200bb4f611582119d034683f3d7b5cefd0c3207ff45e84bee15e6e3dae34922",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict008.py": {
+    "mode": 420,
+    "sha256": "29e32cb1738b12d5c4762482e18a61bf691dfa1115805f280ea9f93c377a07fb",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict009.py": {
+    "mode": 420,
+    "sha256": "078a7a737551a294925b3a4b10ffce749791ec3114c08f2762e7d447b2fd094f",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict010.py": {
+    "mode": 420,
+    "sha256": "eeb2054f0064832a6f7b4963d425f7023516b48ac5d723fffc2a92749f6c2871",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict011.py": {
+    "mode": 420,
+    "sha256": "021c398430c8702879298d7cab96fdf011bfac8195435e9379820528d464a110",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict012.py": {
+    "mode": 420,
+    "sha256": "0562a1be7d1e6bc5110ec94946cce1ed11200cf9ab9638f0e07e616f302f291a",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict013.py": {
+    "mode": 420,
+    "sha256": "06838aacb85a054406fb1020db253de01f6113b7a366052772b5e03de81df407",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict015.py": {
+    "mode": 420,
+    "sha256": "40872080ad034f3c555e668a037110386883cb7bf68ccc8e592416d7de97d61c",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict016.py": {
+    "mode": 420,
+    "sha256": "daedb0aaa0104c3c8cf8f0daa99070ea89841c42d87463a516a93d734aa0f2ae",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict017.py": {
+    "mode": 420,
+    "sha256": "284a3f4eafeea6b43ea442a21b6e4a586c35724085f31f4f89fa576eb01a8b6a",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict020.py": {
+    "mode": 420,
+    "sha256": "7d0a9ba5d64e72e7df870d3c22ec5761278d0ea8bb47ce3d26f38edee2fbefbd",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict021.py": {
+    "mode": 420,
+    "sha256": "909389b4ce772eec69786cdebdbfa5e7d2fa213b9988f9cd17c88af017e97279",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict022.py": {
+    "mode": 420,
+    "sha256": "8ef4e8e23f9f825165abdaafe7c5cd73c8670ba361218ec66d5ede5499bea9c8",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict023.py": {
+    "mode": 420,
+    "sha256": "d9b1778488cf1244e31ae73e2e93b76cd945bedbad944658ff6adb87b8f20abf",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict024.py": {
+    "mode": 420,
+    "sha256": "db18983c440d120a451eae6f150672ee23abce841110d212f51ea098ebcad0c6",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict025.py": {
+    "mode": 420,
+    "sha256": "ea7c17b91db9965f9e1771a0fa2a84adde3aef57a7bace8de04a2b970ee118f0",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict030.py": {
+    "mode": 420,
+    "sha256": "b4612cbca8a57a5f2cc66b8cbf2a5a4f272b460e5ed683ca079194855bf5a292",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict031.py": {
+    "mode": 420,
+    "sha256": "e6c5c0db2f16eadaf65d0d2c3e7bf8de3463d97bc1ce158010577798a2996452",
+    "type": "file"
+  },
+  "test/pacman/tests/fileconflict032.py": {
+    "mode": 420,
+    "sha256": "ff2257be368da1e14337a2e87a342a35648c55a7a8d9b9ba953eea39ea78fa96",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-abortonfail.py": {
+    "mode": 420,
+    "sha256": "1aba958c08993af497dce2c58cf34cdc889f0d051be1e6ed7e3f30d1cc671a81",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-description-reused.py": {
+    "mode": 420,
+    "sha256": "55ef0ba01526fbfecf5d01a2644991a888b9219b3800df31af242ba8e6de2911",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-exec-reused.py": {
+    "mode": 420,
+    "sha256": "2ab5db738c54cf5d295bfd5b227e7e7f0a0a548923bf6228f2dedf6a0effe269",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-exec-with-arguments.py": {
+    "mode": 420,
+    "sha256": "6ae744a8d8a4a72d1535cd269a9c1b3f7bb212d5545273848181b3d48dcda207",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-file-change-packages.py": {
+    "mode": 420,
+    "sha256": "7c095cd614f508157f80cedfd531430cce251a214d85127adb44cadbd252316b",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-file-remove-trigger-match.py": {
+    "mode": 420,
+    "sha256": "91b93f08f74c945b4a6eee654daddc430c0a754b72cbc4fde151a869dbca517d",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-file-upgrade-nomatch.py": {
+    "mode": 420,
+    "sha256": "6143bd40dd9997aa92765ff74caa8b4cc3f677eae0ec94c71a52f3295030e4a8",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-invalid-trigger.py": {
+    "mode": 420,
+    "sha256": "444b9deda87007227fd66059ff9bea666cff2988f2a658a3500792e8dcf6273e",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-pkg-install-trigger-match.py": {
+    "mode": 420,
+    "sha256": "3dfc2d766a0dd14cc9c14222ff021e3afd618c6d1de8ac6af126f77c2cf6f48a",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-pkg-postinstall-trigger-match.py": {
+    "mode": 420,
+    "sha256": "d57932358c0c21182e56d2e7d0893fe31cf6e891b55daf738b1bdee004b95cca",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-pkg-remove-trigger-match.py": {
+    "mode": 420,
+    "sha256": "28969e36eba5e3e3ed394f8bdfc2da0e663b349abc79ae61a9ca2d424bf37802",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-pkg-upgrade-trigger-match.py": {
+    "mode": 420,
+    "sha256": "b8cc5f31afd6df10c3d2922c251788dd1563735742733df18ea2926f5d43fdbc",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-target-list.py": {
+    "mode": 420,
+    "sha256": "0bcb11dd9ebd9f90b19b455c8d103e27e9c81cf83b5bb4142a9dc8670be04bd3",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-type-reused.py": {
+    "mode": 420,
+    "sha256": "cbbf3e88a66709b4f7d82a9c048ad737feb5d60b3e3a960c20db8bf280bba8eb",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-upgrade-trigger-no-match.py": {
+    "mode": 420,
+    "sha256": "12192d5d9a49f551805beeea2baefc52ec49f7df957411cd819f77d918481a48",
+    "type": "file"
+  },
+  "test/pacman/tests/hook-when-reused.py": {
+    "mode": 420,
+    "sha256": "63a00b51bfd37b1ec07db911c07330e86e1b90ceeb9910d6e2b9e76918184b31",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore001.py": {
+    "mode": 420,
+    "sha256": "694260491a41405bb296679e3fd569a1fe7103bfcb32d3e87a9ddc22426fe355",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore002.py": {
+    "mode": 420,
+    "sha256": "d9bd40626ec078495720a39971fee6fbeb524234460fdb24c5d71d641384a653",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore003.py": {
+    "mode": 420,
+    "sha256": "c36e045bc1bc5c29bdd1d1e208b4cf87a857fde0c3984b97bbe5069f551ee0b6",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore004.py": {
+    "mode": 420,
+    "sha256": "0facb610877e9ac5e93896b8e0eaf70217ec012ea786ad6fa062f1bb8eb1292a",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore005.py": {
+    "mode": 420,
+    "sha256": "8b3418751a2cf04692bea6d7575fe85343949891957fe243713fd08b2e208c3f",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore006.py": {
+    "mode": 420,
+    "sha256": "3aa780190ab3c7ef77f12f87c724b2517ca2cd3ba04860b8dc59843bea606dfc",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore007.py": {
+    "mode": 420,
+    "sha256": "5446bd8a7afea7e51b065af7737e0ca2c1da478a3778142d482e528b2b17bbdf",
+    "type": "file"
+  },
+  "test/pacman/tests/ignore008.py": {
+    "mode": 420,
+    "sha256": "1a04e9d471a3e08c588ddd47a03080a0d923d3800a46ba99121a94c3b24bdee2",
+    "type": "file"
+  },
+  "test/pacman/tests/ldconfig001.py": {
+    "mode": 420,
+    "sha256": "c1d0c4c16dd8beafa65332ca008b2fb6819a05178dfe7f6f3837c2c5132cfdfd",
+    "type": "file"
+  },
+  "test/pacman/tests/ldconfig002.py": {
+    "mode": 420,
+    "sha256": "dbd6c1e2de56919feb4697d6980f5bc204b0397f0c97ec337ac31391992731e0",
+    "type": "file"
+  },
+  "test/pacman/tests/ldconfig003.py": {
+    "mode": 420,
+    "sha256": "0d78ae44c4b3593386ef21e28298f8aaff10b1171b1b5dc585d17f4d74fae6d9",
+    "type": "file"
+  },
+  "test/pacman/tests/mode001.py": {
+    "mode": 420,
+    "sha256": "7f4889b1416012a9772759ec85ed791cff00e0d93ad9be36477d990ba092a2b9",
+    "type": "file"
+  },
+  "test/pacman/tests/mode002.py": {
+    "mode": 420,
+    "sha256": "4a485e1f0c8ac50b92a28bc4519bd02a2e93deacf9be828cdceb0797ca686104",
+    "type": "file"
+  },
+  "test/pacman/tests/mode003.py": {
+    "mode": 420,
+    "sha256": "5fad06f95bc17db684872d83071c2ba85a7c2e27c41c62bedaa963e37e819813",
+    "type": "file"
+  },
+  "test/pacman/tests/multiple-architectures01.py": {
+    "mode": 420,
+    "sha256": "822e3101256c79a4e6250f41ab42f79480895d7d514f7468127d316675ad1d4b",
+    "type": "file"
+  },
+  "test/pacman/tests/multiple-architectures02.py": {
+    "mode": 420,
+    "sha256": "24626f97d32053d9db16224995488c7084ec54fd06a0860f057d9ba1fc0418ec",
+    "type": "file"
+  },
+  "test/pacman/tests/noupgrade-inverted.py": {
+    "mode": 420,
+    "sha256": "b7abf821bebb46badccdf597fc3e26df608350b90ad86ee0f6be77de20ed8c8b",
+    "type": "file"
+  },
+  "test/pacman/tests/overwrite-files-match-negated.py": {
+    "mode": 420,
+    "sha256": "55646c03421850755af47c179178d32157c6f2cdad0087c8070e8cbdb4adb4d3",
+    "type": "file"
+  },
+  "test/pacman/tests/overwrite-files-match.py": {
+    "mode": 420,
+    "sha256": "179c96137b3c3199a4c76a0ebabd8acbf3261e931aa187c1b2a06947bfb63265",
+    "type": "file"
+  },
+  "test/pacman/tests/overwrite-files-nonmatch.py": {
+    "mode": 420,
+    "sha256": "eaafddc0f32703b3e50d4047ca5c4495e10192ef97ac82c332e5d3d8d4f428ba",
+    "type": "file"
+  },
+  "test/pacman/tests/pacman001.py": {
+    "mode": 420,
+    "sha256": "5356574000a2264dab16f485dcdf4221401ddb8eef06bea2b7037086e5214dc5",
+    "type": "file"
+  },
+  "test/pacman/tests/pacman002.py": {
+    "mode": 420,
+    "sha256": "2b39b96410f1da44c362d8a75decc10c273c1502084d926ea2f48d869e514800",
+    "type": "file"
+  },
+  "test/pacman/tests/pacman003.py": {
+    "mode": 420,
+    "sha256": "8b24155399fa078eaf2b20f38486e868d4c6468680385b9ff88a81764f922650",
+    "type": "file"
+  },
+  "test/pacman/tests/pacman004.py": {
+    "mode": 420,
+    "sha256": "906a6e2375e0f4e78fe560b9ef1aa98fa19d661b185e80989877e55e6ef905fd",
+    "type": "file"
+  },
+  "test/pacman/tests/pacman005.py": {
+    "mode": 420,
+    "sha256": "347f8fc298319dc610fb5ddac6b44b755ef80fe35ddd9a5cb700935a983675e4",
+    "type": "file"
+  },
+  "test/pacman/tests/pkg-meta-invalid-name-file.py": {
+    "mode": 420,
+    "sha256": "372f8f41d2ba964f9b8077a1d4c06cf22c344dda0d7178eaa8dad77801533b8c",
+    "type": "file"
+  },
+  "test/pacman/tests/pkg-meta-invalid-name-local.py": {
+    "mode": 420,
+    "sha256": "3451801376f5064f52b68b53ee554ecd012804cf8aa08acf3b7bca4aebf2f35d",
+    "type": "file"
+  },
+  "test/pacman/tests/pkg-meta-invalid-name-sync.py": {
+    "mode": 420,
+    "sha256": "051e9fe03d48a24d619a67cf3d62d115ae1c6c0f4542e6e3b22a93fff3eb804c",
+    "type": "file"
+  },
+  "test/pacman/tests/provision001.py": {
+    "mode": 420,
+    "sha256": "7c32ce0ef310113e0e453860c3c06e7d26f2145e7cc6d84698d7a50e820ea851",
+    "type": "file"
+  },
+  "test/pacman/tests/provision002.py": {
+    "mode": 420,
+    "sha256": "27cbd7061a93dc575ff04e92a53b560063d494a1779a68f7305d623494945661",
+    "type": "file"
+  },
+  "test/pacman/tests/provision003.py": {
+    "mode": 420,
+    "sha256": "bf47bc5dc2e2500ce8bc9cd4202c374a16936107366c2ed6405e27635ed5d3c3",
+    "type": "file"
+  },
+  "test/pacman/tests/provision004.py": {
+    "mode": 420,
+    "sha256": "ddc42db7403f06cfbf16061430e45761301cfdf13a33ac490707abc23ffc54fa",
+    "type": "file"
+  },
+  "test/pacman/tests/provision010.py": {
+    "mode": 420,
+    "sha256": "64f683c5a35252b2f69cdc44308bd200868259dfbdd9292eb555109c3699493a",
+    "type": "file"
+  },
+  "test/pacman/tests/provision011.py": {
+    "mode": 420,
+    "sha256": "2997e47d63f13782906913fd920892d9b4b3e5169cfc49e42ad7a9abc122c2b8",
+    "type": "file"
+  },
+  "test/pacman/tests/provision012.py": {
+    "mode": 420,
+    "sha256": "4c3df02931d2aa1f8f892fa85f5172d61a491c4174dada8bbb32b0baf95cd4d5",
+    "type": "file"
+  },
+  "test/pacman/tests/provision020.py": {
+    "mode": 420,
+    "sha256": "dfe9cde6453ebfb0ac27f4c7774a53aacc35a6d1ded5ec12666a97d62400541f",
+    "type": "file"
+  },
+  "test/pacman/tests/provision021.py": {
+    "mode": 420,
+    "sha256": "a611bcf8a43f6e5e4f9e780a4198bbb3793c31fac0dab99422208d345ca0a35c",
+    "type": "file"
+  },
+  "test/pacman/tests/provision022.py": {
+    "mode": 420,
+    "sha256": "376881cc47294e69b0e03086fc4aec79ac13f3aec5ca76f7cba85f296a9d0003",
+    "type": "file"
+  },
+  "test/pacman/tests/query001.py": {
+    "mode": 420,
+    "sha256": "e2b8cb7adef379adda1f4282ba59a2c7ec85b9f1c1349ac4813f06f7ec1d3867",
+    "type": "file"
+  },
+  "test/pacman/tests/query002.py": {
+    "mode": 420,
+    "sha256": "2da16a44c1dd46e76ec943a25f740f940452d1b5285a5001e9ae48e61f1da767",
+    "type": "file"
+  },
+  "test/pacman/tests/query003.py": {
+    "mode": 420,
+    "sha256": "7b0c0f4577b77362bcd1c6800961752e3dc55f8152439b0eb8bf22242dc800be",
+    "type": "file"
+  },
+  "test/pacman/tests/query004.py": {
+    "mode": 420,
+    "sha256": "e2b8cb7adef379adda1f4282ba59a2c7ec85b9f1c1349ac4813f06f7ec1d3867",
+    "type": "file"
+  },
+  "test/pacman/tests/query005.py": {
+    "mode": 420,
+    "sha256": "e833813e147e33532edcd5f0804f2eb4ff7d3e0c5fdd61c48bdde02370f1cfd4",
+    "type": "file"
+  },
+  "test/pacman/tests/query006.py": {
+    "mode": 420,
+    "sha256": "58243b6554f532e3a94413f90c212b77a07dd80ae1f8320875f04ae59170f606",
+    "type": "file"
+  },
+  "test/pacman/tests/query007.py": {
+    "mode": 420,
+    "sha256": "26df07570de75988b816021ab0d56af2a3535a95a76ff9b4f95dba48f8a2028b",
+    "type": "file"
+  },
+  "test/pacman/tests/query010.py": {
+    "mode": 420,
+    "sha256": "cd9782eb3b1588aae380757d889915a4e8f7de32c30ac093094def73d2910727",
+    "type": "file"
+  },
+  "test/pacman/tests/query011.py": {
+    "mode": 420,
+    "sha256": "34f8f641135667b29e38a62438c173bda7736037158c60c910f12ff788cf56e2",
+    "type": "file"
+  },
+  "test/pacman/tests/query012.py": {
+    "mode": 420,
+    "sha256": "4dd6a8ee4f1c7f4159df4d887fe6cba8b2e4f4766675c81fd05cd71069a5a6fb",
+    "type": "file"
+  },
+  "test/pacman/tests/querycheck001.py": {
+    "mode": 420,
+    "sha256": "25583d56218f2f374a1b54042931256e49c92a8f06619e46f2a24b7b701b7117",
+    "type": "file"
+  },
+  "test/pacman/tests/querycheck002.py": {
+    "mode": 420,
+    "sha256": "4105bc7d1f17b06e4494a7f788e3e38c469f242220faff45e0fba03fb1335019",
+    "type": "file"
+  },
+  "test/pacman/tests/querycheck_fast_file_type.py": {
+    "mode": 420,
+    "sha256": "96084717e4f6711224540b13fb9276149b134869e7533b0df74248c53e6136b5",
+    "type": "file"
+  },
+  "test/pacman/tests/reason001.py": {
+    "mode": 420,
+    "sha256": "92450c6f11f52091e430d4a3c6163798de1c1f06cc192791912cb0ac2b6137cd",
+    "type": "file"
+  },
+  "test/pacman/tests/remove-assumeinstalled.py": {
+    "mode": 420,
+    "sha256": "0a5a458c28fb2d3c5e42e2eaedc1d54c677ea651a6e5401eb545b196ed85b957",
+    "type": "file"
+  },
+  "test/pacman/tests/remove-directory-replaced-with-symlink.py": {
+    "mode": 420,
+    "sha256": "18553d6eca95613d4559c576432a7320b8da938b6f995d991a4e12226b44ebac",
+    "type": "file"
+  },
+  "test/pacman/tests/remove-optdepend-of-installed-package.py": {
+    "mode": 420,
+    "sha256": "d068fe9c39be64bcf5c595ef14a66fcf42f7f172dbf16ba1ace5db2ae91657eb",
+    "type": "file"
+  },
+  "test/pacman/tests/remove-print-empty-replacements.py": {
+    "mode": 420,
+    "sha256": "fd65aee4461e9a38b3ed3f871dff438ed21222120b214a7d5ce342de9b04166b",
+    "type": "file"
+  },
+  "test/pacman/tests/remove-recursive-cycle.py": {
+    "mode": 420,
+    "sha256": "a5f679a61038a0d7ed00ea505f8e630de66fa82929e7216efea67250c3cc992e",
+    "type": "file"
+  },
+  "test/pacman/tests/remove001.py": {
+    "mode": 420,
+    "sha256": "d13ccafad1fdccc2385efd4f29d0ed2473ddcd6ff908635768968717dd9ceeb9",
+    "type": "file"
+  },
+  "test/pacman/tests/remove002.py": {
+    "mode": 420,
+    "sha256": "4288bd3f3a6d5ac9500ca39a61ab9e85f891a7a4d3303a58d450335a55c70852",
+    "type": "file"
+  },
+  "test/pacman/tests/remove010.py": {
+    "mode": 420,
+    "sha256": "3a7215922b55de52e46ea379fd3d043e577bafa12405c252188994509a40ee73",
+    "type": "file"
+  },
+  "test/pacman/tests/remove011.py": {
+    "mode": 420,
+    "sha256": "3e5e4bd02e3966be0818bf2c372b65d3de9d41f21928affe051b17b7f2017460",
+    "type": "file"
+  },
+  "test/pacman/tests/remove012.py": {
+    "mode": 420,
+    "sha256": "0ea8d65a7fa34f51343cfb492c93008e46f29f9067f5b57161a0792e18be9bb8",
+    "type": "file"
+  },
+  "test/pacman/tests/remove020.py": {
+    "mode": 420,
+    "sha256": "f78b1de7fc440532b14de639d56c98db9a5bf423e015405ce52b845deda09df3",
+    "type": "file"
+  },
+  "test/pacman/tests/remove021.py": {
+    "mode": 420,
+    "sha256": "58696e4a5d5b25ad59040214beccd8937b8d5e3e365d7189faf09a16a6c53b69",
+    "type": "file"
+  },
+  "test/pacman/tests/remove030.py": {
+    "mode": 420,
+    "sha256": "3f53b0389ab983c6983774d2ac8f62a493645f0a761a3a17de1810c5d6c49573",
+    "type": "file"
+  },
+  "test/pacman/tests/remove031.py": {
+    "mode": 420,
+    "sha256": "4dabe21f5fe6b9bae0347c3ebc0e208c6df4859178716d8ba2748ee71778cee0",
+    "type": "file"
+  },
+  "test/pacman/tests/remove040.py": {
+    "mode": 420,
+    "sha256": "345088d2a2b0ff2e1ec4afe356d87aa41a905fc1ea05e95a0328595c8c84c525",
+    "type": "file"
+  },
+  "test/pacman/tests/remove041.py": {
+    "mode": 420,
+    "sha256": "919dd667972ecca38bd8d6057d046c773b4264eafd32a96441259d43eb862fe3",
+    "type": "file"
+  },
+  "test/pacman/tests/remove042.py": {
+    "mode": 420,
+    "sha256": "17c43ef4f832579ff440669d7c58f68504ac7722ec073c0c52172bcbb8917129",
+    "type": "file"
+  },
+  "test/pacman/tests/remove043.py": {
+    "mode": 420,
+    "sha256": "1bbe067b54e85fd23e2aa7606968eeb48bdb215229d9e5affe0c657bf2c48737",
+    "type": "file"
+  },
+  "test/pacman/tests/remove044.py": {
+    "mode": 420,
+    "sha256": "650b73eb767dad9de8ab08393e754baa924ca44e65c344f8a14915990e42ed71",
+    "type": "file"
+  },
+  "test/pacman/tests/remove045.py": {
+    "mode": 420,
+    "sha256": "c46408b4c419b1168f26bb96e4b75d0e68a3a4d11ca0ac804ab077e98c39d684",
+    "type": "file"
+  },
+  "test/pacman/tests/remove047.py": {
+    "mode": 420,
+    "sha256": "307fb3400eff8a8bfaffb705881ac75340a9973aa91f663780037a797512be0d",
+    "type": "file"
+  },
+  "test/pacman/tests/remove049.py": {
+    "mode": 420,
+    "sha256": "f7b1227d98dca03f7a7472af1479dc26d25305ec721b9aa9bf30c48d6f447a77",
+    "type": "file"
+  },
+  "test/pacman/tests/remove050.py": {
+    "mode": 420,
+    "sha256": "b35671518b866505194c343e6220f9b973a6e502c2418a56bcbf396a9e8fd940",
+    "type": "file"
+  },
+  "test/pacman/tests/remove051.py": {
+    "mode": 420,
+    "sha256": "a24952c9f0bbf45936ce34d500490d439218b6162fcec64b8afa2021ad9553d7",
+    "type": "file"
+  },
+  "test/pacman/tests/remove052.py": {
+    "mode": 420,
+    "sha256": "c07f528639710d648776be79b3612fd273ebf5409f6e6da6bc3f2d6648cb964a",
+    "type": "file"
+  },
+  "test/pacman/tests/remove060.py": {
+    "mode": 420,
+    "sha256": "c47272447abafc918e342093b7e32dad8e92ea971322d148d26317d556dbaf45",
+    "type": "file"
+  },
+  "test/pacman/tests/remove070.py": {
+    "mode": 420,
+    "sha256": "ee4282e8ba9e1a2987acbc9cdca326e599a947401d0bbd50abd5c1ab3e1f182a",
+    "type": "file"
+  },
+  "test/pacman/tests/remove071.py": {
+    "mode": 420,
+    "sha256": "ff815ea373c782b87ce48e03ab3740ca73185861bc64508030c1fc7312ac75d5",
+    "type": "file"
+  },
+  "test/pacman/tests/replace-and-upgrade-package.py": {
+    "mode": 420,
+    "sha256": "2c55fbd674a33a28725e9722d8220774c5e23f035e866de44823a250fa6a5cb6",
+    "type": "file"
+  },
+  "test/pacman/tests/replace100.py": {
+    "mode": 420,
+    "sha256": "790f69f48ab941289c28ce5dc19a57aa7eb9383fcddd9a8c0fff06627d86f68e",
+    "type": "file"
+  },
+  "test/pacman/tests/replace101.py": {
+    "mode": 420,
+    "sha256": "7ac91bb0bb3df60267269d6e84df1d9f8ca84e518bcb7935e07c1c32c9ee533d",
+    "type": "file"
+  },
+  "test/pacman/tests/replace102.py": {
+    "mode": 420,
+    "sha256": "16ccd652b4d5e7e4d74c9ed76490ab720d67cd9f4e4ca23ada5c2b9a1ed5950c",
+    "type": "file"
+  },
+  "test/pacman/tests/replace103.py": {
+    "mode": 420,
+    "sha256": "e84d16e2dcdeb902fc37c7f70cbba18de06f7aad45b2fe64f990ad5741128d39",
+    "type": "file"
+  },
+  "test/pacman/tests/replace104.py": {
+    "mode": 420,
+    "sha256": "a50eee539f5363bbe9c24d6386d767225d34d6b960352ac6d1497a7d39194f9c",
+    "type": "file"
+  },
+  "test/pacman/tests/replace110.py": {
+    "mode": 420,
+    "sha256": "12caa385044f85605fb48a554ba1c183e658bcb100dfaa81f336b8c2749948cc",
+    "type": "file"
+  },
+  "test/pacman/tests/scriptlet-signal-handling.py": {
+    "mode": 420,
+    "sha256": "3b00e818b0d566cf7a91068b86acb940f400ac3b6c4722ac239e91845b0497a7",
+    "type": "file"
+  },
+  "test/pacman/tests/scriptlet-signal-reset.py": {
+    "mode": 420,
+    "sha256": "43e5079ec5ad06c043e95f6b0e65e570532ab5315848d0666797fa05a488c721",
+    "type": "file"
+  },
+  "test/pacman/tests/scriptlet001.py": {
+    "mode": 420,
+    "sha256": "1ae0e3cb96eac267a8ec4eb39bda10fbf671529ebdc72ab4faad6ed93a17b3d7",
+    "type": "file"
+  },
+  "test/pacman/tests/scriptlet002.py": {
+    "mode": 420,
+    "sha256": "c41a0033bbff3cc57542b135e7affdb7c275cd35ebe27b20376fe927c392f48c",
+    "type": "file"
+  },
+  "test/pacman/tests/sign001.py": {
+    "mode": 420,
+    "sha256": "272e0f8fd25f203c0ed3825d203e0eeed6b075f4c348a8d998ec66c42528cd00",
+    "type": "file"
+  },
+  "test/pacman/tests/sign002.py": {
+    "mode": 420,
+    "sha256": "ab004f21f1393a1400b64f4aeda98d10e80f27873730c613a1b54ddf2ac8a9b4",
+    "type": "file"
+  },
+  "test/pacman/tests/skip-remove-with-glob-chars.py": {
+    "mode": 420,
+    "sha256": "8e3bdbb9853bd437466d85fab5a24338999bf3c83828157408d6c1efc2281ab7",
+    "type": "file"
+  },
+  "test/pacman/tests/smoke001.py": {
+    "mode": 420,
+    "sha256": "8a597b6ab357d7521c90894da21ee5d85d800c8f448d090d95c4effa7a81a307",
+    "type": "file"
+  },
+  "test/pacman/tests/smoke002.py": {
+    "mode": 420,
+    "sha256": "50d61a65b148efba5b8bec9794c20a3fc14f90d354a344e88b23fcd42400c2c4",
+    "type": "file"
+  },
+  "test/pacman/tests/smoke003.py": {
+    "mode": 420,
+    "sha256": "ef561545c2d98549ef1d951f817652e4f502fe02e0c7fe4008d573b940fa82dd",
+    "type": "file"
+  },
+  "test/pacman/tests/smoke004.py": {
+    "mode": 420,
+    "sha256": "a8383f0496a0c3a255aa153ca191b0e9927cabe0442ce9e4fb894ac5bbded0d1",
+    "type": "file"
+  },
+  "test/pacman/tests/source_date_epoch_install.py": {
+    "mode": 384,
+    "sha256": "ebe12f329c8d7e4819f3c3cca3b30b5c0a4fa474e5827e98458aa0390d7dede7",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink-replace-with-dir.py": {
+    "mode": 420,
+    "sha256": "f9d09bee1870b24fdb7eb0fb058eb73eee08997fb67f90de66546f4a717d9f86",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink001.py": {
+    "mode": 420,
+    "sha256": "5fdd0ced87cb6f2a95f8f364cdc04270afd13fd06567f71ec2b926fc16898367",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink002.py": {
+    "mode": 420,
+    "sha256": "514105b6b91a8f1914b6ef1dbc9bdc5cd49087f067ee7b0f63e6d146fe7bba00",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink010.py": {
+    "mode": 420,
+    "sha256": "044eef312465e6d3949d3b99f570a26edd3efb3cbe711fc03fa3a6434fc055dd",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink011.py": {
+    "mode": 420,
+    "sha256": "0ffed67edeb23f17f539950ecfd1586cb25728f8b6ba17bdbac295876b920f5f",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink012.py": {
+    "mode": 420,
+    "sha256": "f9270eace3c6ffb1ab13a078a57cdfa573c8d5a4de2f18766a2fb4d4b8409176",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink020.py": {
+    "mode": 420,
+    "sha256": "fbdc1f212df3407231f31fd8e7032ee22868a02b49039fe8e3366a48760b56cb",
+    "type": "file"
+  },
+  "test/pacman/tests/symlink021.py": {
+    "mode": 420,
+    "sha256": "a15ed56234fad27c5269967f659dd986cec0944a96e785ac9f0f1bb99fffd448",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-failover-404-with-body.py": {
+    "mode": 420,
+    "sha256": "14a9d698415ba59d4dc91858baa8e8f090193d6f361f2025737511dddaed21b2",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-install-assumeinstalled.py": {
+    "mode": 420,
+    "sha256": "48ef740dbbf5e0689599ca1df6950a72391db845c958ae66a1fa28908adedf8a",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-nodepversion01.py": {
+    "mode": 420,
+    "sha256": "899fbe6bdb26996efdc3e7f327971356669a135d68f00f7ac31c5be66e20a124",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-nodepversion02.py": {
+    "mode": 420,
+    "sha256": "ada535344c26fcd9805c5a7146d27f3833add376e7b50d08f7394382278601c8",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-nodepversion03.py": {
+    "mode": 420,
+    "sha256": "06fa0c8135156f3872fd16a5f7cad0e3bcb77272b237d1dea5eae169ed4f7a50",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-nodepversion04.py": {
+    "mode": 420,
+    "sha256": "7796215cf87ff67a806a3b58b826803e6cc266408fb9df52e8c528ad42a0e4c2",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-nodepversion05.py": {
+    "mode": 420,
+    "sha256": "3038b37dac7ea060c86e2423ef98d2c38f4dfb79ef1b4775492637c18338209c",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-nodepversion06.py": {
+    "mode": 420,
+    "sha256": "86e3513298b7fd37e797d9d10a34ee03c030f85cc3cfad57e3a9395d69cbb8a4",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-sysupgrade-print-replaced-packages.py": {
+    "mode": 420,
+    "sha256": "9a95dfff8ea144ad4c4da2333c3482c43fe9b706d98719d5a3f3ca10f61ecc07",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-update-assumeinstalled.py": {
+    "mode": 420,
+    "sha256": "d1530a537e38785d9a7dd03c62defb29abcefb302aab875bc5188a0ba861cf8f",
+    "type": "file"
+  },
+  "test/pacman/tests/sync-update-package-removing-required-provides.py": {
+    "mode": 420,
+    "sha256": "9f993b5a259fe81c27ec87c8a5f444aec9abbabba1e7c566d2f6987384c9c379",
+    "type": "file"
+  },
+  "test/pacman/tests/sync001.py": {
+    "mode": 420,
+    "sha256": "a8cb55886265e0ebd573bd1e17f4163c30ce9ed87a05787f48e4ad138228a2e2",
+    "type": "file"
+  },
+  "test/pacman/tests/sync002.py": {
+    "mode": 420,
+    "sha256": "3a17f43c0f3d93068e9c09500447696203944b89fcc9a0d8139bac40f3a20ffd",
+    "type": "file"
+  },
+  "test/pacman/tests/sync003.py": {
+    "mode": 420,
+    "sha256": "ebf80b92d95f8b31701b6be6ac54fd429cb22842245aeba45db9343e290dc3f5",
+    "type": "file"
+  },
+  "test/pacman/tests/sync009.py": {
+    "mode": 420,
+    "sha256": "a8cb55886265e0ebd573bd1e17f4163c30ce9ed87a05787f48e4ad138228a2e2",
+    "type": "file"
+  },
+  "test/pacman/tests/sync010.py": {
+    "mode": 420,
+    "sha256": "8cf3e9f42294c4e8f1ba319ec296194378f50d328543751adc92970e6c312ed0",
+    "type": "file"
+  },
+  "test/pacman/tests/sync011.py": {
+    "mode": 420,
+    "sha256": "1b7464acdb128e2413c76993cb938bf40ef37dcd832ba7246e00393b40256c80",
+    "type": "file"
+  },
+  "test/pacman/tests/sync012.py": {
+    "mode": 420,
+    "sha256": "fedbe6526d3da520b756ee1c809df9d69ae6145daf055c7e7945c35335e2a433",
+    "type": "file"
+  },
+  "test/pacman/tests/sync020.py": {
+    "mode": 420,
+    "sha256": "eb066b091ebdabff8aa9ef21533145cda3926db42da9eeed488df1a9c921bb3c",
+    "type": "file"
+  },
+  "test/pacman/tests/sync021.py": {
+    "mode": 420,
+    "sha256": "ab88b54fd34e83bc2480c1fe9cfb317534da3d7df747aba4dc0ce72ff752d3e7",
+    "type": "file"
+  },
+  "test/pacman/tests/sync022.py": {
+    "mode": 420,
+    "sha256": "5703b50dbb15ac1c7dec564f40c3ef44fc36bd022762aa4418be6c0034341022",
+    "type": "file"
+  },
+  "test/pacman/tests/sync023.py": {
+    "mode": 420,
+    "sha256": "3a4a0ff0aa405ebe1b2b657ebdd15e6018d30eb9ded05e43a4958f2834f2d89e",
+    "type": "file"
+  },
+  "test/pacman/tests/sync024.py": {
+    "mode": 420,
+    "sha256": "113aef846a2d919bb32a9c6642d942b3ba4d69c339e603a4587067195647e887",
+    "type": "file"
+  },
+  "test/pacman/tests/sync030.py": {
+    "mode": 420,
+    "sha256": "54a52570ededaaee9e5e31c9a891613938a259981214f501ef35cc3ba72494ec",
+    "type": "file"
+  },
+  "test/pacman/tests/sync031.py": {
+    "mode": 420,
+    "sha256": "769863af3dfd19e6323f88baf6c92a2e177701a76e8a8e5586f7b495da323338",
+    "type": "file"
+  },
+  "test/pacman/tests/sync040.py": {
+    "mode": 420,
+    "sha256": "e14a0efc7398980f39e615d1378dd78737bb996dbaed0b0c2fcc09f72e476ff4",
+    "type": "file"
+  },
+  "test/pacman/tests/sync041.py": {
+    "mode": 420,
+    "sha256": "40727aa846d823f278c78c97b210353b2216cbe2367d8c0f421990d93c921168",
+    "type": "file"
+  },
+  "test/pacman/tests/sync042.py": {
+    "mode": 420,
+    "sha256": "26638ed69843a0c00260a2b112451ab887993ad030a612e07e4df75617a88d67",
+    "type": "file"
+  },
+  "test/pacman/tests/sync043.py": {
+    "mode": 420,
+    "sha256": "7534fbeb804729f4e57a3c706acbd9e726968a21460beb22afbed69c5d538e74",
+    "type": "file"
+  },
+  "test/pacman/tests/sync044.py": {
+    "mode": 420,
+    "sha256": "6dadb95e2ffc36acc3527c1b40d9c7636e07ffbe83082869ffe3de741061142e",
+    "type": "file"
+  },
+  "test/pacman/tests/sync045.py": {
+    "mode": 420,
+    "sha256": "5c1bf6ff3dbace234b43df0ae5312bb640a3a81c6aadf16b8824901f796ac80c",
+    "type": "file"
+  },
+  "test/pacman/tests/sync046.py": {
+    "mode": 420,
+    "sha256": "7331c70a0457e752ba5fc2114dd414c0ce397ccd7aabf8a78a1dc67af21b40c8",
+    "type": "file"
+  },
+  "test/pacman/tests/sync050.py": {
+    "mode": 420,
+    "sha256": "8a6dd77a57e92b37d319e22840d8c99688922282d926fbc88d141b2fde2e304f",
+    "type": "file"
+  },
+  "test/pacman/tests/sync051.py": {
+    "mode": 420,
+    "sha256": "68ef5153ea4596f4891a3ad30e5998a9a0091044cee61a73d117e4956a5f96a0",
+    "type": "file"
+  },
+  "test/pacman/tests/sync052.py": {
+    "mode": 420,
+    "sha256": "917b8ca8ccdf0f58af0e03a224ef77dc326fa3b08bc6c01c6485479fcee88576",
+    "type": "file"
+  },
+  "test/pacman/tests/sync100.py": {
+    "mode": 420,
+    "sha256": "27760d6c3a400ae5d91df653763578f2b52a0b49caacf1ce0ac0ea73aeb3fe15",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1000.py": {
+    "mode": 420,
+    "sha256": "a6d481277c31a8c8f8b44e3ddaa1147f855902d8ae65957fb61df1626d068a2e",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1003.py": {
+    "mode": 420,
+    "sha256": "a6773322c4ffc2788ddfbc3034f1e2a3d955a849c2916c5804fcace3889d1a22",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1004.py": {
+    "mode": 420,
+    "sha256": "4b954e343b7d28321536f20b5eda849e8eee8fbce44e265aa722646caf29b9af",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1008.py": {
+    "mode": 420,
+    "sha256": "9fcb5bcd05e24cb4ea8d682413972aa18451c8f4a06116b0b25b4668de1f7889",
+    "type": "file"
+  },
+  "test/pacman/tests/sync101.py": {
+    "mode": 420,
+    "sha256": "2eafa34f1c283185afb95fa7e7ad4f5f2eda3de3ad4a139a76be0c28adee3b58",
+    "type": "file"
+  },
+  "test/pacman/tests/sync102.py": {
+    "mode": 420,
+    "sha256": "4a417808a0b1b1bbeda80b41c01af3944269ea5159e4054298bd12053824c7e9",
+    "type": "file"
+  },
+  "test/pacman/tests/sync103.py": {
+    "mode": 420,
+    "sha256": "3de9e1af5ec1572bb65f75457a8672d697f2a5151bb5319b11df99e2e7295643",
+    "type": "file"
+  },
+  "test/pacman/tests/sync104.py": {
+    "mode": 420,
+    "sha256": "c30f4df88722743419391e7e60b5b658a38906c6594552cb0e36986070ed87ff",
+    "type": "file"
+  },
+  "test/pacman/tests/sync110.py": {
+    "mode": 420,
+    "sha256": "5a21c6506ee578da156cff3ae6e7f9eeb2e6c5e5faee442fa4dec48cc3a70bfb",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1100.py": {
+    "mode": 420,
+    "sha256": "b59430f566f167de350fc274d51b09e17afb750af008545d7c38d550c457eb8c",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1101.py": {
+    "mode": 420,
+    "sha256": "be6d16afd324c6b49987cb8f2bca61de0a34c272695da6d95f9fd4c4da7ce62a",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1102.py": {
+    "mode": 420,
+    "sha256": "79d9e6e62d4485ec6d72b1081c6ae575ac16ddddb7f3baa47da6400580f9bee9",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1103.py": {
+    "mode": 420,
+    "sha256": "87665691369eb614cbb7578d2b1900c914ad78adbf2334916fe2a5d7ff86e6c3",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1104.py": {
+    "mode": 420,
+    "sha256": "91658887d56a91041b717d335cf6229dee99a18e563716a78f1381ce03308382",
+    "type": "file"
+  },
+  "test/pacman/tests/sync1105.py": {
+    "mode": 420,
+    "sha256": "9aa59b126b0ba0ad0e148c2f71b421327fae0e726ac0f35b6e7658f7405e7f7e",
+    "type": "file"
+  },
+  "test/pacman/tests/sync120.py": {
+    "mode": 420,
+    "sha256": "68d96c3dc2c1173c16e329d0d928101137640de03e7ab6e5290c840a728b4736",
+    "type": "file"
+  },
+  "test/pacman/tests/sync130.py": {
+    "mode": 420,
+    "sha256": "963ee7286877b8d9d35343a091ce5837dcf9caa7f6b7a6a5d6c023e8c3bd19f7",
+    "type": "file"
+  },
+  "test/pacman/tests/sync131.py": {
+    "mode": 420,
+    "sha256": "f729b57d72dda5df5ba577627fc88d9b57d1d004d3d3e2e5d267d7684748f917",
+    "type": "file"
+  },
+  "test/pacman/tests/sync132.py": {
+    "mode": 420,
+    "sha256": "664510b6820e9c6b3f0178f7ada257facdec46b16305dfcec398773030c45a3d",
+    "type": "file"
+  },
+  "test/pacman/tests/sync133.py": {
+    "mode": 420,
+    "sha256": "7bc1471832d0ccbe7eeb45006c26ef4083dfd8c49d28731330e8e7d0ad6ae68c",
+    "type": "file"
+  },
+  "test/pacman/tests/sync134.py": {
+    "mode": 420,
+    "sha256": "f244f1a7291e08b49d1743a6914bf2f88a17c6d0feef0f32ac6aab2aa0a5c1fc",
+    "type": "file"
+  },
+  "test/pacman/tests/sync135.py": {
+    "mode": 420,
+    "sha256": "359b151d9a143a37dd31d8ac8057a220481537796d36405e37bfdae8810670a4",
+    "type": "file"
+  },
+  "test/pacman/tests/sync136.py": {
+    "mode": 420,
+    "sha256": "ebb2e74f68c15d868e01d10c7d085150f87a059637e058ba7bb9654755e7f626",
+    "type": "file"
+  },
+  "test/pacman/tests/sync137.py": {
+    "mode": 420,
+    "sha256": "f1fb8f9e4c8c727ef420b6d605c189c8554b977a828e10b4eefa888002f82974",
+    "type": "file"
+  },
+  "test/pacman/tests/sync138.py": {
+    "mode": 420,
+    "sha256": "b0cf3be8477cccfd69b33b94990e43d419b4be9fae4b4ac9650d728a1430ba73",
+    "type": "file"
+  },
+  "test/pacman/tests/sync139.py": {
+    "mode": 420,
+    "sha256": "d3967c54a59351b84edcbf046689ca34bb2f8782b00f466bcb3e2b553deacb7b",
+    "type": "file"
+  },
+  "test/pacman/tests/sync140.py": {
+    "mode": 420,
+    "sha256": "919c5b88c7e8704d886283301050895de4288d7dad313cca25236cc535bfe012",
+    "type": "file"
+  },
+  "test/pacman/tests/sync141.py": {
+    "mode": 420,
+    "sha256": "4582d088f246f728b79efe9ba19e4342581e531984fccca29f82bd3f2caae457",
+    "type": "file"
+  },
+  "test/pacman/tests/sync150.py": {
+    "mode": 420,
+    "sha256": "993987a6033ff680307648bc71f4a62394596e65aadf231668f18a061d5e9213",
+    "type": "file"
+  },
+  "test/pacman/tests/sync200.py": {
+    "mode": 420,
+    "sha256": "b55ee4e6f4909bec82fb118fb24f5880942a467ea5efe414e1e7c793ecc2e08f",
+    "type": "file"
+  },
+  "test/pacman/tests/sync300.py": {
+    "mode": 420,
+    "sha256": "96c783a0d65a404d66461a16f468cf4b6080001a92afd33479c5b2d90ad90380",
+    "type": "file"
+  },
+  "test/pacman/tests/sync306.py": {
+    "mode": 420,
+    "sha256": "3312fee14ceac6b06eddd564956cbea395113cf3c14644427c3f6c40e0b984df",
+    "type": "file"
+  },
+  "test/pacman/tests/sync400.py": {
+    "mode": 420,
+    "sha256": "95e8dcc1aaa98fd7d5a0f0206b6fe1346e867520520ac1a67d1a95286a48a4b0",
+    "type": "file"
+  },
+  "test/pacman/tests/sync401.py": {
+    "mode": 420,
+    "sha256": "0807a590fbe79acf42ab598b213539e11771d94c460b9e8c945c553d3e80544c",
+    "type": "file"
+  },
+  "test/pacman/tests/sync402.py": {
+    "mode": 420,
+    "sha256": "48de76d0a100ebe026faeb87938d80d01466be0fcf2176cd7dbe2777fbb5ad57",
+    "type": "file"
+  },
+  "test/pacman/tests/sync403.py": {
+    "mode": 420,
+    "sha256": "842792cb8cc5b32c96f6994ce54e3293aaf09dde09e8a6cbe67d63faffe94af6",
+    "type": "file"
+  },
+  "test/pacman/tests/sync404.py": {
+    "mode": 420,
+    "sha256": "4000c245e4d8d3bfef5f59297c80e3fd73f81bdcd770c044a2fa501ef28eb380",
+    "type": "file"
+  },
+  "test/pacman/tests/sync405.py": {
+    "mode": 420,
+    "sha256": "2d83cafb59c061534000bf6ce3e75618334fd3bfa1e6ee3452d6824d624cfb05",
+    "type": "file"
+  },
+  "test/pacman/tests/sync406.py": {
+    "mode": 420,
+    "sha256": "f576d725312b0b6b7e4d0d611987abd502992338b69a4a7bc00e911e4e602dd2",
+    "type": "file"
+  },
+  "test/pacman/tests/sync407.py": {
+    "mode": 420,
+    "sha256": "3f01242e0d213027f749d876ffabcaffc8aa191affbf5119a0e6de18e4f97b32",
+    "type": "file"
+  },
+  "test/pacman/tests/sync500.py": {
+    "mode": 420,
+    "sha256": "81000846ac5ba4cc0bf5e4d2073a7eca784814cd0b9b68b423ade9b651c05a8b",
+    "type": "file"
+  },
+  "test/pacman/tests/sync501.py": {
+    "mode": 420,
+    "sha256": "a1b05f19814b29c423251df18a37bef918ca83858a43f40582b8a714fc7bb836",
+    "type": "file"
+  },
+  "test/pacman/tests/sync502.py": {
+    "mode": 420,
+    "sha256": "2a169f50f399b587c6c58045c4aeb56b94c56cd18564ea5fc58d28f679ef5fbc",
+    "type": "file"
+  },
+  "test/pacman/tests/sync503.py": {
+    "mode": 420,
+    "sha256": "54e83b450c36abbdbac289fc5116f152bced3169d3ef5198f4ae307ac45140d8",
+    "type": "file"
+  },
+  "test/pacman/tests/sync600.py": {
+    "mode": 420,
+    "sha256": "7e993245847932ded7ec1eef1632bab8ef127f78916eec5c5f23f4a8f734ac81",
+    "type": "file"
+  },
+  "test/pacman/tests/sync700.py": {
+    "mode": 420,
+    "sha256": "6bee12463b146654335770f73d6a3f5bdd9670670d47562c411f2bf71c5206bd",
+    "type": "file"
+  },
+  "test/pacman/tests/sync701.py": {
+    "mode": 420,
+    "sha256": "3a6f3503dc9986b9281a89d82b2913471b3da3f7be18cdecdb067f25a11fa337",
+    "type": "file"
+  },
+  "test/pacman/tests/sync702.py": {
+    "mode": 420,
+    "sha256": "759fb5f05b1b08303bad97d3fb5178291a2e2f56f565e26f77d90d8e76bc6598",
+    "type": "file"
+  },
+  "test/pacman/tests/sync890.py": {
+    "mode": 420,
+    "sha256": "badf5dd72b4b442bd306588cd6cbae2047c348d70cb7a156edacbd426f145725",
+    "type": "file"
+  },
+  "test/pacman/tests/sync891.py": {
+    "mode": 420,
+    "sha256": "3aaa3dc5801e2cb6f4cac06ab9e54ffa77453007f6f9cd449aec36395b2aad49",
+    "type": "file"
+  },
+  "test/pacman/tests/sync892.py": {
+    "mode": 420,
+    "sha256": "179be64f47917d40d45ef9816dfa39e08f158f65a3f9292a854046a71396206b",
+    "type": "file"
+  },
+  "test/pacman/tests/sync893.py": {
+    "mode": 420,
+    "sha256": "fdd58da3e0b7ac0509275f7189d174342cee0309572fd2fe22d4c02d00eb1d77",
+    "type": "file"
+  },
+  "test/pacman/tests/sync895.py": {
+    "mode": 420,
+    "sha256": "9cde26d47d3cec67588db3060e52f31367b96cbcc36c6c0d3a30ea18f1b0c500",
+    "type": "file"
+  },
+  "test/pacman/tests/sync896.py": {
+    "mode": 420,
+    "sha256": "195c3e74231207e259967fe68cdf9f0a0b2b0c0c42a471bf57cf9ae3cf061025",
+    "type": "file"
+  },
+  "test/pacman/tests/sync897.py": {
+    "mode": 420,
+    "sha256": "f1d15e40ffc9a32f4a83b8a5f3a397113c9a481bcfcbc4d27b06a947c292bce1",
+    "type": "file"
+  },
+  "test/pacman/tests/sync898.py": {
+    "mode": 420,
+    "sha256": "6293bb9e9dbee46483b3f56157fabf7860b2657e4f1e813e37a3c33d04764203",
+    "type": "file"
+  },
+  "test/pacman/tests/sync899.py": {
+    "mode": 420,
+    "sha256": "bf6daa65f4a9dc3f2d9f346894c1a34e249fc73997acc87c6ec629bb59ce85a0",
+    "type": "file"
+  },
+  "test/pacman/tests/sync900.py": {
+    "mode": 420,
+    "sha256": "e12555e94793bf4cf443550b1ef100cba82108efecf9ef27f5019051141fcde3",
+    "type": "file"
+  },
+  "test/pacman/tests/sync901.py": {
+    "mode": 420,
+    "sha256": "098c2c8946d9af2479ad0950e64ddb213c4afb232e3cad48a80ca50dc08efed1",
+    "type": "file"
+  },
+  "test/pacman/tests/sync990.py": {
+    "mode": 420,
+    "sha256": "68a7d7664df0c935e7ffff90fd3ea680b1b72abbd884411a23ec895627d8f761",
+    "type": "file"
+  },
+  "test/pacman/tests/sync992.py": {
+    "mode": 420,
+    "sha256": "e9c9d3cbd4fd27ae3e4343ea98593ac4fc936d18bd0e6cfd5da2a29247c4dace",
+    "type": "file"
+  },
+  "test/pacman/tests/sync993.py": {
+    "mode": 420,
+    "sha256": "504e6148dda0badaa6ee43b44a9c87640d5d0839d96e6cf56e8817ad0dca8307",
+    "type": "file"
+  },
+  "test/pacman/tests/sync999.py": {
+    "mode": 420,
+    "sha256": "938144c786380d0142ed17b3399efcec6c432f34ae541e5518b2bbb6a80001ca",
+    "type": "file"
+  },
+  "test/pacman/tests/trans001.py": {
+    "mode": 420,
+    "sha256": "fd6e3332906b917d51c0f0f13031d704ee7171968a2dae4379eb835ed341ecf4",
+    "type": "file"
+  },
+  "test/pacman/tests/type001.py": {
+    "mode": 420,
+    "sha256": "56af37eaf9df80087a148a3e2e916ea50a0f43a493b5b41eb1998e0d8869f04a",
+    "type": "file"
+  },
+  "test/pacman/tests/unresolvable001.py": {
+    "mode": 420,
+    "sha256": "b72f310bc232288fb5ed44c3cb7ac7992a8d10c9f05d607587d458cee5644eac",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade-download-404.py": {
+    "mode": 420,
+    "sha256": "1a26de8d03f51316b25ac83ac17eb5a363b4f6f77e59e2a5715412ea88ad816a",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade-download-pkg-and-sig-with-filename.py": {
+    "mode": 420,
+    "sha256": "fec42e8d0f730e250bbf6c3bff3c59f4d93c01336c8c94b3503d37a50d18d341",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade-download-with-xfercommand.py": {
+    "mode": 420,
+    "sha256": "4a4bfa2f2fd2be71d4a74a37f8e38d8b2f36ae9d89a312e011fc99b7bd1a5eb4",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade001.py": {
+    "mode": 420,
+    "sha256": "1a1fb94482126065b000bb6ca686fb6c252df25957636950f93fb6c381ab96ed",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade002.py": {
+    "mode": 420,
+    "sha256": "4a49e25475b0b696a0ca12163f1afcf85dff9805f74dc15bea9fa6de5ef0dd4e",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade003.py": {
+    "mode": 420,
+    "sha256": "29bb5fd0faf16d0d640f2bb919dc9b4763a73d4b5384e40817be95d67b0c5bee",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade004.py": {
+    "mode": 420,
+    "sha256": "f846b185efd527530ca9455e5f3e4d62a4ca69c4a2e8639bf494ef41b3891adf",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade005.py": {
+    "mode": 420,
+    "sha256": "0bfd1ba2ffcc6133af80735d69f340701dc7f8210d7abbff0fa1b2df399ffd2e",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade006.py": {
+    "mode": 420,
+    "sha256": "33cc4f15fef06084bfaf014c590c278310f6dc2c1983b47ede86d7b6453069e2",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade010.py": {
+    "mode": 420,
+    "sha256": "dc4286ff7dc547dcb1b1ae4800674fdde9df1ff59c049956f661ef62a41d1cd3",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade011.py": {
+    "mode": 420,
+    "sha256": "7a96cf713ba492e70d369b7b7bf389d5c83a471c41409e5bc7f1b88b399eedb9",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade013.py": {
+    "mode": 420,
+    "sha256": "1210a1acb8e039c677f5780fd46d059fe5b7c9d531586d9ac85d6c90385cb9a9",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade020.py": {
+    "mode": 420,
+    "sha256": "9ba1430ced5c4b97173e7e2d8ccebc9b805b03a59d31d1667edf755e4eeca068",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade021.py": {
+    "mode": 420,
+    "sha256": "1e649fb647caa434b2292eed2db502d1fbf66d9135d7a8cbe835b7906634c9ee",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade022.py": {
+    "mode": 420,
+    "sha256": "14b357ba0ff38467adba9b986934b374f57c1bfb56a25a5444418120f02d556c",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade023.py": {
+    "mode": 420,
+    "sha256": "a68ec0656fca346f4eaef57ef9ee019ff81877729dcce7a723accf3bb17173ef",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade024.py": {
+    "mode": 420,
+    "sha256": "88fc74ad6a6c1321abdab20570c65ae76e3a83c01ea53dc4ce48a89eda4e4517",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade025.py": {
+    "mode": 420,
+    "sha256": "461b8d945ae46d01eb2a2ec693e19ce4f697c434310ea0a268eaf4025bdeb265",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade026.py": {
+    "mode": 420,
+    "sha256": "da6777241d4971a00950546b5b26f0e1edcffe9f53df9a6204f6f6b2fdd06266",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade027.py": {
+    "mode": 420,
+    "sha256": "6749182220e11b894e622d14c8b80df1066571ae2e17705262155da7d899ded8",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade028.py": {
+    "mode": 420,
+    "sha256": "bde97af914b50df9543f6361b5a210f95dfc75caca32664d6412cbd329fe2d56",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade029.py": {
+    "mode": 420,
+    "sha256": "c1ba43dc1123642d608ccccb2fa639b9c0e06d04f4631560c50845e2fadb8615",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade030.py": {
+    "mode": 420,
+    "sha256": "1b95e53a62189b490631d398d30434784ecb59d1275ea3c22b427f2762b1eefa",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade031.py": {
+    "mode": 420,
+    "sha256": "0e677bf896dba7c65ca73ae435aa005a2769692a45e23754e0c3e3b704f5245a",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade032.py": {
+    "mode": 420,
+    "sha256": "bdd3efc1f4f700e9fdcb29e980b8d25de058cae7ec740b1abbe6c407dae4fc87",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade040.py": {
+    "mode": 420,
+    "sha256": "4dde798a18a5b87b9d9ceba4ffd4d48bf686c5379347d556a23d38cd0a4fd773",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade041.py": {
+    "mode": 420,
+    "sha256": "b49cc387c01ec80ac2f46dfd10e6501c809bc968d23efe54dde383a6188d8591",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade042.py": {
+    "mode": 420,
+    "sha256": "ee58bc4e42cb1dbbaa0ed65253b4b3c917e4ca4d357e61d728c0a609fc26870f",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade043.py": {
+    "mode": 420,
+    "sha256": "5d569e291782625e78ea2f5f75af7695f0608e4940580fd20c909e05eb1b8fdd",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade045.py": {
+    "mode": 420,
+    "sha256": "afe31d9fb1cfacc61210455f19553cbdb6b5d1dc752499eb7eb5c68fe3d06268",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade050.py": {
+    "mode": 420,
+    "sha256": "61e121eb82628359b280bbbd11e386273dca9127836b5cb279674941e828433f",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade051.py": {
+    "mode": 420,
+    "sha256": "f48f63aad5b9dbe66fda3fc3596055cbc556d1ba00ec81f652322e5707f07303",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade052.py": {
+    "mode": 420,
+    "sha256": "ed6b8527f3ddf8841be95348c20d2d5ed2d711cdb3e0a17815eb0e5ea6d412fe",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade053.py": {
+    "mode": 420,
+    "sha256": "67a2d4891823986f1696e43d9a43f08061b0900866b2ae4083e88a4c4a51e708",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade054.py": {
+    "mode": 420,
+    "sha256": "15a4c70cd66b396d21feaa3de5d199f6a8bb351274997defa5ed9f6567b5d6e0",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade055.py": {
+    "mode": 420,
+    "sha256": "1aaeee0388bc12d1010b8e0d7839bdc1db5cae90c84de4bc3ba72de034d9a4b8",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade056.py": {
+    "mode": 420,
+    "sha256": "a07c9047436243f3d3ff36a40e1f7b30dccc9d248b5afcbe2f278a34ede42933",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade057.py": {
+    "mode": 420,
+    "sha256": "693423d68b5282a707767063cc6825671f597afc88300619517a000e1f9e9144",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade058.py": {
+    "mode": 420,
+    "sha256": "0715d1d1529e2fcadf5cc9517c614b86329de20f3e09d896626f40b492441982",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade059.py": {
+    "mode": 420,
+    "sha256": "8a9aaeba152da682e6ac4aa832945b930c2fc2b7ce050f4bf1a512823746d093",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade060.py": {
+    "mode": 420,
+    "sha256": "89f151bae5381d48795f453cab70a9cb8eec8a831bf73e4a6d49ff95f0094580",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade061.py": {
+    "mode": 420,
+    "sha256": "ce9be7f96e9b908a041c58c9130683859935a4aa44b779b5833e7b5302aa8321",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade070.py": {
+    "mode": 420,
+    "sha256": "fa437dcdb1c3f37b5e92096995d8365eb9544fb3bee58ad0b115def24ab10929",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade071.py": {
+    "mode": 420,
+    "sha256": "7ff218c1dad35478b3a2b6b48215deadde86d14b4abda046dac256092659ade0",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade072.py": {
+    "mode": 420,
+    "sha256": "eab6316fb0e2db443b703537bcb1de0d6148e1dc8d220a3d2c1645a10a59f639",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade073.py": {
+    "mode": 420,
+    "sha256": "970fed7e9407054955b42be6d57e086537dd79af91b0415eb160b05d7bcaa61a",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade074.py": {
+    "mode": 420,
+    "sha256": "b7accb065bd04d973722ea74e71668073cb2d4c11c348451f82ae85079b8fd4d",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade075.py": {
+    "mode": 420,
+    "sha256": "d6202ef68cb6e2771155377448db2c2a1c6b8d19f6a300d6912fed3c10a4a293",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade076.py": {
+    "mode": 420,
+    "sha256": "ea29909b73019a56bad7cd16f13432e555cb89319e223d6d38f253d3f101251c",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade077.py": {
+    "mode": 420,
+    "sha256": "7e7f514d46218513a7edcb372022cbb36ad1b37d8e1aa22256e520812a4f59c9",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade078.py": {
+    "mode": 420,
+    "sha256": "96bfbf31c4fd3055aef90ce3bf230de5f941978e28d7382daa491dee75e7e564",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade080.py": {
+    "mode": 420,
+    "sha256": "416bab744d86c8a0e5bf4d4c1d5593cef06622704a18ae610266348b63d7aa40",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade081.py": {
+    "mode": 420,
+    "sha256": "cc8050682fdec838de2ca04cc9fb1075ef1f90bd9160b2b637ad1d65596a411b",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade082.py": {
+    "mode": 420,
+    "sha256": "c5dd0fa3a33c3e018b69186c4d25e5fc23672e22129cf66a5c8767cb8f5f0d87",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade083.py": {
+    "mode": 420,
+    "sha256": "2a7d23e6a559e42070e5ce1d6d18bc557293ac8f852efcc90493c06537f8e6d7",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade084.py": {
+    "mode": 420,
+    "sha256": "bcce64ae08ce52e8bfdf41b0a2543895ab1b0d6cbb36703cbffa74b72e948538",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade090.py": {
+    "mode": 420,
+    "sha256": "174db7a7b7b172bd22ebac85061e36dd869bde746c12b7c6190f64dda7c6aee4",
+    "type": "file"
+  },
+  "test/pacman/tests/upgrade100.py": {
+    "mode": 420,
+    "sha256": "c58b39728da8684dcd0a500517a3b21a5fb9254f1794d0d7f34d3f95e8ce9a8c",
+    "type": "file"
+  },
+  "test/pacman/tests/xfercommand001.py": {
+    "mode": 420,
+    "sha256": "67d3cd4fb312c01c7354d031a8cc4b117f25e5b95a04a269465cd3282bd85fda",
+    "type": "file"
+  },
+  "test/pacman/util.py": {
+    "mode": 420,
+    "sha256": "22b8076fbf9407619c2e7c9fa08e99a5e33d928f967651bead0a957a971ff790",
+    "type": "file"
+  },
+  "test/scripts": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs/PKGBUILD": {
+    "mode": 420,
+    "sha256": "385205cb443ce4978f49ff82c02e727ad39153be8385dbf0f9668a6e9714c4fe",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs/templates": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs/templates/build": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs/templates/build/build-1.template": {
+    "mode": 420,
+    "sha256": "acacc13696b6d0940ca84a45b0f8db1615f5ba4188c4a9f21fe03de134f6641d",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs/templates/package": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs/templates/package/package-1.template": {
+    "mode": 420,
+    "sha256": "78b17bdf9950fdc3737132aacd224fd36b967d9a978d29a71edd8555cee1a0c2",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/compose-multiple-template-dirs/testcase-config": {
+    "mode": 420,
+    "sha256": "fc68b82840730387008fbf07ab6cc6dd57f96306195bafeddb6b565fe10af726",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/invalid-key": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/invalid-key/PKGBUILD": {
+    "mode": 420,
+    "sha256": "8eca3205021e62e9fc43dbefdad005bb65cb5274a5a0c1e0e06e35646ca8a85a",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/invalid-key/testcase-config": {
+    "mode": 420,
+    "sha256": "318a31265f422d088a81a9451968d34ba67c52b2e8a3faac00d39f6ccc74fc06",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/invalid-template-line-missing-name": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/invalid-template-line-missing-name/PKGBUILD": {
+    "mode": 420,
+    "sha256": "ff590d27fdee23fe3e57aa2e945bd6f9510baf27b12afaa33b2aa25eb4fb3d41",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/invalid-template-line-missing-name/testcase-config": {
+    "mode": 420,
+    "sha256": "1090a6411d809bd0d6649ffd6901840933d5e0f83bfbb9958bc0551048a62332",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/invalid-template-line-unknown-marker": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/invalid-template-line-unknown-marker/PKGBUILD": {
+    "mode": 420,
+    "sha256": "d85aecd934681feba074d837798ae9fa094009fba18e91e7bd695cce087a2df6",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/invalid-template-line-unknown-marker/testcase-config": {
+    "mode": 420,
+    "sha256": "6e7d6a6764a8dd4963fd41355a40b21f95d7c2fe9e1607f63a41d1e76023be84",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/keep-old-version": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/keep-old-version/PKGBUILD": {
+    "mode": 420,
+    "sha256": "804858a5ec30f36e4196f781148ef350d75097d04a7e1da39af696b7bf319dda",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/keep-old-version/templates": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/keep-old-version/templates/perl-bla-1.2.template": {
+    "mode": 420,
+    "sha256": "37406d190e1257cb5b61c7789ba3718599b9045d16698412bd191cd0348c452d",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/keep-old-version/templates/perl-module-1.0.template": {
+    "mode": 420,
+    "sha256": "abf2fdbacd2f0a44f9c482baeea8282ed7baacf635735fe30ac2fe9cf5f29402",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/keep-old-version/templates/perl-module-1.1.template": {
+    "mode": 420,
+    "sha256": "3dc6429f0098cb05a0e1ac5d1e7f22eb417e5d12ec0ba48e003e7fd21f32c4e9",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/keep-old-version/testcase-config": {
+    "mode": 420,
+    "sha256": "d78e7a48374eb7c9f5398caa1444cadf3593fa3dde559aeb96b116e0e30d23d1",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/PKGBUILD": {
+    "mode": 420,
+    "sha256": "cee7649352ab4cccc51e8209d5e067e6168020e201fa04adfe10cad66895e580",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/PKGBUILD.expanded": {
+    "mode": 420,
+    "sha256": "97946491a33c551f1f30cbf78419a4c1db82800c1eca625f8cfc79abf9d6e93f",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/templates": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/templates/first": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/templates/first/perl-module-1.0.template": {
+    "mode": 420,
+    "sha256": "664c6cfa05682e34ad80d4ec817203192e96d8d854962929ee80eb95cc06bab0",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/templates/last": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/templates/last/perl-module-1.0.template": {
+    "mode": 420,
+    "sha256": "2513488e7e2a788dbd93411aa75cfb85bd239e662b4d8f006686b2466b9edea7",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/last-template-dir-has-precedece/testcase-config": {
+    "mode": 420,
+    "sha256": "4a7a394bae43f5dc74b05c83795b1d1de4f6799c08cd901d67320f781dfbe53c",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-file": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-file/PKGBUILD": {
+    "mode": 420,
+    "sha256": "a270fe882010c56e3d24063cd6468759fab94bfa552d22b606ab2557781da4a4",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-file/testcase-config": {
+    "mode": 420,
+    "sha256": "784553d0b8166681e80f24e2cb9237e95c4ab360167dc1734dab5cbef6627f5d",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-symlink": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-symlink/PKGBUILD": {
+    "mode": 420,
+    "sha256": "4970244006cc396a6c3eca81a49bd2cb040c1bcad9f42bd6424d68a727e9fb25",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-symlink/templates": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-symlink/templates/perl-module-1.0.template": {
+    "mode": 420,
+    "sha256": "c142df7a9f49225822d8dd2594b04cde3994031039c95404a61fffd95c1fa3b6",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/missing-template-symlink/testcase-config": {
+    "mode": 420,
+    "sha256": "43b6b329412997e944a676bd0387456a4cc3dbe4a68194757ae36dde16bafcaa",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-invalid": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-invalid/PKGBUILD": {
+    "mode": 420,
+    "sha256": "f05f497b980f87a957fe2609d65a99ff1e5df6fbec589f6f10ef1b10e9eb5c47",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-invalid/testcase-config": {
+    "mode": 420,
+    "sha256": "f387a40637f2917e2ede44b1278086cc88fea9636767b56ed5a5500baedba25f",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-valid": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-valid/PKGBUILD": {
+    "mode": 420,
+    "sha256": "f6d691c7b95a3d527ed739c3235eb1b7e195ae082a6841d45b18b34d8b8e786b",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-valid/templates": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-valid/templates/foo@-_.+a-1.template": {
+    "mode": 420,
+    "sha256": "abbaf510689a448a30652ce35c136453a01829ec9ccb06666c481be439951cfa",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/name-charset-valid/testcase-config": {
+    "mode": 420,
+    "sha256": "2448171eaa6b17f7dcb411d5576e5150349c23354e23a03dc0b23263e7d0ebb0",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/template-without-version": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/template-without-version/PKGBUILD": {
+    "mode": 420,
+    "sha256": "d3163f7397ddf47120de2336b865e58bcdd3ccbe92f23648b882c0c74e4ce481",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/template-without-version/templates": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/template-without-version/templates/template-without_version.template": {
+    "mode": 420,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/template-without-version/testcase-config": {
+    "mode": 420,
+    "sha256": "6a7179eae4636e4864e33686ffa3624fcf8f7e7187a0f466f0a3ffb3d9b807c4",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/testcase-config-template": {
+    "mode": 420,
+    "sha256": "12cc091e51370ce07e5ff48a6801f81c1deecf9b9c64bef5886646fb9bd8a2b4",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/update-version-with-newest-option": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/update-version-with-newest-option/PKGBUILD": {
+    "mode": 420,
+    "sha256": "b0fc033e0574bd5667da7fbc60222b1c9dfff8b609e94c9b8448ded7ff26e00a",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/update-version-with-newest-option/templates": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/scripts/makepkg-template-tests/update-version-with-newest-option/templates/perl-bla-1.2.template": {
+    "mode": 420,
+    "sha256": "37406d190e1257cb5b61c7789ba3718599b9045d16698412bd191cd0348c452d",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/update-version-with-newest-option/templates/perl-module-1.0.template": {
+    "mode": 420,
+    "sha256": "abf2fdbacd2f0a44f9c482baeea8282ed7baacf635735fe30ac2fe9cf5f29402",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/update-version-with-newest-option/templates/perl-module-1.1.template": {
+    "mode": 420,
+    "sha256": "3dc6429f0098cb05a0e1ac5d1e7f22eb417e5d12ec0ba48e003e7fd21f32c4e9",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template-tests/update-version-with-newest-option/testcase-config": {
+    "mode": 420,
+    "sha256": "90f076f7dbf58c7121d1d27050224b45b9bf555752db12792321f9be9b2cc00d",
+    "type": "file"
+  },
+  "test/scripts/makepkg-template_test.sh": {
+    "mode": 493,
+    "sha256": "2e1ad2028785fe676974fc0f233cead6f8e5c54e835e35e416651f20069087d7",
+    "type": "file"
+  },
+  "test/scripts/meson.build": {
+    "mode": 420,
+    "sha256": "fa048603f7eba775fd1ce36df6a03952635c1edf78a3e0b64fe4ae9f8b088c12",
+    "type": "file"
+  },
+  "test/scripts/pacman-db-upgrade-v9.py": {
+    "mode": 420,
+    "sha256": "5020ce522a574ace7ef6f0f74d6e6b846df6ceb6773442416afa14e827f46416",
+    "type": "file"
+  },
+  "test/scripts/parseopts_test.sh": {
+    "mode": 493,
+    "sha256": "28b52464c12a5a1ffc4af533f6cfe3f4577d5598e84a860064c6898d8afa7e74",
+    "type": "file"
+  },
+  "test/tap.sh": {
+    "mode": 420,
+    "sha256": "9dd559753e17783f8a1f4b77be1bcba1077e05578b0a8d1cfc027e229ca39ac1",
+    "type": "file"
+  },
+  "test/util": {
+    "mode": 448,
+    "type": "directory"
+  },
+  "test/util/meson.build": {
+    "mode": 420,
+    "sha256": "147e87854b0ff9e0a3afebecb2b89d8c745e51e2de5380700cc97bffe449a0bd",
+    "type": "file"
+  },
+  "test/util/vercmptest.sh": {
+    "mode": 493,
+    "sha256": "5f2ef659c1c96fe32f44445139e2905bf20657a3e3d63e0913ac0235b59b59fd",
+    "type": "file"
+  },
+  "valgrind.supp": {
+    "mode": 420,
+    "sha256": "b5edf6227064c13220dd210bd7b1bb6cf9f7879022342bb915abdb56fdc948d7",
+    "type": "file"
+  }
+}

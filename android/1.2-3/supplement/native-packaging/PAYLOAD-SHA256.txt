@@ -1,0 +1,9 @@
+2cf1aad84bd6ee7d7838c264736faae05693aa0194aa6c194ceaac65cf836f17  usr/bin/cyber-pacman
+2cf1aad84bd6ee7d7838c264736faae05693aa0194aa6c194ceaac65cf836f17  usr/bin/cyber-pacman-conf
+edd7b56350380cfc76f983510c9b75a9b10c6beefe3f4f2398646ee7bf4b07a4  usr/lib/blackarch-ops/cyber-pacman/pacman
+b1012bc3ad25b0da46c052dee569868f1bdf45464b3791befd4d9e0dd8af596c  usr/lib/blackarch-ops/cyber-pacman/pacman-conf
+081150dbede73f853e9f485fe2a0da8287a6aa6b93370d09e0070d9f46ae000e  usr/share/blackarch-ops/cyber-pacman/ABI-SHA256.txt
+652be97829d68b3af2cca1903dc679616c25f6c4f89b240471b0add47fbc0f7e  usr/share/blackarch-ops/cyber-pacman/PROVENANCE.txt
+104d3a208693e609c3cd386ae7c2b7a6259a201190587998bfbda02a8e8f79ae  usr/share/blackarch-ops/cyber-pacman/cyber.conf
+b8f755aaf0405b0ac7cf8f88132df653f86362b0c49050fc82b1b070b0794392  usr/share/blackarch-ops/cyber-pacman/stealth.conf
+ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6  usr/share/licenses/blackarch-ops-cyber-pacman/COPYING

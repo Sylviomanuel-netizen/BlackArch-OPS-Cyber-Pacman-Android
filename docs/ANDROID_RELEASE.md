@@ -103,3 +103,21 @@ Confirm only the intended package. Verify the nine owned files are absent and or
 - ThinkPad x86_64 remains pending separate planning and authorization. No upstream submission or public binary release is claimed.
 
 See [recovery](RECOVERY.md), [reproducibility](REPRODUCIBILITY.md), [checkpoints](CHECKPOINTS.md), [provenance](PROVENANCE.md), [security](../SECURITY.md) and [packaging](../packaging/README.md).
+
+
+---
+
+## C4-I.5-F — Source distribution preparation
+
+The historical findings above remain preserved.
+
+The Android V1.2-3 source distribution candidate is now assembled
+under [android/1.2-3](../android/1.2-3/).
+
+See the [bilingual distribution status](ANDROID_SOURCE_DISTRIBUTION.md)
+for scope, licensing, validation evidence and outstanding limitations.
+
+Exact historical ARM recipe provenance remains unresolved.
+Independent recipient reconstruction has not been established.
+Production signing, live deployment, binary uploads and public
+distribution remain on HOLD until separately authorized.

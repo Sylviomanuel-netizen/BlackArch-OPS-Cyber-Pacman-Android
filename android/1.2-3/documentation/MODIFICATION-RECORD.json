@@ -1,0 +1,154 @@
+[
+  {
+    "path": "source/src/pacman/callback.c",
+    "before_sha256": "67561fc161662c30de29ed021275b4874408e77564d9eb9cbe8c715e25b2ab02",
+    "after_sha256": "9b88bdc19d65ffa85f24a9269fc8eb07863a406944e23d68ab433272b4ba66de",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/src/pacman/conf.c",
+    "before_sha256": "8ef7071e1cceac8cb8d41cbe14decdefaae1ff4a6a2b48f27297981a1fc2e38a",
+    "after_sha256": "e40676cde8a1f12879a82d5b65d5b92c36a386e2a0626ef707d68a2d46cb45d1",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/src/pacman/conf.h",
+    "before_sha256": "38cd0ab7c79489d245d1b466f507677c0d4b95839bd423dafc3884969a671a3b",
+    "after_sha256": "630bacc4964ae7d87de58b977016241f757ed826ffc716e5940ab95389cb4ae5",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/src/pacman/pacman-conf.c",
+    "before_sha256": "4c66303bd1fdde043cd9dc30fa573eac7ff64e8cc355c901dc8b4dfa0567e48b",
+    "after_sha256": "f21218e77f78efea24cf5b95206a34f5fec17b0f8b70c1396125a98a9e0ccdfc",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/doc/PKGBUILD.5.asciidoc",
+    "before_sha256": "371723e6176201a0e235a100139463017b7feea8180e3022cbc020b6bd627e78",
+    "after_sha256": "9ace4b33900f91da4f6aba3a3a106c18560e7b403c99fff393267dd7894ba53d",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/lib/libalpm/add.c",
+    "before_sha256": "c63fb24d5f7a458d1a1c0fb1f0bd9cadf8b23e461f6f9cf7598e31310f672dda",
+    "after_sha256": "7accfd0f9b1358cffdde5cd35b79f70c669c3221984785afa25986c41ac59e3a",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/lib/libalpm/dload.c",
+    "before_sha256": "5ffaa034c98b8dbc579cec155e517daf2ce7883f6b5593978c9a714af45aaccf",
+    "after_sha256": "62d862cef9e4fa3310e7b96383caf97b9a24af89c9d0b2da0dd34a7f05ca7832",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/lib/libalpm/trans.c",
+    "before_sha256": "2d39138b3de4debe9c461890734ba7177ac4f5723dd09581144fd2e0087426e2",
+    "after_sha256": "6ef1e767f1a17bf28642f8aefcff0100335cb151076b31012a572a1b0e5f10e1",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/lib/libalpm/util.c",
+    "before_sha256": "31ddae013f89e6caad42a76734c6d38f6fbf5cc228ad93a30661476acbef56a8",
+    "after_sha256": "ac7f1381097e2c5e9ccdaae60ba19262f46d01a95590ab74de608157d9072dfd",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/scripts/makepkg.sh.in",
+    "before_sha256": "c8276a84e08dbaa547864a45fe5f18a5b994d7a1bc04266a53bead912b18bc45",
+    "after_sha256": "8acf34b3cbd22d475dcd0e0a918cc336c9feab05296e4ddd15b4f41ff0bb45a3",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/test/pacman/README",
+    "before_sha256": "63c01e3cf5565fbd8d3b619d4681561c4721b2245c63355f112594a65ae2a81d",
+    "after_sha256": "9ba3424427cab5917eab7549a4cef939df358e700aa602f6d3c26c6a5924ca7c",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/test/pacman/meson.build",
+    "before_sha256": "1e450e3fa0273c58efaab1973094eb882acde3a09357f45fb470fb6bef8a36a0",
+    "after_sha256": "669446af48685eca379ed10fa402c75a208299c500b249c336ca6e9680b19a26",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/test/pacman/pmrule.py",
+    "before_sha256": "53115ae0da9f012cbea64a43391b7a43589bf4b3c4fc5aaa904679f0a2a458da",
+    "after_sha256": "19c096b7d345fee1ef8d2c09dfa77887fbe5344515195beafe267d9e2f81b81e",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/test/pacman/pmtest.py",
+    "before_sha256": "33b2557cc76f33a13f6b60233487207befaa1f2787a4801a537cace5e1a8182e",
+    "after_sha256": "97723b04266dabb312bb15babbad6a43ce104ff8273e47bd030e67e65528a2d5",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "source/test/pacman/tests/source_date_epoch_install.py",
+    "before_sha256": "1fc74f65a0af15100197b7c36525d9304dcdab48dbcc73a68f63ee51a1184bbb",
+    "after_sha256": "ebe12f329c8d7e4819f3c3cca3b30b5c0a4fa474e5827e98458aa0390d7dede7",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "launcher/cyber-launcher",
+    "before_sha256": "296f32e7e392d6431e883e8376025946612ce3e34dc9e8ff1a6e790161f1b6e6",
+    "after_sha256": "2cf1aad84bd6ee7d7838c264736faae05693aa0194aa6c194ceaac65cf836f17",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "configuration/cyber.conf",
+    "before_sha256": "4b22d092f42c9ca4b49676753f6fea68ce97b674e0ce2c8e79b77b6fe484adf5",
+    "after_sha256": "104d3a208693e609c3cd386ae7c2b7a6259a201190587998bfbda02a8e8f79ae",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "configuration/stealth.conf",
+    "before_sha256": "34b7d54628512a45e9595ab6d600c0efa925a8ad83459b746f7754d833c9ad59",
+    "after_sha256": "b8f755aaf0405b0ac7cf8f88132df653f86362b0c49050fc82b1b070b0794392",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  },
+  {
+    "path": "packaging/PKGBUILD.historical",
+    "before_sha256": "9aa5a717775e98320f2733b81082c4f22e94a57ddf4fa884946b4c88cbf857de",
+    "after_sha256": "401f74e9fd76e547ec95371402b0e98a8aaf6dd72a4ef096055b4a6da13a954b",
+    "notice_date_utc": "2026-12-06",
+    "notice_only": true,
+    "original_content_preserved": true
+  }
+]

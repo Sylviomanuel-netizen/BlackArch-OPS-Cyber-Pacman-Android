@@ -1,0 +1,54 @@
+#!/usr/bin/bash
+# BLACKARCH OPS MODIFICATION RECORD
+# Copyright (C) 2026 BLACKARCH OPS
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Own contribution: Custom launcher and ABI compatibility guard.
+# Historical timestamp evidence: 2026-12-04 UTC.
+# Exact original modification date: unconfirmed.
+# Notice added: 2026-12-06 UTC.
+
+set -Eeuo pipefail
+
+unset LD_PRELOAD LD_LIBRARY_PATH LD_AUDIT
+
+PREFIX=/usr/lib/blackarch-ops/cyber-pacman
+SHARE=/usr/share/blackarch-ops/cyber-pacman
+
+case "${0##*/}" in
+    cyber-pacman)
+        TOOL=pacman
+        ;;
+    cyber-pacman-conf)
+        TOOL=pacman-conf
+        ;;
+    *)
+        echo "Invalid Cyber Pacman launcher" >&2
+        exit 1
+        ;;
+esac
+
+if ! /usr/bin/sha256sum \
+        --check --status "$SHARE/ABI-SHA256.txt" ||
+   test "$(/usr/bin/readlink -f /usr/lib/libalpm.so.16)" \
+        != /usr/lib/libalpm.so.16.0.1
+then
+    echo "[CYBER PACMAN] Compatibility baseline changed." >&2
+    echo "[CYBER PACMAN] Operation stopped." >&2
+    echo "[CYBER PACMAN] Run /usr/bin/$TOOL explicitly if needed." >&2
+    exit 78
+fi
+
+case "${CYBER_PACMAN_STYLE:-cyber}" in
+    cyber)
+        CONF="$SHARE/cyber.conf"
+        ;;
+    stealth)
+        CONF="$SHARE/stealth.conf"
+        ;;
+    *)
+        echo "Unsupported style. Use cyber or stealth." >&2
+        exit 1
+        ;;
+esac
+
+exec "$PREFIX/$TOOL" --config "$CONF" "$@"

@@ -1,0 +1,30 @@
+BLACKARCH OPS | CYBER PACMAN V1.2-3
+
+Copyright (C) 2026 BLACKARCH OPS
+SPDX-License-Identifier: GPL-2.0-or-later
+
+Authorization: A10.2-C4-H.3.4-B.4
+
+The owner's original contributions in the
+following files are licensed under the GNU
+General Public License, version 2, or
+(at your option) any later version.
+
+FILE: reconstruction/reconstruct.py
+SHA256:
+1c6329b6544dd1accccfaa7fa9722bcd83f7d4a2cc5dfc48c542241b8c5b3d87
+
+FILE: reconstruction/probe.py
+SHA256:
+d5e24d22123e16d55a29f52595f3f2e65ccf39f78a01eb4ed92f8602e6d40435
+
+Original script bytes remain unchanged.
+
+Existing third-party rights and notices
+remain unaffected.
+
+See licenses/COPYING for the GPL version 2 text.
+
+Public distribution remains on HOLD.
+This internal release status does not restrict
+rights granted to lawful GPL recipients.
